@@ -1,0 +1,102 @@
+WARNING : Using CLI version 2.57.0 but project's `requirements.txt`
+WARNING : is configured to use 1.5.2. Consider either installing
+WARNING : CLI version 1.5.2 or running `pretext update-project`
+WARNING : to update `requirements.txt` and other managed files to match 2.57.0.
+INFO    : Since no target was supplied, we will use "web".
+
+INFO    : Building target web
+INFO    : XSL conversion of /workspaces/scholars/source/main.ptx by /home/vscode/.ptx/2.57.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: (2026-07-30) the external directory is a property of your source, and is now declared with a "directories/@external" attribute within "docinfo".  The publication file entry "source/directories/@external" is honored meanwhile, but please relocate it.
+WARNING : * PTX:DEPRECATE: The "default" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : successful application of /home/vscode/.ptx/2.57.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : discovering source file's directory name: /workspaces/scholars/source
+WARNING : (2026-07-30) the external directory is a property of your source, and is now declared with a "directories/@external" attribute within "docinfo". The publisher file entry "source/directories/@external" is honored meanwhile, but please relocate it.
+INFO    : verifying and expanding input directory: /workspaces/scholars/source/../assets
+INFO    : input directory expanded to absolute path: /workspaces/scholars/assets
+INFO    : Generating any needed assets.
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /workspaces/scholars/output/web.
+INFO    : discovering source file's directory name: /workspaces/scholars/source
+WARNING : (2026-07-30) the external directory is a property of your source, and is now declared with a "directories/@external" attribute within "docinfo". The publisher file entry "source/directories/@external" is honored meanwhile, but please relocate it.
+INFO    : verifying and expanding input directory: /workspaces/scholars/source/../assets
+INFO    : input directory expanded to absolute path: /workspaces/scholars/assets
+INFO    : discovering source file's directory name: /workspaces/scholars/source
+INFO    : XSL conversion of /workspaces/scholars/source/main.ptx by /home/vscode/.ptx/2.57.0/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: (2026-07-30) the external directory is a property of your source, and is now declared with a "directories/@external" attribute within "docinfo".  The publication file entry "source/directories/@external" is honored meanwhile, but please relocate it.
+WARNING : * PTX:DEPRECATE: The "default" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : successful application of /home/vscode/.ptx/2.57.0/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+INFO    : Runestone Services via online CDN query: version 8.4.4
+INFO    : Downloading Runestone Services, version 8.4.4
+INFO    : Extracting Runestone Services from archive file
+INFO    : Building custom css theme: theme-default-modern
+INFO    : converting /workspaces/scholars/source/main.ptx to HTML in /tmp/ptx-orz2zx0t
+INFO    : XSL conversion of /workspaces/scholars/source/main.ptx by /home/vscode/.ptx/2.57.0/core/xsl/pretext-html.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: (2026-07-30) the external directory is a property of your source, and is now declared with a "directories/@external" attribute within "docinfo".  The publication file entry "source/directories/@external" is honored meanwhile, but please relocate it.
+WARNING : * PTX:DEPRECATE: The "default" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : * PTX:INFO:   checking all deprecated elements.
+WARNING : * PTX:DEPRECATE: (2023-08-08) a "website" element with "address" and "name" children has changed.  Continue to use the "website" element as before, but replace the "address" and "name" children with a single "url" element, which is more flexible and reliable.  We will try to honor your intent, but you may prefer your own adjustments. (1 time)
+INFO    : *              located at: pretext/book/frontmatter/colophon/website
+INFO    : *              located within: "frontmatter" (xml:id)
+INFO    : * --------------
+WARNING : * PTX:DEPRECATE: (2024-10-08) elements previously included in a "titlepage" element inside the "frontmatter" (author, editor, credit, date, and event) should now be placed in "frontmatter/bibinfo".  To ensure a title page is created, put only the empty element "titlepage-items" inside "titlepage".  Until you move these elements, we will try to honor your intent. (1 time)
+INFO    : *              located at: pretext/book/frontmatter/titlepage
+INFO    : *              located within: "frontmatter" (xml:id)
+INFO    : * --------------
+WARNING : * PTX:DEPRECATE: (2024-10-08) elements previously included in a "colophon" element inside the "frontmatter" (credit, copyright, edition, and website) should now be placed in "frontmatter/bibinfo". To produce a "colophon", include only the empty element "colophon-items" inside "colophon" Until you move these elements, we will try to honor your intent. (1 time)
+INFO    : *              located at: pretext/book/frontmatter/colophon
+INFO    : *              located within: "frontmatter" (xml:id)
+INFO    : * --------------
+WARNING : * PTX:DEPRECATE: (2026-05-11) the "me" and "men" elements have been deprecated.  The replacement is an "md" with no "mrow" children, and numbering is controlled by the "@number" attribute, or a global setting in "docinfo". (727 times)
+INFO    : *              located at: pretext/book/chapter/section/p/me
+INFO    : *              located within: "sec-arithmetic" (xml:id), "Arithmetic Review" (title)
+INFO    : *              located at: pretext/book/chapter/section/p/me
+INFO    : *              located within: "sec-arithmetic" (xml:id), "Arithmetic Review" (title)
+INFO    : *              located at: pretext/book/chapter/section/p/dl/li/me
+INFO    : *              located within: "Identities" (title)
+INFO    : *              located at: pretext/book/chapter/section/p/dl/li/me
+INFO    : *              located within: "Identities" (title)
+INFO    : *              located at: pretext/book/chapter/section/p/dl/li/me
+INFO    : *              located within: " Commutativity" (title)
+INFO    : *              located at: pretext/book/chapter/section/p/dl/li/me
+INFO    : *              located within: " Commutativity" (title)
+INFO    : *              located at: pretext/book/chapter/section/p/dl/li/me
+INFO    : *              located within: " Associativity" (title)
+INFO    : *              located at: pretext/book/chapter/section/p/dl/li/me
+INFO    : *              located within: " Associativity" (title)
+INFO    : * --------------
+WARNING : * PTX:DEPRECATE: (2026-05-11) the "mdn" element has been deprecated.  The replacement is an "md", and numbering is controlled by the "@number" attribute, or a global setting in "docinfo". (7 times)
+INFO    : *              located at: pretext/book/chapter/section/p/mdn
+INFO    : *              located within: "sec-setsandfunctions" (xml:id), "Sets and Functions Review" (title)
+INFO    : *              located at: pretext/book/chapter/section/introduction/p/mdn
+INFO    : *              located within: "sec-matrices2" (xml:id), "Matrices II" (title)
+INFO    : *              located at: pretext/book/chapter/section/subsection/proof/dl/li/p/mdn
+INFO    : *              located within: "Normalized" (title)
+INFO    : *              located at: pretext/book/chapter/section/example/statement/p/mdn
+INFO    : *              located within: "ex-lineardiagonalode" (xml:id), "Two real dimensional equation" (title)
+INFO    : *              located at: pretext/book/chapter/section/example/statement/p/mdn
+INFO    : *              located within: "ex-lineardiagonalode2" (xml:id), "Complex eigenvalues in the equation" (title)
+INFO    : *              located at: pretext/book/chapter/section/introduction/example/statement/p/mdn
+INFO    : *              located within: "eq-solutionspringmass" (xml:id)
+INFO    : *              located at: pretext/book/chapter/section/subsection/p/mdn
+INFO    : *              located within: "subsec-matrixexp" (xml:id), "The Matrix Exponential" (title)
+INFO    : * --------------
+WARNING : * PTX:DEPRECATE: (2024-07-12) the html/css/@style publication file entry has been deprecated for replacement by @theme. See the Guide for theme options.
+INFO    : * --------------
+INFO    : successful application of /home/vscode/.ptx/2.57.0/core/xsl/pretext-html.xsl
+INFO    : Removing temporary directory /tmp/ptx-orz2zx0t
+INFO    : Removing temporary directory /tmp/ptx-tq2uuz9x
+INFO    : 
+Finished build for target web. Run `pretext view web` to see the results.
+
+INFO    : 
+Success!  Built requested target(s) without errors.
+
+INFO    : 
