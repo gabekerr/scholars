@@ -1,0 +1,25 @@
+WARNING : Using CLI version 2.57.0 but project's `requirements.txt`
+WARNING : is configured to use 1.5.2. Consider either installing
+WARNING : CLI version 1.5.2 or running `pretext update-project`
+WARNING : to update `requirements.txt` and other managed files to match 2.57.0.
+INFO    : Since no target was supplied, we will use "web".
+
+INFO    : Building target web
+INFO    : XSL conversion of /workspaces/scholars/source/main.ptx by /home/vscode/.ptx/2.57.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+WARNING : * PTX:DEPRECATE: (2026-07-30) the external directory is a property of your source, and is now declared with a "directories/@external" attribute within "docinfo".  The publication file entry "source/directories/@external" is honored meanwhile, but please relocate it.
+WARNING : * PTX:DEPRECATE: The "default" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+WARNING : * PTX:DEPRECATE: the publisher file entry  html/knowl/@exercise-readingquestion  has been renamed  html/knowl/@exercise-reading.  Your value, "no", will be used.  However you should move to the new name.
+INFO    : successful application of /home/vscode/.ptx/2.57.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : discovering source file's directory name: /workspaces/scholars/source
+WARNING : (2026-07-30) the external directory is a property of your source, and is now declared with a "directories/@external" attribute within "docinfo". The publisher file entry "source/directories/@external" is honored meanwhile, but please relocate it.
+INFO    : verifying and expanding input directory: /workspaces/scholars/source/../assets
+FATAL   : the directory "/workspaces/scholars/source/../assets" implied by the value "../assets" in the "source/directories/@external" entry of the publisher file does not exist. Check the spelling, create the necessary directory, or entirely remove the whole "source/directories" element of the publisher file.
+INFO    : ------------------------
+exit    : Failed to build without errors.  Exiting...
+INFO    : 
+----------------------------------------------------
+INFO    : While running pretext, the following errors occurred:
+
+INFO    : (see log messages above or in the 'logs' folder for more information)
+INFO    : ----------------------------------------------------

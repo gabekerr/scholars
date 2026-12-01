@@ -12,7 +12,7 @@
     As always, if <m>A</m> is diagonalizable, we can change to our eigenbasis and get an immediate solution. This will be the case we focus on.</p>
 
     <theorem xml:id="thm-particularsolutionnhode">
-        <title>Uniqueness of Solutions to ODEs</title>
+        <title>Solutions to Inhomogeneous  ODEs</title>
         <statement>
             <p>Suppose <m>A</m> is diagonalizable and <m>P</m> is a change of basis matrix so that <me> P^{-1} A P = \text{Diag} ( \lambda_1, \ldots, \lambda_n ) </me> and let <me> \threevec{g_1 (t)}{\vdots}{g_n (t)} = \mb{g} = P^{-1} \mb{f}. </me> If <me> y_j (t) = e^{\lambda_j t} \int e^{-\lambda_j t} g_j (t) \diff{t} </me> and  <me> \mb{y} (t) = \threevec{y_1 (t)}{\vdots}{y_n (t)} </me> then <me> \mb{x} (t) = P \,\mb{y} (t) </me> is a solution to equation <xref ref="eq-linearccnhODE"/>.</p>
         </statement>
@@ -183,7 +183,7 @@
             </md>
             To understand this solution, let's consider when there is no damping so that <m>\lambda = i \beta</m> and take the real part of the homogeneous term <m>\operatorname{Re} (f(t)) = \cos (\beta t)</m> and thus the real part of our solution to find a shocking solution
             <me>
-                \operatorname{Re} (x_p (t)) \amp = \frac{1}{4\beta^2}  \cos (\beta t) + \frac{t \sin (\beta t )}{2 \beta }.
+                \operatorname{Re} (x_p (t)) = \frac{1}{4\beta^2}  \cos (\beta t) + \frac{t \sin (\beta t )}{2 \beta }.
             </me>
             Why is this so shocking? Well, observe that there is a <m>t</m> in the amplitude of the <m>\sin </m> function which means that this solution oscillates but is <em>unbounded</em>. This resonance occurs when the intrinsic frequency of the spring matches the forcing frequency and explains many tragic disasters (like suspension bridges being destroyed by the wind blowing in certain frequencies). Examining the prior solutions show that all other solutions (with bounded forcing term) are in fact bounded solutions and most experience exponential decay (which is certainly good for bridges and other things!). </p>
         </statement>

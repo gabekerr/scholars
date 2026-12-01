@@ -1,0 +1,22 @@
+WARNING : Using CLI version 2.57.0 but project's `requirements.txt`
+WARNING : is configured to use 1.5.2. Consider either installing
+WARNING : CLI version 1.5.2 or running `pretext update-project`
+WARNING : to update `requirements.txt` and other managed files to match 2.57.0.
+WARNING : The "liblouis" executable is no longer used by PreTeXt (braille is now translated with the `louis` Python bindings); you can remove it from your executables.ptx file.
+WARNING : The "pdfsvg" executable is no longer used by PreTeXt (PDFs are now converted with the pyMuPDF library); you can remove it from your executables.ptx file.
+WARNING : The "pdfpng" executable is no longer used by PreTeXt (PDFs are now converted with the pyMuPDF library); you can remove it from your executables.ptx file.
+INFO    : Since no target was supplied, we will use "web".
+
+INFO    : Now preparing local server to preview your project directory `/workspaces/scholars`.
+INFO    :   (Reminder: use `pretext deploy` to deploy your built project to a public
+INFO    :   GitHub Pages site that can be shared with readers who cannot access your
+INFO    :   personal computer.)
+INFO    : 
+INFO    : starting server ...
+INFO    : Running in a codespace, so using a subprocess server.
+INFO    : Starting PreTeXt web server
+INFO    : Added pretext web server entry 01a1f0cf6e 4289 8128 localhost
+
+INFO    : Server will soon be available at https://jubilant-space-palm-tree-4x44q56pq5w279q9-8128.app.github.dev
+INFO    : Opening browser for target `web` at https://jubilant-space-palm-tree-4x44q56pq5w279q9-8128.app.github.dev/output/web
+INFO    : 
