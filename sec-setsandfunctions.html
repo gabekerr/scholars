@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Sets and Functions Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: true,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Mathematical Scholars Calculus 3">
+<meta property="og:title" content="Mathematical Scholars Calculus 3">
+<meta property="book:title" content="Mathematical Scholars Calculus 3">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.4';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="ms-calculus-3.html"><span class="title">Mathematical Scholars Calculus 3</span></a></div>
+<p class="byline">Gabriel Kerr</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-arithmetic.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-basics.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-equation.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\diff}{\text{d}}
+\newcommand{\mb}[1]{\mathbf{#1}}
+\newcommand{\coord}[2]{[#1]^{#2}}
+\newcommand{\chart}[2]{[#1]_{#2}}
+\newcommand{\twovec}[2]{\left[ \begin{matrix} #1 \\ #2 \end{matrix} \right]}
+\newcommand{\threevec}[3]{\left[ \begin{matrix} #1 \\ #2 \\ #3 \end{matrix} \right]}
+\newcommand{\im}{{\text{im}}}
+\newcommand{\cob}[3]{[#1]^{#3}_{#2}}
+\newcommand{\rk}{\textnormal{rank}}
+\newcommand{\nullity}{\textnormal{nullity}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-basics.html" class="internal"><span class="codenumber">1</span> <span class="title">Over(re)view</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-basics">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-arithmetic.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Arithmetic Review</span></a></div>
+<ul id="ptx-toc-group-sec-arithmetic" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-arithmetic.html#exe-arithmetic-review" class="internal"><span class="codenumber">1.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-setsandfunctions.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Sets and Functions Review</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-setsandfunctions"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-setsandfunctions.html#exe-setsandfunctions" class="internal"><span class="codenumber">1.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-equation.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Equations Review</span></a></div>
+<ul id="ptx-toc-group-sec-equation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-equation.html#sec-equation-3" class="internal"><span class="codenumber">1.3.1</span> <span class="title">General First Order ODE</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-equation.html#exe-equation" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-algebra.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Algebra</span></a></div>
+<ul id="ptx-toc-group-ch-linear-algebra" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices1.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Matrices I</span></a></div>
+<ul id="ptx-toc-group-sec-matrices1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices1.html#exe-matrices1" class="internal"><span class="codenumber">2.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces1.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Vector Spaces I</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces1.html#exe-vectorspaces1" class="internal"><span class="codenumber">2.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations1.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Linear Transformations I</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations1.html#exe-lineartransformations1" class="internal"><span class="codenumber">2.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices2.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Matrices II</span></a></div>
+<ul id="ptx-toc-group-sec-matrices2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowechelon" class="internal"><span class="codenumber">2.4.1</span> <span class="title">Row Echelon Form</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowreduction" class="internal"><span class="codenumber">2.4.2</span> <span class="title">Row Reduction</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices2.html#exe-matrices2" class="internal"><span class="codenumber">2.4.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces2.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Vector Spaces II</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-linearindependence" class="internal"><span class="codenumber">2.5.1</span> <span class="title">Independence and Dimension</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-annihilators" class="internal"><span class="codenumber">2.5.2</span> <span class="title">Annihilators</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces2.html#exe-vectorspaces2" class="internal"><span class="codenumber">2.5.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations2.html" class="internal"><span class="codenumber">2.6</span> <span class="title">Linear Transformations II</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations2.html#exe-lineartransformations2" class="internal"><span class="codenumber">2.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices3.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Matrices III</span></a></div>
+<ul id="ptx-toc-group-sec-matrices3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-elementarymatrices" class="internal"><span class="codenumber">2.7.1</span> <span class="title">Elementary Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-determinants" class="internal"><span class="codenumber">2.7.2</span> <span class="title">Determinants</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-proofofthm" class="internal"><span class="codenumber">2.7.3</span> <span class="title">Proof of Theorem 2.7.10</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-inverseformula" class="internal"><span class="codenumber">2.7.4</span> <span class="title">Formula for the Inverse</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices3.html#exe-matrices3" class="internal"><span class="codenumber">2.7.5</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-geometry.html" class="internal"><span class="codenumber">3</span> <span class="title">Linear Geometry</span></a></div>
+<ul id="ptx-toc-group-ch-linear-geometry" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom1.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Geometry I</span></a></div>
+<ul id="ptx-toc-group-sec-geom1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-transpose" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Transpose Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-dotproduct" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Dot Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-otherexamples" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Other Examples</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom1.html#exe-geom1" class="internal"><span class="codenumber">3.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom2.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Geometry II</span></a></div>
+<ul id="ptx-toc-group-sec-geom2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom2.html#exe-geom2" class="internal"><span class="codenumber">3.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-operators.html" class="internal"><span class="codenumber">4</span> <span class="title">Linear Operators</span></a></div>
+<ul id="ptx-toc-group-ch-linear-operators" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-diag1.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Diagonalization</span></a></div>
+<ul id="ptx-toc-group-sec-diag1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-eigenvalueproblem" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Eigenvalue Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#sec-diag1-4" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Eigenvector Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-diagprob" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Diagonalization Problem</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-diag1.html#exe-diag1" class="internal"><span class="codenumber">4.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-jnf.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Jordan Normal Form</span></a></div>
+<ul id="ptx-toc-group-sec-jnf" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-jnf.html#exe-jnf" class="internal"><span class="codenumber">4.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-spectral.html" class="internal"><span class="codenumber">4.3</span> <span class="title">The Spectral Theorem</span></a></div>
+<ul id="ptx-toc-group-sec-spectral" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-quadraticforms" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Quadratic Forms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-covmat" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Covariance Matrices</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-spectral.html#exe-spectral" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-ordinary-differential-equations.html" class="internal"><span class="codenumber">5</span> <span class="title">Ordinary Differential Equations</span></a></div>
+<ul id="ptx-toc-group-ch-ordinary-differential-equations" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-paths.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Paths</span></a></div>
+<ul id="ptx-toc-group-sec-paths" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#sec-paths-3" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Curves vs. Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-tangentvectors" class="internal"><span class="codenumber">5.1.2</span> <span class="title">Tangent Vectors of Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-curvegeometry" class="internal"><span class="codenumber">5.1.3</span> <span class="title">The Geometry of Curves</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-paths.html#exe-paths" class="internal"><span class="codenumber">5.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode1.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Linear Constant Coefficient ODE I</span></a></div>
+<ul id="ptx-toc-group-sec-lincode1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode1.html#exe-lincode1" class="internal"><span class="codenumber">5.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode2.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Linear Constant Coefficient ODE II</span></a></div>
+<ul id="ptx-toc-group-sec-lincode2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode2.html#exe-lincode2" class="internal"><span class="codenumber">5.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode3.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Linear Constant Coefficient ODE III</span></a></div>
+<ul id="ptx-toc-group-sec-lincode3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-lincode3.html#subsec-hode" class="internal"><span class="codenumber">5.4.1</span> <span class="title">Higher order linear ODE’s</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode3.html#exe-lincode3" class="internal"><span class="codenumber">5.4.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-linode.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Linear Ordinary Differential Equations</span></a></div>
+<ul id="ptx-toc-group-sec-linode" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-matrixexp" class="internal"><span class="codenumber">5.5.1</span> <span class="title">The Matrix Exponential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-higherode2" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Higher order linear ODE’s II</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-powerseries" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Power Series Methods</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-linode.html#exe-linode" class="internal"><span class="codenumber">5.5.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-laplace.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Laplace Transforms</span></a></div>
+<ul id="ptx-toc-group-sec-laplace" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-laplace.html#exe-laplace" class="internal"><span class="codenumber">5.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-setsandfunctions">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Sets and Functions Review</span>
+</h1>
+<div class="para" id="sec-setsandfunctions-2">The concept of a function is truly the megastar of much of mathematics. A function gives two separate structures (e.g. sets, spaces, etc.) permission to talk to each other and relate their properties. So it is of great importance that we are comfortable with some basic vocabulary concerning functions. In order to become so, we also require knowledge of some basic set theory notation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-set"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="def-set-2-1">A <dfn class="terminology">set</dfn> is a collection of elements. We write <span class="process-math">\(a \in A \)</span> to denote that the element <span class="process-math">\(a \)</span> is in the set <span class="process-math">\(A \text{.}\)</span> A set <span class="process-math">\(A_0 \)</span> is a <dfn class="terminology">subset</dfn> of <span class="process-math">\(A \text{,}\)</span> written  <span class="process-math">\(A_0 \subseteq A \text{,}\)</span> if all elements in <span class="process-math">\(A_0 \)</span> are also in <span class="process-math">\(A \text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-set-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.2.1"><a tabindex="-1" href="#def-set" title="Copy heading and permalink for Definition 1.2.1" aria-label="Copy heading and permalink for Definition 1.2.1">🔗</a></div>
+</article>
+<details id="sec-setsandfunctions-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Natural numbers as a set.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-setsandfunctions-4-2-1">The set of natural numbers <span class="process-math">\(\mathbb{N} \)</span> is one of the first sets we learn to work with. Examples of subsets include the even numbers <span class="process-math">\(2\mathbb{N} = \{0, 2, 4, \cdots\} \text{,}\)</span> the numbers between <span class="process-math">\(0 \)</span> and <span class="process-math">\(n \)</span> <span class="process-math">\([n] = \{0,1, \ldots, n\} \)</span> and the empty set <span class="process-math">\(\emptyset \)</span> which, as its name suggests, is the set with no elements. To denote that these are subsets, one would write <span class="process-math">\([n] \subset \mathbb{N}\)</span> or <span class="process-math">\(\emptyset \subset \mathbb{N}\text{.}\)</span> Of course, negative integers are not natural numbers, so the integers do <em class="emphasis">not</em> form a subset of the naturals. We can denote this fact by <span class="process-math">\(\mathbb{Z} \not\subset \mathbb{N}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.2: Natural numbers as a set"><a tabindex="-1" href="#sec-setsandfunctions-4" title="Copy heading and permalink for Example 1.2.2: Natural numbers as a set" aria-label="Copy heading and permalink for Example 1.2.2: Natural numbers as a set">🔗</a></div>
+</article></details>
+<div class="para" id="sec-setsandfunctions-5">Useful operations on subsets are intersection and union.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-intuni"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="def-intuni-2-1">
+<div class="para">Given subsets <span class="process-math">\(A_0, A_1 \subseteq A \)</span> their <dfn class="terminology">intersection</dfn> is</div>
+<div class="displaymath process-math" id="def-intuni-2-1-3">
+\begin{equation*}
+A_0 \cap A_1 = \{ a \in A : a \in A_0  \text{ and } a \in A_1 \} 
+\end{equation*}
+</div>
+<div class="para">while their <dfn class="terminology">union</dfn> is</div>
+<div class="displaymath process-math" id="def-intuni-2-1-5">
+\begin{equation*}
+A_0 \cup A_1 = \{ a \in A : a \in A_0  \text{ or } a \in A_1 \} 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-intuni-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.2.3"><a tabindex="-1" href="#def-intuni" title="Copy heading and permalink for Definition 1.2.3" aria-label="Copy heading and permalink for Definition 1.2.3">🔗</a></div>
+</article>
+<div class="para" id="sec-setsandfunctions-7">Given a pair of sets, we may produce many other sets even if they do not live in the same larger set. A standard construction that we will often encounter is the product of two sets <span class="process-math">\(A \)</span> and <span class="process-math">\(B \text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-productset"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="def-productset-2-1">
+<div class="para">The <dfn class="terminology">product set</dfn> of <span class="process-math">\(A \)</span> and <span class="process-math">\(B \)</span> is the set of ordered pairs</div>
+<div class="displaymath process-math" id="def-productset-2-1-4">
+\begin{equation*}
+A \times B = \{(a, b) : a \in A \text{ and } b \in B \} \text{.}
+\end{equation*}
+</div>
+<div class="para">For a positive integer <span class="process-math">\(n \text{,}\)</span> we denote by <span class="process-math">\(A^n \)</span> the <span class="process-math">\(n \)</span>-fold product of <span class="process-math">\(A \)</span> with itself consisting of <span class="process-math">\(n \)</span>-tuples <span class="process-math">\((a_1, a_2, \ldots, a_n) \text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-productset-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.2.4"><a tabindex="-1" href="#def-productset" title="Copy heading and permalink for Definition 1.2.4" aria-label="Copy heading and permalink for Definition 1.2.4">🔗</a></div>
+</article>
+<div class="para" id="sec-setsandfunctions-9">This definition, while coming to us from the abstract viewpoint, gives us our first glimpse of one of the central objects of calculus. As such, we obtain a computational and geometric structure.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-setsandfunctions-10" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Product sets.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-setsandfunctions-10-2-1">
+<div class="para">We write <span class="process-math">\(\mathbb{R}^n \)</span> and <span class="process-math">\(\mathbb{C}^n \)</span> for <span class="process-math">\(n \)</span>-dimensional real (or Euclidean) and complex space. The points of <span class="process-math">\(\mathbb{R}^n \)</span> are <span class="process-math">\(n \)</span>-tuples of real numbers <span class="process-math">\((r_1, r_2, \ldots, r_n) \)</span> (although in some contexts, we will write them as columns instead of rows). The cases of the real line <span class="process-math">\(\mathbb{R} = \mathbb{R}^1 \)</span> and the Cartesian plane <span class="process-math">\(\mathbb{R}^2 \)</span> or most likely very familiar to you by now. Three dimensional space can also be given Cartesian coordinates by considering</div>
+<div class="displaymath process-math" id="sec-setsandfunctions-10-2-1-9">
+\begin{equation*}
+\mathbb{R}^3 = \{ (x, y, z) : x, y, z \text{ real numbers} \} 
+\end{equation*}
+</div>
+<div class="para">Here we take <span class="process-math">\(z \)</span> to be a height coordinate and place the Cartesian plane <span class="process-math">\((x,y) \)</span> flat at height zero <span class="process-math">\((x, y, 0) \text{.}\)</span> We do this so that, looking downward at the plane, the positive <span class="process-math">\(x\)</span>-axis moves counter-clockwise towards the positive <span class="process-math">\(y \)</span>-axis. This method of orienting three space is called the ‘Right-hand rule’.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-10-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.5: Product sets"><a tabindex="-1" href="#sec-setsandfunctions-10" title="Copy heading and permalink for Example 1.2.5: Product sets" aria-label="Copy heading and permalink for Example 1.2.5: Product sets">🔗</a></div>
+</article></details>
+<div class="para" id="sec-setsandfunctions-11">Now let us bring in our megastar, the function, by defining it abstractly.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-function"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.6</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="def-function-2-1">
+<div class="para">A <dfn class="terminology">function</dfn> <span class="process-math">\(f \)</span> from the set <span class="process-math">\(A \)</span> to the set <span class="process-math">\(B \)</span> is a subset <span class="process-math">\(gr_f \)</span> of <span class="process-math">\(A \times B \)</span> which satisfies the property :</div>
+<ul class="disc" id="def-function-2-1-7">
+<li id="def-function-2-1-7-1">
+<div class="para" id="p-derived-def-function-2-1-7-1">Given any element <span class="process-math">\(a \)</span> in <span class="process-math">\(A \text{,}\)</span> there exists a unique pair <span class="process-math">\((a, b) \)</span> in <span class="process-math">\(gr_f \text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-function-2-1-7-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">The element <span class="process-math">\(b \)</span> from the pair <span class="process-math">\((a, b) \)</span> is written <span class="process-math">\(f(a) \)</span> and we think of <span class="process-math">\(f \)</span> as assigning <span class="process-math">\(a \)</span> to <span class="process-math">\(b \text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-function-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.2.6"><a tabindex="-1" href="#def-function" title="Copy heading and permalink for Definition 1.2.6" aria-label="Copy heading and permalink for Definition 1.2.6">🔗</a></div>
+</article>
+<div class="para logical" id="sec-setsandfunctions-13">
+<div class="para">The notation for this setup is</div>
+<div class="displaymath process-math" id="notation1">
+\begin{equation}
+f: A \longrightarrow B \tag{1.2.1}
+\end{equation}
+</div>
+<div class="para">and the vocabulary around this is</div>
+<ol class="decimal" id="sec-setsandfunctions-13-2">
+<li id="sec-setsandfunctions-13-2-1">
+<div class="para" id="p-derived-sec-setsandfunctions-13-2-1">
+<span class="process-math">\(gr_f \)</span> is called the <dfn class="terminology">graph</dfn> of <span class="process-math">\(f \text{,}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#sec-setsandfunctions-13-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-setsandfunctions-13-2-2">
+<div class="para" id="p-derived-sec-setsandfunctions-13-2-2">
+<span class="process-math">\(A \)</span> is called the <dfn class="terminology">domain</dfn> of <span class="process-math">\(f \text{,}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#sec-setsandfunctions-13-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="sec-setsandfunctions-13-2-3">
+<div class="para" id="p-derived-sec-setsandfunctions-13-2-3">
+<span class="process-math">\(B \)</span> is called the <dfn class="terminology">codomain</dfn> of <span class="process-math">\(f \text{,}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#sec-setsandfunctions-13-2-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="sec-setsandfunctions-13-2-4">
+<div class="para" id="p-derived-sec-setsandfunctions-13-2-4">the set of elements <span class="process-math">\(b \)</span> in <span class="process-math">\(B \)</span> that can be written in the form <span class="process-math">\(f(a) \)</span> for some <span class="process-math">\(a \)</span> in <span class="process-math">\(A \)</span> is called the <dfn class="terminology">range</dfn> or <dfn class="terminology">image</dfn> of <span class="process-math">\(f \text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#sec-setsandfunctions-13-2-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-setsandfunctions-14">An astute student may object and note that <span class="process-math">\(f \)</span> is defined to <em class="emphasis">be</em> <span class="process-math">\(gr_f \text{,}\)</span> so why would we call <span class="process-math">\(gr_f \)</span> the graph of the function and not just the function itself? The answer may not satisfy, but in fact a function is often thought of as an assignment, rather than a graph (even though it technically is a graph), so we differentiate the language in order to express the different perspectives. Indeed, the definition given here is an abstract definition but it ties in directly to the computational side through formulas and the geometric perspective by considering the graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-1varfunction" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Functions of one real variable.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="ex-1varfunction-2-1">
+<div class="para">A calculus student spends nearly all of their time thinking about functions</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-function.html" id="eq-1varfunction">
+\begin{equation}
+f : (a,b) \to \mathbb{R}\tag{1.2.2}
+\end{equation}
+</div>
+<div class="para">where <span class="process-math">\((a,b) \)</span> is some interval in <span class="process-math">\(\mathbb{R} \text{.}\)</span> Note that, for these functions, the property <span class="process-math">\(\bullet\)</span> in <a href="sec-setsandfunctions.html#def-function" class="xref" data-knowl="./knowl/xref/def-function.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.2.6">Definition 1.2.6</a> is precisely the vertical line test for a function.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-1varfunction-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="ex-1varfunction-2-2">
+<div class="para">In a calculus course, the notation above is rare and functions are often written computationally in terms of a formula</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-1varfunction.html" id="ex-1varfunction-2-2-1">
+\begin{equation*}
+f(x) = x^2 + 1.
+\end{equation*}
+</div>
+<div class="para">or referred to as <span class="process-math">\(y \)</span> as in:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-1varfunction.html" id="ex-1varfunction-2-2-3">
+\begin{equation*}
+\text{`Consider the function } y = x^2 + 1 \text{'}.
+\end{equation*}
+</div>
+<div class="para">This last statement is actually talking about the abstract definition of a function, namely, its graph:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-1varfunction.html" id="ex-1varfunction-2-2-4">
+\begin{equation*}
+gr_f = \{(x, y) : y = x^2 + 1 \} = \{(x, y) : y = f(x) \}.
+\end{equation*}
+</div>
+<div class="para">Note that we did not define the domain of <span class="process-math">\(f(x) \)</span> here, and it could indeed be any subset of <span class="process-math">\(\mathbb{R} \)</span> and the most general set would be <span class="process-math">\(\mathbb{R} \)</span> itself. We did define the codomain of <span class="process-math">\(f \)</span> as <span class="process-math">\(\mathbb{R} \)</span> in <a href="sec-setsandfunctions.html#eq-1varfunction" class="xref" data-knowl="./knowl/xref/eq-1varfunction.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.2">(1.2.2)</a>, but, if we take the domain to be  <span class="process-math">\(\mathbb{R} \text{,}\)</span> we can compute the range to be <span class="process-math">\((1, \infty) \text{.}\)</span> We see that the codomain and range of a function may indeed be distinct.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-1varfunction-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.7: Functions of one real variable"><a tabindex="-1" href="#ex-1varfunction" title="Copy heading and permalink for Example 1.2.7: Functions of one real variable" aria-label="Copy heading and permalink for Example 1.2.7: Functions of one real variable">🔗</a></div>
+</article></details>
+<div class="para" id="sec-setsandfunctions-16">The difference between the codomain and range seen in <a href="sec-setsandfunctions.html#ex-1varfunction" class="xref" data-knowl="./knowl/xref/ex-1varfunction.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.2.7: Functions of one real variable">Example 1.2.7</a> leads to a few special definitions which will arise repeatedly throughout this course.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-functionprops"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="def-functionprops-2-1">
+<div class="para">Let <span class="process-math">\(f : A \to B \)</span> be a function.</div>
+<ol class="decimal" id="def-functionprops-2-1-2">
+<li id="def-functionprops-2-1-2-1">
+<div class="para" id="p-derived-def-functionprops-2-1-2-1">We say that <span class="process-math">\(f \)</span> is <dfn class="terminology">one-to-one</dfn> (or 1-1) if the equality <span class="process-math">\(f(a_0) = f(a_1) \)</span> implies that <span class="process-math">\(a_0 = a_1 \text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#def-functionprops-2-1-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="def-functionprops-2-1-2-2">
+<div class="para" id="p-derived-def-functionprops-2-1-2-2">We say that <span class="process-math">\(f \)</span> is <dfn class="terminology">onto</dfn> if <span class="process-math">\(B \)</span> is the range of <span class="process-math">\(f \text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#def-functionprops-2-1-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="def-functionprops-2-1-2-3">
+<div class="para" id="p-derived-def-functionprops-2-1-2-3">We say that <span class="process-math">\(f \)</span> is a <dfn class="terminology">one-to-one correspondence</dfn> if it is both one-to-one and onto.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#def-functionprops-2-1-2-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="para">The element <span class="process-math">\(b \)</span> from the pair <span class="process-math">\((a, b) \)</span> is written <span class="process-math">\(f(a) \)</span> and we think of <span class="process-math">\(f \)</span> as assigning <span class="process-math">\(a \)</span> to <span class="process-math">\(b \text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-functionprops-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.2.8"><a tabindex="-1" href="#def-functionprops" title="Copy heading and permalink for Definition 1.2.8" aria-label="Copy heading and permalink for Definition 1.2.8">🔗</a></div>
+</article>
+<div class="para" id="sec-setsandfunctions-18">One should think of one-to-one functions as including one set into another and onto functions as covering one set by another. A one-to-one correspondence should be thought of as an exact element to element matching from the domain to the codomain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-setsandfunctions-19" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">One-to-one and onto functions.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-setsandfunctions-19-2-1">
+<div class="para">As it turns out, functions can satisfy none, some or all of the properties in <a href="sec-setsandfunctions.html#def-functionprops" class="xref" data-knowl="./knowl/xref/def-functionprops.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.2.8">Definition 1.2.8</a>. Indeed, consider the following list of functions:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-functionprops.html" id="sec-setsandfunctions-19-2-1-2">
+\begin{align*}
+f_1 : \mathbb{R} \amp \to \mathbb{R} \amp f(x) \amp = x^2 \amp \text{neither one-to-one nor onto} \\
+f_2 : \mathbb{N} \amp \to \mathbb{R} \amp f(x) \amp = x \amp \text{one-to-one but not onto} \\
+f_3 : \mathbb{R} \amp \to \mathbb{R} \amp f(x) \amp = x^3 - x \amp \text{onto but not one-to-one} \\
+f_4 : \mathbb{R} \amp \to \mathbb{R} \amp f(x) \amp = x^3 \amp \text{one-to-one and onto} = \text{one-to-one correspondence} 
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-19-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.9: One-to-one and onto functions"><a tabindex="-1" href="#sec-setsandfunctions-19" title="Copy heading and permalink for Example 1.2.9: One-to-one and onto functions" aria-label="Copy heading and permalink for Example 1.2.9: One-to-one and onto functions">🔗</a></div>
+</article></details>
+<div class="para" id="sec-setsandfunctions-20">In the previous section, we reviewed ways of combining numbers and it is the case the functions can be combined as well using composition. However, for two functions <span class="process-math">\(f \)</span> and <span class="process-math">\(g \)</span> to admit a composition <span class="process-math">\(g \circ f \text{,}\)</span> we must have that the codomain of <span class="process-math">\(f \)</span> is the domain of <span class="process-math">\(g \)</span> (or at least contained in the domain).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-20" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-functioncomp"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.10</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="def-functioncomp-2-1">
+<div class="para">Given functions <span class="process-math">\(f : A \to B \)</span> and <span class="process-math">\(g: B \to C \)</span> the composite function <span class="process-math">\(g \circ f : A \to C \)</span> is defined by the formula</div>
+<div class="displaymath process-math" id="def-functioncomp-2-1-4">
+\begin{equation*}
+(g\circ f) (a) = g( f(a)).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-functioncomp-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1.2.10"><a tabindex="-1" href="#def-functioncomp" title="Copy heading and permalink for Definition 1.2.10" aria-label="Copy heading and permalink for Definition 1.2.10">🔗</a></div>
+</article>
+<div class="para logical" id="sec-setsandfunctions-22">
+<div class="para">It is the case that composition is associative, but commutativity is sometimes not even a sensible property, and when it is, it often fails to hold. Another property that we will often want (and rarely have) is the existence of an inverse function. To explain this concept, we need the notation of the identity function</div>
+<div class="displaymath process-math" id="sec-setsandfunctions-22-1">
+\begin{equation*}
+1_A : A \longrightarrow A 
+\end{equation*}
+</div>
+<div class="para">which by definition gives <span class="process-math">\(1_A (a) = a \)</span> for all elements <span class="process-math">\(a \)</span> of <span class="process-math">\(A \text{.}\)</span> It is not hard to see that given any <span class="process-math">\(f : A \to B \)</span> the identity functions act as identities with respect to composition</div>
+<div class="displaymath process-math" id="sec-setsandfunctions-22-6">
+\begin{equation*}
+1_B \circ f = f = f \circ 1_A \text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-22" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-setsandfunctions-23">
+<div class="para">An <dfn class="terminology">inverse function</dfn> of <span class="process-math">\(f \)</span> is a function <span class="process-math">\(g : B \to A \)</span> (or <span class="process-math">\(f^{-1} \)</span>) which satisfies the equations</div>
+<div class="displaymath process-math" id="sec-setsandfunctions-23-5">
+\begin{align}
+g \circ f \amp = 1_A, \tag{1.2.3}\\
+f \circ g \amp = 1_B.\tag{1.2.4}
+\end{align}
+</div>
+<div class="para">The following is a useful and basic result.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-23" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="prop-invertible"><h2 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.11</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="prop-invertible-1-1">A function <span class="process-math">\(f : A \to B \)</span> has an inverse function if and only if it is a one-to-one correspondence. In this case, its inverse is unique.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-invertible-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 1.2.11"><a tabindex="-1" href="#prop-invertible" title="Copy heading and permalink for Proposition 1.2.11" aria-label="Copy heading and permalink for Proposition 1.2.11">🔗</a></div>
+</article>
+<details id="prop-invertible-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="prop-invertible-2-1">
+<div class="para">We need to show both that a one-to-one correspondence has an inverse and that a function with an inverse is a one-to-one correspondence. Let’s start with the latter and assume <span class="process-math">\(f \)</span> has an inverse <span class="process-math">\(g \text{.}\)</span> To see that <span class="process-math">\(f \)</span> is one-to-one, suppose <span class="process-math">\(f(a_0) = f(a_1) \text{.}\)</span> Then</div>
+<div class="displaymath process-math" id="prop-invertible-2-1-5">
+\begin{equation*}
+a_0 = 1_A (a_0) = (g \circ f) (a_0) = g(f(a_0)) = g(f(a_1)) = (g \circ f) (a_1) = 1_A (a_1) = a_1,
+\end{equation*}
+</div>
+<div class="para">showing that <span class="process-math">\(f \)</span> is one-to-one. To see that <span class="process-math">\(f \)</span> is onto, simply observe that for any <span class="process-math">\(b \in B \text{,}\)</span> we have that <span class="process-math">\(b = 1_B (b) = (f \circ g) (b) = f (g(b)) \)</span> so that <span class="process-math">\(b \)</span> is in the range of <span class="process-math">\(f \)</span> and <span class="process-math">\(f \)</span> is onto.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-invertible-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prop-invertible-2-2">Now for the converse. Suppose <span class="process-math">\(f \)</span> is a one-to-one correspondence and let <span class="process-math">\(b \)</span> be any element of <span class="process-math">\(B \text{.}\)</span> Then, since <span class="process-math">\(f \)</span> is onto, there is some <span class="process-math">\(a \)</span> in <span class="process-math">\(A \)</span> with <span class="process-math">\(f(a) = b \text{.}\)</span> We define <span class="process-math">\(g(b) = a \text{.}\)</span> To see that this makes sense, we need to verify (*) in <a href="sec-setsandfunctions.html#def-function" class="xref" data-knowl="./knowl/xref/def-function.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.2.6">Definition 1.2.6</a> and show that <span class="process-math">\(a \)</span> is unique. But if <span class="process-math">\(f(a^\prime) = b \)</span> for some other <span class="process-math">\(a^\prime \)</span> in <span class="process-math">\(A \text{,}\)</span> then <span class="process-math">\(f \)</span> is not one-to-one, so <span class="process-math">\(a \)</span> must be unique implying <span class="process-math">\(g \)</span> is a function. It is clear that <span class="process-math">\((g \circ f) (a) = g(b) = a \)</span> so that <span class="process-math">\(g \circ f = 1_A \)</span> and <span class="process-math">\((f \circ g) (b) = f(a) = b \)</span> so that <span class="process-math">\(f \circ g = 1_B \text{.}\)</span> Thus <span class="process-math">\(g \)</span> is an inverse function to <span class="process-math">\(f \text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-invertible-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="prop-invertible-2-3">
+<div class="para">For the last statement about the uniqueness of the function <span class="process-math">\(g \text{,}\)</span> one considers what would happen if <span class="process-math">\(h \)</span> were another inverse. Then for any <span class="process-math">\(b \)</span> in <span class="process-math">\(B \text{,}\)</span>
+</div>
+<div class="displaymath process-math" id="prop-invertible-2-3-5">
+\begin{equation*}
+h(b) = (h \circ 1_B ) (b) = (h \circ f \circ g) (b) = (1_A \circ g) (b) = 1_A (g(b)) = g(b).
+\end{equation*}
+</div>
+<div class="para">But this means that <span class="process-math">\(h = g \)</span> as a function and <span class="process-math">\(g \)</span> is the unique inverse.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-invertible-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 1.2.11.1"><a tabindex="-1" href="#prop-invertible-2" title="Copy heading and permalink for Proof 1.2.11.1" aria-label="Copy heading and permalink for Proof 1.2.11.1">🔗</a></div>
+</article></details>
+<details id="ex-bijection1" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A function and its inverse.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="ex-bijection1-2-1">
+<div class="para">Consider the function <span class="process-math">\(f(x) = \frac{x - 1}{x + 1} \)</span> as a function from <span class="process-math">\(\mathbb{R} - \{-1\} \)</span> to <span class="process-math">\(\mathbb{R} - \{1\} \text{.}\)</span> We note that <span class="process-math">\(f(x) = 1 - \frac{2}{x + 1} \)</span> and that its derivative is <span class="process-math">\(\frac{2}{(x + 1)^2} \gt 0 \text{.}\)</span> So it is an increasing function which implies it is one-to-one (the conclusion made is true, but the argument has a flaw... why?). Encouraged by this, we can compute an inverse to <span class="process-math">\(f(x) \text{.}\)</span> Since <span class="process-math">\(y = f(x) = 1 - \frac{2}{x + 1} \)</span> we have</div>
+<div class="displaymath process-math" id="ex-bijection1-2-1-8">
+\begin{equation*}
+\frac{1 - y}{2} = \frac{1}{x + 1}
+\end{equation*}
+</div>
+<div class="para">So that <span class="process-math">\(x = \frac{2}{1 - y} - 1 = \frac{1 + y}{1 - y} \text{.}\)</span> Thus</div>
+<div class="displaymath process-math" id="ex-bijection1-2-1-10">
+\begin{equation*}
+g(y) = \frac{1+y}{1 - y}
+\end{equation*}
+</div>
+<div class="para">gives an inverse.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-bijection1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.12: A function and its inverse"><a tabindex="-1" href="#ex-bijection1" title="Copy heading and permalink for Example 1.2.12: A function and its inverse" aria-label="Copy heading and permalink for Example 1.2.12: A function and its inverse">🔗</a></div>
+</article></details>
+<div class="para logical" id="sec-setsandfunctions-26">
+<div class="para">The types of functions one often begins to explore after the first year of calculus are so called <dfn class="terminology">vector valued functions</dfn>&gt; which are usually thought of as functions</div>
+<div class="displaymath process-math" id="eq-1vvfunction">
+\begin{equation}
+f : U \to \mathbb{R}^m  \tag{1.2.5}
+\end{equation}
+</div>
+<div class="para">where <span class="process-math">\(U \subseteq \mathbb{R}^n\text{.}\)</span> These functions can be, and often are, written in coordinates as</div>
+<div class="displaymath process-math" id="sec-setsandfunctions-26-4">
+\begin{equation*}
+f(x_1, \ldots, x_n) = \left( f_1 (x_1, \ldots, x_n), \ldots, f_m (x_1, \ldots , x_n) \right).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-26" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-setsandfunctions-27">
+<div class="para">Vector valued functions where either <span class="process-math">\(n = 1 \)</span> or <span class="process-math">\(m = 1 \)</span> occupy a large part of our attention and have special names. If both <span class="process-math">\(m = 1 \)</span> and <span class="process-math">\(n = 1 \)</span> we are in the setting of one variable calculus. When just <span class="process-math">\(n = 1 \text{,}\)</span> but <span class="process-math">\(m \)</span> is potentially larger, we call the function <span class="process-math">\(f(x) \)</span> a <dfn class="terminology">path</dfn> and its image (or range) a <dfn class="terminology">curve</dfn>. As we will see, such functions are the focal point of ordinary differential equations. An example that one will have seen before is the parametrization of the unit circle</div>
+<div class="displaymath process-math" id="eq-circlepara">
+\begin{equation}
+f(\theta) = (\cos \theta , \sin \theta), \text{ where } 0 \leq \theta \lt 2\pi. \tag{1.2.6}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-27" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-setsandfunctions-28">
+<div class="para">On the other hand, when <span class="process-math">\(m = 1 \)</span> and <span class="process-math">\(n \)</span> is potentially larger, we call <span class="process-math">\(f(x_1, \ldots, x_n) \)</span> a <dfn class="terminology">scalar</dfn> function. Scalar functions are ubiquitous in mathematics and applications. Indeed, any system that is producing a single value which relies on several variables contains a scalar function. For example, the total energy <span class="process-math">\(H \)</span> of a particle of mass <span class="process-math">\(m \)</span> in a gravitational field <span class="process-math">\(g \)</span> will depend on that particles height <span class="process-math">\(q \)</span> and its momentum <span class="process-math">\(p \)</span> so that</div>
+<div class="displaymath process-math" id="sec-setsandfunctions-28-10">
+\begin{equation*}
+H(p, q) = \frac{p^2}{2m} + mgq .
+\end{equation*}
+</div>
+<div class="para">Thus <span class="process-math">\(H \)</span> is a scalar valued function. In fact, much of classical mechanics is guided by these types of functions.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-setsandfunctions-28" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="exercises" id="exe-setsandfunctions">
+<h2 class="heading hide-type">
+<span class="type">Exercises</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Exercises</span>
+</h2>
+<article class="exercise exercise-like" id="exe-setsandfunctions-1"><h3 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-setsandfunctions-1-1-1">Explain the claim in <a href="sec-setsandfunctions.html#ex-1varfunction" class="xref" data-knowl="./knowl/xref/ex-1varfunction.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.2.7: Functions of one real variable">Example 1.2.7</a> that the property <span class="process-math">\(\bullet\)</span> is the same as the vertical line test. Likewise, explain why one of these functions is one-to-one if and only if it survives the horizontal line test.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 1.2.1"><a tabindex="-1" href="#exe-setsandfunctions-1" title="Copy heading and permalink for Exercise 1.2.1" aria-label="Copy heading and permalink for Exercise 1.2.1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-setsandfunctions-2"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-setsandfunctions-2-1-1">Let <span class="process-math">\(f(x) = x + 2\pi \)</span> and <span class="process-math">\(g(x) = \sin (x) \)</span> both be considered as functions from <span class="process-math">\(\mathbb{R} \)</span> to <span class="process-math">\(\mathbb{R} \text{.}\)</span> Show that commutativity fails for their composition.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 1.2.2"><a tabindex="-1" href="#exe-setsandfunctions-2" title="Copy heading and permalink for Exercise 1.2.2" aria-label="Copy heading and permalink for Exercise 1.2.2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-setsandfunctions-3"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-setsandfunctions-3-1-1">What is the flaw in the argument in <a href="sec-setsandfunctions.html#ex-bijection1" class="xref" data-knowl="./knowl/xref/ex-bijection1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 1.2.12: A function and its inverse">Example 1.2.12</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 1.2.3"><a tabindex="-1" href="#exe-setsandfunctions-3" title="Copy heading and permalink for Exercise 1.2.3" aria-label="Copy heading and permalink for Exercise 1.2.3">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-setsandfunctions-4"><h3 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="exe-setsandfunctions-4-1">
+<div class="para" id="exe-setsandfunctions-4-1-1">A function <span class="process-math">\(f : A \to B \)</span> has a left inverse if <a href="sec-setsandfunctions.html#sec-setsandfunctions-23-5" class="xref" data-knowl="./knowl/xref/eq-leftinverse.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.3">(1.2.3)</a> holds for some <span class="process-math">\(g:B \to A \)</span> and a right inverse if equation <a href="sec-setsandfunctions.html#sec-setsandfunctions-23-5" class="xref" data-knowl="./knowl/xref/eq-rightinverse.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.4">(1.2.4)</a> holds for some <span class="process-math">\(g : B \to A \text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exe-setsandfunctions-4-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="exe-setsandfunctions-4-2-1-1">Prove that <span class="process-math">\(f \)</span> has a left inverse if and only if it is one-to-one.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.2.4.a"><a tabindex="-1" href="#exe-setsandfunctions-4-2" title="Copy heading and permalink for Task 1.2.4.a" aria-label="Copy heading and permalink for Task 1.2.4.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-setsandfunctions-4-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="exe-setsandfunctions-4-3-1-1">Prove that <span class="process-math">\(f \)</span> has a right inverse if and only if it is onto.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.2.4.b"><a tabindex="-1" href="#exe-setsandfunctions-4-3" title="Copy heading and permalink for Task 1.2.4.b" aria-label="Copy heading and permalink for Task 1.2.4.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 1.2.4"><a tabindex="-1" href="#exe-setsandfunctions-4" title="Copy heading and permalink for Exercise 1.2.4" aria-label="Copy heading and permalink for Exercise 1.2.4">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-setsandfunctions-5"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-setsandfunctions-5-1-1">Inverse trigonometric functions are often used in a second semester calculus course. They are, however, frequently misunderstood because of their dependence on the subdomain of the original function. The standard range for <span class="process-math">\(\arcsin \)</span> is <span class="process-math">\(\left[-\frac{\pi}{2}, \frac{\pi}{2} \right] \text{.}\)</span> Give an alternative definition of <span class="process-math">\(\arcsin \)</span> as an inverse to <span class="process-math">\(\sin \)</span> by specifying another domain where <span class="process-math">\(\sin \)</span> is one-to-one. What is the domain of your new <span class="process-math">\(\arcsin \text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 1.2.5"><a tabindex="-1" href="#exe-setsandfunctions-5" title="Copy heading and permalink for Exercise 1.2.5" aria-label="Copy heading and permalink for Exercise 1.2.5">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-setsandfunctions-6"><h3 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="exe-setsandfunctions-6-1">
+<div class="para" id="exe-setsandfunctions-6-1-1">Write a formula for a function satisfying the following description:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exe-setsandfunctions-6-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="exe-setsandfunctions-6-2-1-1">A path parametrizing the <span class="process-math">\(y \)</span>-axis of three dimensional space <span class="process-math">\(\mathbb{R}^3 \text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-6-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.2.6.a"><a tabindex="-1" href="#exe-setsandfunctions-6-2" title="Copy heading and permalink for Task 1.2.6.a" aria-label="Copy heading and permalink for Task 1.2.6.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-setsandfunctions-6-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="exe-setsandfunctions-6-3-1-1">A scalar valued function describing the distance from a point <span class="process-math">\((x,y,z) \)</span> to the <span class="process-math">\(y \)</span>-axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-setsandfunctions-6-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.2.6.b"><a tabindex="-1" href="#exe-setsandfunctions-6-3" title="Copy heading and permalink for Task 1.2.6.b" aria-label="Copy heading and permalink for Task 1.2.6.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 1.2.6"><a tabindex="-1" href="#exe-setsandfunctions-6" title="Copy heading and permalink for Exercise 1.2.6" aria-label="Copy heading and permalink for Exercise 1.2.6">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercises 1.2"><a tabindex="-1" href="#exe-setsandfunctions" title="Copy heading and permalink for Exercises 1.2" aria-label="Copy heading and permalink for Exercises 1.2">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 1.2: Sets and Functions Review"><a tabindex="-1" href="#sec-setsandfunctions" title="Copy heading and permalink for Section 1.2: Sets and Functions Review" aria-label="Copy heading and permalink for Section 1.2: Sets and Functions Review">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-arithmetic.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-equation.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABgFBMVEUZlkYjHiBJpFaJu4h1s3cmIySYwpZnrGstmUvW5dOqy6ZGRkZaqWIAAAAhHB2307McFxk4oFA4NzfJ3MVRV1GIiYl2eHbl7eKhxp3B2L1HmVTh6t2qq6oVoUtpaGlOZ1G0tbSSl5M7RTowiUtNdlN+t4BwlnEUmkaNqYwAfwEIp09riGwVl0gUmkcUmkctnErr8ec5dEc8V0FOh1fExcMAf383VTo5ZkZdsWVAPj9BPkBdg2FammFVqlUUmkciIB9/f38Afz8A/wA+P0A+SEFIpllJpVpPqWYDhSUOm0YVqj8A/38A//8pnEYomkc6oVA6oE9gXV9ps3V//3////8QCw0AXAAAagAAfBAAixcAghQLiy4NjC4AjUYVlD8RkCwckjgqYDk/fz8qlTwillE8n1A2pFJAQT9fX2BAn1NCo1ZEq2Z/gYBnrW9rtHZ3wIaAf4CAin+BnX+eoKCAtn+/4b3//wDj8d8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACl+HKkAAAAgHRSTlP+//7+/v/+/v7+///+AP/+//7//v////7////+//7///////////9o/wMH/yyzzWn+/////wL/////////A0v/AgQB//+0y60pEgwCATFLssT/zQIB/wsMLwszFkwSDEps/wRtFr1j///cZMn/3Ln0////////Af8AAAAAAAAAADN3ZZgAAAl5SURBVHjatZqJd9q4FodtjMAgbIyQHSDYxkCAhJC1aSZtX+fNTJeZebMvb9/3fV/+/XclL5JsmfacSe85aU5S5/fdTVeSD4aT27cc57s//OPLL5qWZEdHR02ttSXrFdZovHj+249/wMUyM7LvN45z/Ku/tv7Tubg4YHbYyWzIbTwe97l1cxuNWqkVvuTsxvPzn3BBGQDE8y/6/wP1Q7COZKp+jmiV1C05uOZbL86LIIxM//3nfaZ+kJkKyePISYX7UjKV5DV7n546JwLwX+dnzc6BsHIUhT4A+nJ6BOGoVJ1m4xPn3RzwS2dtHQjvq/oFYdzX578K6LUb5847KeBL58cWFFUJQKs/zmusAZT7i7XUJyANgG877zdBcJ//KUC0UDVDVrl/edOegjgDvOgcdg6Ful5+LOm/JqD32TEAbpzzLkge5tapWuq+BiD0/62NAMpwY3z1o790Cv1OR68/VtdY63VKAPqNP/z6K8P5eb8keHjB/5UAr1jDuiZKARCC8b2XJf2LYRJR6s8K/bGqrwXURND4zU+N7/+tM1QACfE8jyCPTmX9/QHUAhofG+d9FRB4LkL+NAmQGQ3z9CgBiAq0rE17tdHoC8C58bJf0kfI+/1sOp1Nyde40NcF0LK2GIHhbW0JGo1PjT8NZcDGNJHp4SnYDHse7tcGYLU2GBGMCTiEV0c1ATQ+M3rDsdB/QDxkmibkfzYLkIu8oLbCrRWTxzhI/hWYaFsHGBhNEcGQJcg0OcGnkCtAbPpdvb5FmD6hLJuBZ271+gwwFhEMcQZA0EiIhe9FAOjqEkQR0/cCDjBdtNoDyId9Z5bpAwGcBwHkEUvxP99oWgnXh2aeQTvceVCHekC/ACQFABAu4YStdom1Yo/9L3geBQF24WlIUrvSQxzQ1wNMkxGI9zutPq8AqJouJNPjScXKIH0dACcgb8MyPxopS6y18ggmbppMhDiAtDUZKgE2KsCERnxk0n4rU5YAAQCgTNKjAiDrq4BhF5dCAAJCSXFIEYAYQYUVXwpArwrI22jc+UcpBMgSJFdMt2LKYQAoz0I/6QIAQBsAwmiJ4EKDeEFXGp/pkIMJRFylI8zHdYCuDIAkmWnVhG+muR2p07n1T0RUAA+ALwRVnwMkQn/cjWEVuwoDujFQpz8rAVa88DD4vl0uV3qAZN3+hpKUIQjIiy15A7aICoBFuQxgLn2OyfVbir4GAD9aq5gqDDaRk4LQbAVuvgpELyDqJwE2l68A8PUKvxhtthS5ouLIQ7GV52mLhD6bFqybYej5lJikreqXAWycpQMB/t0ESCIALVgx+fZS6DN5aKgomU0D/B6Ese1VAL2RAJRX1EbqWsQQmFJKvEd8CqUrERE4gMwSSnhbPS4lqAToVhYsDE2llmyyMZ9dPs/ZsAqmD8B58h6bixp9Bmh1a/Q5gW9sIgo+2lyXfyESJQ9mPsV868z0dYBROvH7o7I863gLe65bmh8QCshjf8adx9ygXI+bVX0OaKX63ao8I2yIOnUQ00d30ZQ5TzJ5VpRls7cX0NWoc8IqYluWcD6t64NpxDPP7Q55ZqzVlwHZKFNmAreAEZCY4OD81MeF82xrduv0GcBKAVXh3DZxEGRZgpkQzIazCAt10Hdz/X2Aen3LWtEg4J0P+aEHF8NU/lEWA/zSpb0afQGw9lkcBZ97KD1p+NA53G9FH6S0+gVgXwBNa4XTJCG21Wdpz7/n+kCoA1j7AuCn2qM48mmaokwWZemHonuZ/qChBzQYoCaA/FWLRSEENvn44AT5YnVBUPMnqRJYHWA0qneeW2yiIFsMsAw8VKwu+GHeK/TtQR2gtU+92aQYu1EQpY3Ej2N590NRhP82mB7Qspr73kFhGiGTZgDI0l3W/fwwNCn0OaASBACaVqu5x9owGEBaApBsuKn6XN42jIEGYO3Vj3zWinmK+IGSsPSwil+X/DfA7Cpgv34CznokkOcRWNq0k6p+icAA9epNWGFMn98CiHQ7ye9Bc0U/AyiEfQDQJ/6G6UMFAmpWDRaxRl8h7AFw/YQXk+mjyr6WE+yBKq8QagFtpp9wfU/VR6VDdcO2KwBB0AP4Wz3Q97k+Tm9h0gFJPlW6lGfIKJktAG2tsfxwfZf4Un3ZEY8oxwDkzieDin5BqANAfwZc33RhHcsHPHI9WWJTIaDYDsMaQg0gX1/5lVm6VPHWXypMhOa3i0GoJdRFMKd+riHSzxIUp5FP5nkQbJH4sMnNf7Eox2FzwEAXAMU+8pCmK7PhMxk0aEaAVe77fvLnCDa5+e3SNiTIoAbQXD4KdPog9jAbPvZgEBcxUJ8h/Igd+Nz5pSETGKBXtieZPhJXwXSQvm0uxfAUBA/7qUE7wLNzqacGAKjot9kRHbHiisMWctPx/2QgZsNgWWQpDcJP/o7ZCzOFUAU0nhCXH9G9Yj6L/SuVz2aPILgedB03ynoiDpU0la1HPZddA6Iof3uUHc+hxg1b6EM9CwIg7lJEZIJni72AxiSmNEbRrHixkL6bA9eu8smWDYcwNt8u7okI1iYvBHKvBnsBzK7xLCoaCcLmJywzLuTzNM9daUi5mEUBNwqykAGTyaQKuPKnyrWAFVkCiMUk70MmIIIELkXeZSgtt8mkipjMpwkp7wAFQMpweJsnKUsUYZPdjY0yoMRY0qkaQQpYViezrfrBEmXWAARj0niIpzNaAaDr6mBWQ0g3bNgkbD0gYwwYYOqXJ4WLNHPfWCC3OlJiGWBXjQOmpfdfyH1m6OxZ9RZqXkqAgQYweEgA4KsbPfgVavTDZTmVUGmpTbUAe4mS6VRaCenEWWgjWJQPHMi8lf9fC7Dn7KV0gpSt8SrUAux5KZXKtDPO9IAF3FZnMgDitg29XcqbR2manhk7PQAIhGLlvdpljb5hXxWHADbj53Imd8a6BgAErxh2iF3l6wJgBMRfwiD27VZZ6GvjNDSq4uLP+G4GX+iyXh8evZzDHGKPPSw1wqnx4S6s/bMFJdwvQuPFPn2OiOmzymPh7kPDWYd7/sxeXF8vFob9Cvn02eoJMlw7xkcnZ6Hxhiw8O/nIuNkbwjcErJ0bwzk+flMhhGfHxw4AnFPjjRBC49RhAOc7ztM3E8FTkOYfGnjHWd9/DKGxzj804DjvQgzhfes/FR97cJwT53QX3iMiDHfKBzcY4Xh9dl+IMDxbH2f6xYdnjh3ng/XuPhIVGrv1B1xQAbAgnJPT9e7sm8mf7danJ07uPtj/AWFeRaMe9pxOAAAAAElFTkSuQmCC"></a>
+</div>
+</body>
+</html>

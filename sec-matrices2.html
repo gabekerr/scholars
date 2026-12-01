@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Matrices II</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: true,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Mathematical Scholars Calculus 3">
+<meta property="og:title" content="Mathematical Scholars Calculus 3">
+<meta property="book:title" content="Mathematical Scholars Calculus 3">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.4';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script><script>// Make *any* div with class 'sagecell-sage' an executable Sage cell
+// Their results will be linked, only within language type
+sagecell.makeSagecell({
+  "inputLocation": "div.sagecell-sage",
+  "linked": true,
+  "linkKey": "linked-sage",
+  "autoeval": false,
+  "languages": [
+    "sage"
+  ],
+  "evalButtonText": "Evaluate (Sage)"
+});
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="ms-calculus-3.html"><span class="title">Mathematical Scholars Calculus 3</span></a></div>
+<p class="byline">Gabriel Kerr</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-lineartransformations1.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-linear-algebra.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-vectorspaces2.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\diff}{\text{d}}
+\newcommand{\mb}[1]{\mathbf{#1}}
+\newcommand{\coord}[2]{[#1]^{#2}}
+\newcommand{\chart}[2]{[#1]_{#2}}
+\newcommand{\twovec}[2]{\left[ \begin{matrix} #1 \\ #2 \end{matrix} \right]}
+\newcommand{\threevec}[3]{\left[ \begin{matrix} #1 \\ #2 \\ #3 \end{matrix} \right]}
+\newcommand{\im}{{\text{im}}}
+\newcommand{\cob}[3]{[#1]^{#3}_{#2}}
+\newcommand{\rk}{\textnormal{rank}}
+\newcommand{\nullity}{\textnormal{nullity}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-basics.html" class="internal"><span class="codenumber">1</span> <span class="title">Over(re)view</span></a></div>
+<ul id="ptx-toc-group-ch-basics" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-arithmetic.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Arithmetic Review</span></a></div>
+<ul id="ptx-toc-group-sec-arithmetic" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-arithmetic.html#exe-arithmetic-review" class="internal"><span class="codenumber">1.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-setsandfunctions.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Sets and Functions Review</span></a></div>
+<ul id="ptx-toc-group-sec-setsandfunctions" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-setsandfunctions.html#exe-setsandfunctions" class="internal"><span class="codenumber">1.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-equation.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Equations Review</span></a></div>
+<ul id="ptx-toc-group-sec-equation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-equation.html#sec-equation-3" class="internal"><span class="codenumber">1.3.1</span> <span class="title">General First Order ODE</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-equation.html#exe-equation" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-linear-algebra.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Algebra</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-linear-algebra">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices1.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Matrices I</span></a></div>
+<ul id="ptx-toc-group-sec-matrices1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices1.html#exe-matrices1" class="internal"><span class="codenumber">2.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces1.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Vector Spaces I</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces1.html#exe-vectorspaces1" class="internal"><span class="codenumber">2.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations1.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Linear Transformations I</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations1.html#exe-lineartransformations1" class="internal"><span class="codenumber">2.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-matrices2.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Matrices II</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-matrices2">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowechelon" class="internal"><span class="codenumber">2.4.1</span> <span class="title">Row Echelon Form</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowreduction" class="internal"><span class="codenumber">2.4.2</span> <span class="title">Row Reduction</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices2.html#exe-matrices2" class="internal"><span class="codenumber">2.4.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces2.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Vector Spaces II</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-linearindependence" class="internal"><span class="codenumber">2.5.1</span> <span class="title">Independence and Dimension</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-annihilators" class="internal"><span class="codenumber">2.5.2</span> <span class="title">Annihilators</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces2.html#exe-vectorspaces2" class="internal"><span class="codenumber">2.5.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations2.html" class="internal"><span class="codenumber">2.6</span> <span class="title">Linear Transformations II</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations2.html#exe-lineartransformations2" class="internal"><span class="codenumber">2.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices3.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Matrices III</span></a></div>
+<ul id="ptx-toc-group-sec-matrices3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-elementarymatrices" class="internal"><span class="codenumber">2.7.1</span> <span class="title">Elementary Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-determinants" class="internal"><span class="codenumber">2.7.2</span> <span class="title">Determinants</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-proofofthm" class="internal"><span class="codenumber">2.7.3</span> <span class="title">Proof of Theorem 2.7.10</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-inverseformula" class="internal"><span class="codenumber">2.7.4</span> <span class="title">Formula for the Inverse</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices3.html#exe-matrices3" class="internal"><span class="codenumber">2.7.5</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-geometry.html" class="internal"><span class="codenumber">3</span> <span class="title">Linear Geometry</span></a></div>
+<ul id="ptx-toc-group-ch-linear-geometry" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom1.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Geometry I</span></a></div>
+<ul id="ptx-toc-group-sec-geom1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-transpose" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Transpose Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-dotproduct" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Dot Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-otherexamples" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Other Examples</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom1.html#exe-geom1" class="internal"><span class="codenumber">3.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom2.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Geometry II</span></a></div>
+<ul id="ptx-toc-group-sec-geom2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom2.html#exe-geom2" class="internal"><span class="codenumber">3.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-operators.html" class="internal"><span class="codenumber">4</span> <span class="title">Linear Operators</span></a></div>
+<ul id="ptx-toc-group-ch-linear-operators" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-diag1.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Diagonalization</span></a></div>
+<ul id="ptx-toc-group-sec-diag1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-eigenvalueproblem" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Eigenvalue Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#sec-diag1-4" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Eigenvector Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-diagprob" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Diagonalization Problem</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-diag1.html#exe-diag1" class="internal"><span class="codenumber">4.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-jnf.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Jordan Normal Form</span></a></div>
+<ul id="ptx-toc-group-sec-jnf" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-jnf.html#exe-jnf" class="internal"><span class="codenumber">4.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-spectral.html" class="internal"><span class="codenumber">4.3</span> <span class="title">The Spectral Theorem</span></a></div>
+<ul id="ptx-toc-group-sec-spectral" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-quadraticforms" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Quadratic Forms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-covmat" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Covariance Matrices</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-spectral.html#exe-spectral" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-ordinary-differential-equations.html" class="internal"><span class="codenumber">5</span> <span class="title">Ordinary Differential Equations</span></a></div>
+<ul id="ptx-toc-group-ch-ordinary-differential-equations" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-paths.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Paths</span></a></div>
+<ul id="ptx-toc-group-sec-paths" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#sec-paths-3" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Curves vs. Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-tangentvectors" class="internal"><span class="codenumber">5.1.2</span> <span class="title">Tangent Vectors of Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-curvegeometry" class="internal"><span class="codenumber">5.1.3</span> <span class="title">The Geometry of Curves</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-paths.html#exe-paths" class="internal"><span class="codenumber">5.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode1.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Linear Constant Coefficient ODE I</span></a></div>
+<ul id="ptx-toc-group-sec-lincode1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode1.html#exe-lincode1" class="internal"><span class="codenumber">5.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode2.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Linear Constant Coefficient ODE II</span></a></div>
+<ul id="ptx-toc-group-sec-lincode2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode2.html#exe-lincode2" class="internal"><span class="codenumber">5.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode3.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Linear Constant Coefficient ODE III</span></a></div>
+<ul id="ptx-toc-group-sec-lincode3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-lincode3.html#subsec-hode" class="internal"><span class="codenumber">5.4.1</span> <span class="title">Higher order linear ODE’s</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode3.html#exe-lincode3" class="internal"><span class="codenumber">5.4.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-linode.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Linear Ordinary Differential Equations</span></a></div>
+<ul id="ptx-toc-group-sec-linode" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-matrixexp" class="internal"><span class="codenumber">5.5.1</span> <span class="title">The Matrix Exponential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-higherode2" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Higher order linear ODE’s II</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-powerseries" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Power Series Methods</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-linode.html#exe-linode" class="internal"><span class="codenumber">5.5.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-laplace.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Laplace Transforms</span></a></div>
+<ul id="ptx-toc-group-sec-laplace" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-laplace.html#exe-laplace" class="internal"><span class="codenumber">5.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-matrices2">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Matrices II</span>
+</h1>
+<section class="introduction" id="sec-matrices2-2">
+<div class="para logical" id="sec-matrices2-2-1">
+<div class="para">Having seen what the world is like from the abstract viewpoint, it is now time to take a deep breath with mindless computations if only to reassure ourselves that we understand what is going on. So in this section, we will return to <a href="sec-equation.html" class="internal" title="Section 1.3: Equations Review">Section 1.3</a> and exercise <a href="sec-lineartransformations1.html#exe-linearequation" class="xref" data-knowl="./knowl/xref/exe-linearequation.html" data-reveal-label="Reveal" data-close-label="Close" title="Exercise 2.3.2">Exercise 2.3.2</a> in order to solve the fundamental linear equation:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/sec-equation.html ./knowl/xref/exe-linearequation.html" id="eq-fundamentallinearequation">
+\begin{equation}
+T (\mathbf{u} )  = \mathbf{v} \tag{2.4.1}
+\end{equation}
+</div>
+<div class="para">where</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/sec-equation.html ./knowl/xref/exe-linearequation.html" id="sec-matrices2-2-1-4">
+\begin{equation*}
+T : U \to V 
+\end{equation*}
+</div>
+<div class="para">is a linear transformation. This is the abstract version of the equation, but the computational one is the case where</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/sec-equation.html ./knowl/xref/exe-linearequation.html" id="sec-matrices2-2-1-5">
+\begin{equation*}
+U = K^n, \hspace{.2in} V = K^m 
+\end{equation*}
+</div>
+<div class="para">and <span class="process-math">\(T\)</span> is multiplication by an <span class="process-math">\(m \times n\)</span> matrix <span class="process-math">\(A\text{.}\)</span> Every linear algebra course that has ever been given and will ever be given spends time solving this equation, and we are no exception! So let us start by writing it out with variables, entries and constants. Our variables (i.e. potential solutions) are the coordinates in the column vector <span class="process-math">\(\mb{u}\)</span> so we write</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/sec-equation.html ./knowl/xref/exe-linearequation.html" id="sec-matrices2-2-1-10">
+\begin{equation*}
+\mb{u} = \mb{x} = \left[ \begin{matrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{matrix} \right] . 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-matrices2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-matrices2-2-2">
+<div class="para">Our entries (or, as we see in a moment, coefficients) of this equation are those of our matrix <span class="process-math">\(A\)</span>
+</div>
+<div class="displaymath process-math" id="sec-matrices2-2-2-2">
+\begin{equation*}
+A =  \left[ \begin{matrix} a_{11} \amp a_{12} \amp \cdots \amp a_{1n} \\ a_{21} \amp a_{22} \amp \cdots \amp a_{2n} \\ \vdots \amp \ddots \amp \amp \vdots \\ a_{m1} \amp a_{m2} \amp \cdots \amp a_{mn} \end{matrix} \right] . 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-matrices2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-matrices2-2-3">
+<div class="para">Finally our constants are coordinates of <span class="process-math">\(\mathbf{v}\)</span> which are often written as</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-fundamentallinearequation.html ./knowl/xref/eq-matrixtimesvector.html" id="sec-matrices2-2-3-2">
+\begin{equation*}
+\mb{v} = \mb{b} = \left[ \begin{matrix} b_1 \\ b_2 \\ \vdots \\ b_m \end{matrix} \right] . 
+\end{equation*}
+</div>
+<div class="para">Now equation <a href="sec-matrices2.html#eq-fundamentallinearequation" class="xref" data-knowl="./knowl/xref/eq-fundamentallinearequation.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.4.1">(2.4.1)</a> turns into the matrix equation</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-fundamentallinearequation.html ./knowl/xref/eq-matrixtimesvector.html" id="eq-fundamentalmatrixequation">
+\begin{equation}
+A \mb{x} = \mb{b} \tag{2.4.2}
+\end{equation}
+</div>
+<div class="para">which, when written out using equation <a href="sec-lineartransformations1.html#eq-matrixtimesvector" class="xref" data-knowl="./knowl/xref/eq-matrixtimesvector.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.3.1">(2.3.1)</a>, gives the linear system of equations</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-fundamentallinearequation.html ./knowl/xref/eq-matrixtimesvector.html" id="sec-matrices2-2-3-6">
+\begin{align}
+a_{11} x_1 + a_{12} x_2 + \cdots + a_{1n} x_n  \amp =  b_1 , \tag{2.4.3}\\
+a_{21} x_1 + a_{22} x_2 + \cdots + a_{2n} x_n \amp = b_2, \tag{2.4.4}\\
+\vdots  \amp \vdots \tag{2.4.5}\\
+a_{m1} x_1 + a_{m2} x_2 + \cdots + a_{mn} x_n \amp = b_m. \tag{2.4.6}
+\end{align}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-matrices2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-matrices2-2-4">Before discussing the algorithm to solve these equations, we take a moment to look at three examples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-matrices2-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="exa-linsys1" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Overdetermined systems.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="exa-linsys1-2-1">
+<div class="para">Let</div>
+<div class="displaymath process-math" id="exa-linsys1-2-1-1">
+\begin{equation*}
+A = \left[ \begin{matrix} 1 \amp 0 \\ 1 \amp 1 \\ 0 \amp 1 \end{matrix} \right] 
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="exa-linsys1-2-1-2">
+\begin{equation*}
+\mb{b} = \threevec{1}{1}{1} . 
+\end{equation*}
+</div>
+<div class="para">Then our system of equations is in fact three equations of two variables</div>
+<div class="displaymath process-math" id="exa-linsys1-2-1-3">
+\begin{align*}
+x_1 + 0 \amp = 1 ,\\
+x_1 + x_2 \amp = 1 , \\
+0 + x_2 \amp = 1.
+\end{align*}
+</div>
+<div class="para">The first and the third equation tell us that any solution must have <span class="process-math">\(x_1\)</span> and <span class="process-math">\(x_2\)</span> both equal to <span class="process-math">\(1\text{.}\)</span> But the second equation then would imply <span class="process-math">\(2 = 1 + 1 = 1\text{,}\)</span> which does not make sense here on earth. So for this example <em class="emphasis">there are no solutions</em>! This case where the number of equations exceeds the number of variables is called an <dfn class="terminology">overdetermined system</dfn> of linear equations. For these, it is often the case that no solution exists (although there certainly are exceptions!).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exa-linsys1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.4.1: Overdetermined systems"><a tabindex="-1" href="#exa-linsys1" title="Copy heading and permalink for Example 2.4.1: Overdetermined systems" aria-label="Copy heading and permalink for Example 2.4.1: Overdetermined systems">🔗</a></div>
+</article></details>
+<div class="para" id="sec-matrices2-2-6">Let us see what happens if we just flip our matrix (called taking a transpose):<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-matrices2-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="exa-linsys2" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Underdetermined systems.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="exa-linsys2-2-1">
+<div class="para">Let</div>
+<div class="displaymath process-math" id="exa-linsys2-2-1-1">
+\begin{equation*}
+A = \left[ \begin{matrix} 1 \amp 1 \amp 0 \\  0  \amp  1 \amp 1 \end{matrix} \right] 
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="exa-linsys2-2-1-2">
+\begin{equation*}
+\mb{b} = \twovec{1}{1} . 
+\end{equation*}
+</div>
+<div class="para">Now our system of equations is two equations of three variables</div>
+<div class="displaymath process-math" id="exa-linsys2-2-1-3">
+\begin{align*}
+x_1 + x_2 + 0 \amp = 1 ,\\
+0 + x_2 + x_3 \amp = 1.
+\end{align*}
+</div>
+<div class="para">Now, playing around a little with these equations, it may occur to you that, for <em class="emphasis">any</em> number <span class="process-math">\(t\text{,}\)</span> the equations</div>
+<div class="displaymath process-math" id="exa-linsys2-2-1-6">
+\begin{align*}
+x_1 \amp =  t , \\
+x_2 \amp = 1 - t, \\
+x_3 \amp = t
+\end{align*}
+</div>
+<div class="para">give a solution. So for this example <em class="emphasis">there are an infinite number of solutions</em>! In fact, we can consider the function</div>
+<div class="displaymath process-math" id="exa-linsys2-2-1-8">
+\begin{equation*}
+\mb{x} (t) := \threevec{t}{1 - t}{t} 
+\end{equation*}
+</div>
+<div class="para">as a parametrization of all solutions. This case where the number of equations is less than the number of variables is called an <dfn class="terminology">underdetermined system</dfn> of linear equations. For these, it is often the case that an infinite number of solutions exist (although there are cases when none exist at all!).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exa-linsys2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.4.2: Underdetermined systems"><a tabindex="-1" href="#exa-linsys2" title="Copy heading and permalink for Example 2.4.2: Underdetermined systems" aria-label="Copy heading and permalink for Example 2.4.2: Underdetermined systems">🔗</a></div>
+</article></details>
+<details id="sec-matrices2-2-8" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Systems with unique solutions.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-matrices2-2-8-2-1">
+<div class="para">For this final example we will cut off the last column of the previous example’s matrix (called taking a submatrix). So we consider</div>
+<div class="displaymath process-math" id="sec-matrices2-2-8-2-1-1">
+\begin{equation*}
+A = \left[ \begin{matrix} 1 \amp 1 \\ 0 \amp 1 \end{matrix} \right] 
+\end{equation*}
+</div>
+<div class="para">and keep</div>
+<div class="displaymath process-math" id="sec-matrices2-2-8-2-1-2">
+\begin{equation*}
+\mb{b} = \twovec{1}{1} 
+\end{equation*}
+</div>
+<div class="para">giving two equations in two variables</div>
+<div class="displaymath process-math" id="sec-matrices2-2-8-2-1-3">
+\begin{align*}
+x_1 + x_2 \amp = 1,\\
+0 + x_2 \amp = 1.
+\end{align*}
+</div>
+<div class="para">Notice that the second equation fully specifies <span class="process-math">\(x_2 = 1\text{,}\)</span> so substituting into the first and solving gives <span class="process-math">\(x_1 = 0\text{.}\)</span> So</div>
+<div class="displaymath process-math" id="sec-matrices2-2-8-2-1-6">
+\begin{equation*}
+\twovec{x_1}{x_2} = \twovec{0}{1} 
+\end{equation*}
+</div>
+<div class="para">is the only solution. In this case, a <em class="emphasis">solution exists and it is unique</em>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-matrices2-2-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.4.3: Systems with unique solutions"><a tabindex="-1" href="#sec-matrices2-2-8" title="Copy heading and permalink for Example 2.4.3: Systems with unique solutions" aria-label="Copy heading and permalink for Example 2.4.3: Systems with unique solutions">🔗</a></div>
+</article></details>
+<div class="para" id="sec-matrices2-2-9">Any technique to solve the general equation <a href="sec-matrices2.html#eq-fundamentalmatrixequation" class="xref" data-knowl="./knowl/xref/eq-fundamentalmatrixequation.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.4.2">(2.4.2)</a> should help us answer:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-matrices2-2-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="decimal" id="sec-matrices2-2-10">
+<li id="sec-matrices2-2-10-1">
+<div class="para" id="p-derived-sec-matrices2-2-10-1">Whether a solution exists.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#sec-matrices2-2-10-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-matrices2-2-10-2">
+<div class="para" id="p-derived-sec-matrices2-2-10-2">If it does exist, is it unique?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#sec-matrices2-2-10-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="sec-matrices2-2-10-3">
+<div class="para" id="p-derived-sec-matrices2-2-10-3">If it is not unique, what is a function <span class="process-math">\(\mb{x}: K^r \to K^n \)</span> parametrizing all solutions?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#sec-matrices2-2-10-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="para" id="sec-matrices2-2-11">Happily, such a technique is well known and called either <dfn class="terminology">row reduction</dfn> or <dfn class="terminology">Gaussian elimination</dfn>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-matrices2-2-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="subsec-rowechelon">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Row Echelon Form</span>
+</h2>
+<div class="para" id="subsec-rowechelon-2">To understand this algorithm, we start at the end.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-rowechelonform"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-rowechelonform-2-1">An <span class="process-math">\(m \times n\)</span> matrix <span class="process-math">\(A\)</span> is in <dfn class="terminology">row echelon form</dfn> if no zero row has a non-zero row below it and the first nonzero entry of any row has only zero entries to the left and below its own position (i.e. to its southwest).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-rowechelonform-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.4.4"><a tabindex="-1" href="#def-rowechelonform" title="Copy heading and permalink for Definition 2.4.4" aria-label="Copy heading and permalink for Definition 2.4.4">🔗</a></div>
+</article>
+<div class="para" id="subsec-rowechelon-4">More precisely, if <span class="process-math">\(a_{ij}\)</span> is the first non-zero entry in the <span class="process-math">\(i\)</span>-th row then <span class="process-math">\(a_{kl} = 0\)</span> for all entries with <span class="process-math">\(k \geq i\)</span> (on or below the <span class="process-math">\(i\)</span>-th row) and <span class="process-math">\(l \leq j\)</span> (to the left of the <span class="process-math">\(j\)</span>-th column) excluding the case where <span class="process-math">\(k = i\)</span> and <span class="process-math">\(l = j\text{.}\)</span> The first non-zero entry of any row is called the <dfn class="terminology">leading coefficient</dfn> for that row (it is also called a <dfn class="terminology">pivot</dfn>). This definition is best understood by looking at a few examples and non-examples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="exa-rowechelon" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Examples of row echelon form matrices.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="exa-rowechelon-2-1">
+<div class="para">Here are some matrices in row echelon form:</div>
+<div class="displaymath process-math" id="exa-rowechelon-2-1-1">
+\begin{equation*}
+\left[ \begin{matrix} 0 \amp 3 \amp 1 \amp 2 \\ 0 \amp 0 \amp 0 \amp \pi \\ 0 \amp 0 \amp 0 \amp 0 \end{matrix} \right], \hspace{.3in} \left[ \begin{matrix} 1 \amp 2   \\ 0 \amp 1 \\  0 \amp 0 \end{matrix} \right], \hspace{.3in} \left[ \begin{matrix} 5 \amp -6 \amp 2  \\ 0 \amp 3 \amp 0  \\ 0 \amp 0 \amp 4  \end{matrix} \right].
+\end{equation*}
+</div>
+<div class="para">And here are some that are not</div>
+<div class="displaymath process-math" id="exa-rowechelon-2-1-2">
+\begin{equation*}
+\left[ \begin{matrix}0 \amp 0 \amp 0 \amp \pi \\ 0 \amp 3 \amp 1 \amp 2  \\ 0 \amp 0 \amp 0 \amp 0 \end{matrix} \right], \hspace{.3in} \left[ \begin{matrix} 1 \amp 2   \\ 2 \amp 1 \\  0 \amp 0 \end{matrix} \right], \hspace{.3in} \left[ \begin{matrix} 5 \amp -6 \amp 2  \\ 0 \amp 0 \amp 2  \\ 0 \amp 1 \amp 0  \end{matrix} \right]. 
+\end{equation*}
+</div>
+<div class="para">To see why the second set of matrices are not in row echelon form, let’s look at each in turn. The first non-example we see that below and to the left of <span class="process-math">\(\pi\)</span> are nonzero entries <span class="process-math">\(3, 1,2\text{.}\)</span> In the second case, we see that below the <span class="process-math">\((1,1)\)</span>-entry <span class="process-math">\(1\)</span> is <span class="process-math">\(2\text{.}\)</span> In the last case, even though the <span class="process-math">\((3,2)\)</span>-entry is not directly below a leading coefficient, it is to the left and below the leading coefficient <span class="process-math">\(2\)</span> in the <span class="process-math">\((2,3)\)</span>-position, disqualifying this matrix from being in row echelon form.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exa-rowechelon-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.4.5: Examples of row echelon form matrices"><a tabindex="-1" href="#exa-rowechelon" title="Copy heading and permalink for Example 2.4.5: Examples of row echelon form matrices" aria-label="Copy heading and permalink for Example 2.4.5: Examples of row echelon form matrices">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-rowechelon-6">There is a special type of row echelon form called <dfn class="terminology">reduced row echelon form</dfn> where we add the conditions that:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="decimal" id="subsec-rowechelon-7">
+<li id="subsec-rowechelon-7-1">
+<div class="para" id="p-derived-subsec-rowechelon-7-1">Every leading coefficient is <span class="process-math">\(1\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-rowechelon-7-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="subsec-rowechelon-7-2">
+<div class="para" id="p-derived-subsec-rowechelon-7-2">Every other entry on a column of a leading coefficient is zero.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-rowechelon-7-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="para logical" id="subsec-rowechelon-8">
+<div class="para">None of the matrices in <a href="sec-matrices2.html#exa-rowechelon" class="xref" data-knowl="./knowl/xref/exa-rowechelon.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.4.5: Examples of row echelon form matrices">Example 2.4.5</a> are in reduced form, but the following matrices are:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/exa-rowechelon.html ./knowl/xref/eq-linearsystem.html" id="subsec-rowechelon-8-2">
+\begin{equation*}
+\left[ \begin{matrix} 0 \amp 1 \amp 5 \amp 0 \\ 0 \amp 0 \amp 0 \amp 1 \\ 0 \amp 0 \amp 0 \amp 0 \end{matrix} \right], \hspace{.3in} \left[ \begin{matrix} 1 \amp 0   \\ 0 \amp 1 \\  0 \amp 0 \end{matrix} \right], \hspace{.3in} \left[ \begin{matrix} 1 \amp 0 \amp 0  \\ 0 \amp 1 \amp 0  \\ 0 \amp 0 \amp 1  \end{matrix} \right]. 
+\end{equation*}
+</div>
+<div class="para">Let us now set out the strategy for solving equation <a href="sec-matrices2.html#sec-matrices2-2-3-6" class="xref" data-knowl="./knowl/xref/eq-linearsystem.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.4.5">(2.4.5)</a>. First, we will solve this system if the matrix we start with is in reduced row echelon form. We will quickly see that in these cases, we obtain answers to the existence, uniqueness and parametrization questions above. Second, we will discover the algorithm to take an arbitrary matrix <span class="process-math">\(A\)</span> and transform it into a matrix in reduced echelon form by taking simple steps (called elementary row operations).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-rowechelon-9">To accomplish step one we make a definition.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-basicfree"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.6</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-basicfree-2-1">Let <span class="process-math">\(A\)</span> be a matrix in row echelon form and <span class="process-math">\(\mb{x}\)</span> the column of variables from equation <a href="sec-matrices2.html#eq-fundamentalmatrixequation" class="xref" data-knowl="./knowl/xref/eq-fundamentalmatrixequation.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.4.2">(2.4.2)</a>. We say that the variable <span class="process-math">\(x_i\)</span> is a <dfn class="terminology">basic variable</dfn> if there is a leading coefficient of some row of <span class="process-math">\(A\)</span> on the <span class="process-math">\(i\)</span>-th column. Otherwise we call it a <dfn class="terminology">free variable</dfn>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-basicfree-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.4.6"><a tabindex="-1" href="#def-basicfree" title="Copy heading and permalink for Definition 2.4.6" aria-label="Copy heading and permalink for Definition 2.4.6">🔗</a></div>
+</article>
+<div class="para" id="subsec-rowechelon-11">Note that every variable is either basic or free. Now we state our solution as a theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-rowechsolution"><h3 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="thm-rowechsolution-1-1">
+<div class="para">Let <span class="process-math">\(A\)</span> be an <span class="process-math">\(m \times n\)</span> matrix in reduced row echelon form with <span class="process-math">\(r\)</span> free variables with indices <span class="process-math">\(j_1 \lt j_2 \lt \cdots \lt j_r\)</span> and <span class="process-math">\(s\)</span> basic variables with indices <span class="process-math">\(i_1 \lt i_2 \lt \cdots \lt i_{s}\text{.}\)</span> Then for the equation</div>
+<div class="displaymath process-math" id="thm-rowechsolution-1-1-7">
+\begin{equation*}
+A \mb{x} = \mb{b}, 
+\end{equation*}
+</div>
+<ol class="decimal" id="thm-rowechsolution-1-1-8">
+<li id="thm-rowechsolution-1-1-8-1">
+<div class="para" id="p-derived-thm-rowechsolution-1-1-8-1">There are no solutions if and only if <span class="process-math">\(s \lt m\)</span> and <span class="process-math">\(b_i \ne 0\)</span> for some <span class="process-math">\(s \lt i \leq m\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#thm-rowechsolution-1-1-8-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="thm-rowechsolution-1-1-8-2">
+<div class="para" id="p-derived-thm-rowechsolution-1-1-8-2">If we are not in case (1), the vector<div class="displaymath process-math" id="thm-rowechsolution-1-1-8-2-1">
+\begin{equation*}
+\mb{x} = b_1 \mb{e}_{i_1} + b_2 \mb{e}_{i_2} + \cdots + b_s  \mb{e}_{i_s}
+\end{equation*}
+</div>is a solution and is unique if <span class="process-math">\(r = 0\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#thm-rowechsolution-1-1-8-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="thm-rowechsolution-1-1-8-3">
+<div class="para" id="p-derived-thm-rowechsolution-1-1-8-3">If we are not in case (1) and <span class="process-math">\(r \gt 0\text{,}\)</span> then for any <span class="process-math">\(1 \leq i \leq n\)</span> define the  function <span class="process-math">\(x_i : K^r \to K\)</span> by<div class="displaymath process-math" id="thm-rowechsolution-1-1-8-3-4">
+\begin{equation*}
+x_i \left( \left[ \begin{matrix} t_1 \\ t_2 \\ \vdots \\ t_r \end{matrix} \right] \right) =  \begin{cases} t_i \amp \text{ if } x_i \text{ is a free variable,} \\ b_i -a_{i j_1} t_1 - a_{i j_2} t_2 - \cdots - a_{i j_r} t_r \amp \text{ if } x_i \text{ is a basic variable.} \end{cases} 
+\end{equation*}
+</div>For <span class="process-math">\(\mb{t}\)</span> in <span class="process-math">\(K^r\)</span> take<div class="displaymath process-math" id="thm-rowechsolution-1-1-8-3-7">
+\begin{equation*}
+\mb{x} (\mb{t} ) = \left[ \begin{matrix} x_1 (\mb{t}) \\ x_2(\mb{t}) \\ \vdots \\ x_n (\mb{t}) \end{matrix} \right] . 
+\end{equation*}
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#thm-rowechsolution-1-1-8-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rowechsolution-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 2.4.7"><a tabindex="-1" href="#thm-rowechsolution" title="Copy heading and permalink for Theorem 2.4.7" aria-label="Copy heading and permalink for Theorem 2.4.7">🔗</a></div>
+</article>
+<div class="para" id="subsec-rowechelon-13">This theorem is very easy to prove when one translates the matrix equation into the linear system. We demonstrate this through working out examples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-rowechelon-14" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Case 1. of Theorem 2.4.7.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-rowechelon-14-2-1">
+<div class="para">For</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-rowechsolution.html ./knowl/xref/thm-rowechsolution.html" id="subsec-rowechelon-14-2-1-1">
+\begin{equation*}
+A = \left[ \begin{matrix} 1 \amp 0   \\ 0 \amp 1 \\  0 \amp 0 \end{matrix} \right], 
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-rowechsolution.html ./knowl/xref/thm-rowechsolution.html" id="subsec-rowechelon-14-2-1-2">
+\begin{align*}
+\mb{x} \amp = \twovec{x}{y} \amp    \mb{b} \amp = \threevec{3}{2}{1} 
+\end{align*}
+</div>
+<div class="para">Here <span class="process-math">\(A\)</span> is <span class="process-math">\(3 \times 2\)</span> so <span class="process-math">\(m = 3\)</span> and <span class="process-math">\(n = 2\text{.}\)</span> There are exactly <span class="process-math">\(s = 2\)</span> basic variables so that <span class="process-math">\(s \lt m\text{.}\)</span> The fact that <span class="process-math">\(b_3 = 1 \ne 0\)</span> shows us that we are in Case (1) of <a href="sec-matrices2.html#thm-rowechsolution" class="xref" data-knowl="./knowl/xref/thm-rowechsolution.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.4.7">Theorem 2.4.7</a> so there are no solutions. Indeed, the linear equations become</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-rowechsolution.html ./knowl/xref/thm-rowechsolution.html" id="subsec-rowechelon-14-2-1-11">
+\begin{align*}
+x + 0\cdot y \amp = 3,\\
+0 \cdot x + y \amp = 2, \\
+0 + 0 \amp = 1.
+\end{align*}
+</div>
+<div class="para">It is the last equation that causes problems and shows no solution exists. The easiest way to tell if you are in Case 1. of <a href="sec-matrices2.html#thm-rowechsolution" class="xref" data-knowl="./knowl/xref/thm-rowechsolution.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.4.7">Theorem 2.4.7</a> is to see if there are any zero rows in <span class="process-math">\(A\text{.}\)</span> If there are, for there to be a solution the corresponding row of <span class="process-math">\(\mb{b}\)</span> must also be zero.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-14-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="subsec-rowechelon-14-2-2">
+<div class="para">Note that in this example if we replaced <span class="process-math">\(\mb{b}\)</span> with</div>
+<div class="displaymath process-math" id="subsec-rowechelon-14-2-2-2">
+\begin{equation*}
+\mb{b^\prime} = \threevec{3}{2}{0} 
+\end{equation*}
+</div>
+<div class="para">then we would be in the setting of Case (2) and there would be a unique solution</div>
+<div class="displaymath process-math" id="subsec-rowechelon-14-2-2-3">
+\begin{equation*}
+\twovec{x}{y} = \twovec{3}{2} 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-14-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.4.8: Case 1. of Theorem 2.4.7"><a tabindex="-1" href="#subsec-rowechelon-14" title="Copy heading and permalink for Example 2.4.8: Case 1. of Theorem 2.4.7" aria-label="Copy heading and permalink for Example 2.4.8: Case 1. of Theorem 2.4.7">🔗</a></div>
+</article></details>
+<details id="subsec-rowechelon-15" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Case 2. of Theorem 2.4.7.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-rowechelon-15-2-1">
+<div class="para">In the case of a square matrix one can hope that the reduced row echelon form is the identity matrix. Indeed, for</div>
+<div class="displaymath process-math" id="subsec-rowechelon-15-2-1-1">
+\begin{equation*}
+\left[ \begin{matrix} 1 \amp 0 \amp 0  \\ 0 \amp 1 \amp 0  \\ 0 \amp 0 \amp 1  \end{matrix} \right]. 
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="subsec-rowechelon-15-2-1-2">
+\begin{align*}
+\mb{x} \amp = \threevec{x}{y}{z}\amp    \mb{b} \amp = \threevec{3}{2}{1} 
+\end{align*}
+</div>
+<div class="para">the solution is simply <span class="process-math">\(\mb{x} = \mb{b}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-15-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.4.9: Case 2. of Theorem 2.4.7"><a tabindex="-1" href="#subsec-rowechelon-15" title="Copy heading and permalink for Example 2.4.9: Case 2. of Theorem 2.4.7" aria-label="Copy heading and permalink for Example 2.4.9: Case 2. of Theorem 2.4.7">🔗</a></div>
+</article></details>
+<details id="subsec-rowechelon-16" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Case 3. of Theorem 2.4.7.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-rowechelon-16-2-1">
+<div class="para">For Case 3. of <a href="sec-matrices2.html#thm-rowechsolution" class="xref" data-knowl="./knowl/xref/thm-rowechsolution.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.4.7">Theorem 2.4.7</a>, consider</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-rowechsolution.html ./knowl/xref/thm-rowechsolution.html" id="subsec-rowechelon-16-2-1-2">
+\begin{equation*}
+A =    \left[ \begin{matrix} 0 \amp 1 \amp 5 \amp 0 \amp 2 \\ 0 \amp 0 \amp 0 \amp 1 \amp 3 \\ 0 \amp 0 \amp 0 \amp 0 \amp 0\end{matrix} \right], 
+\end{equation*}
+</div>
+<div class="para">with</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-rowechsolution.html ./knowl/xref/thm-rowechsolution.html" id="subsec-rowechelon-16-2-1-3">
+\begin{align*}
+\mb{x} \amp = \left[ \begin{matrix} x_1 \\ x_2 \\ x_3 \\ x_4 \\ x_5 \end{matrix} \right], \amp    \mb{b} \amp = \threevec{3}{2}{0} .
+\end{align*}
+</div>
+<div class="para">The free variables for the equation are <span class="process-math">\(x_1, x_3\)</span> and <span class="process-math">\(x_5\)</span> while the basic variables are <span class="process-math">\(x_2\)</span> and <span class="process-math">\(x_4\text{.}\)</span> <a href="sec-matrices2.html#thm-rowechsolution" class="xref" data-knowl="./knowl/xref/thm-rowechsolution.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.4.7">Theorem 2.4.7</a> then says there is a three dimensional parametrization of the solution given by</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-rowechsolution.html ./knowl/xref/thm-rowechsolution.html" id="subsec-rowechelon-16-2-1-9">
+\begin{equation*}
+\mb{x} \left( \threevec{t_1}{t_2}{t_3} \right) = \left[ \begin{matrix}  t_1 \\ 3 - 5 t_2 - 2 t_3 \\ t_2 \\ 2 - 3 t_3 \\ t_3 \end{matrix} \right] .
+\end{equation*}
+</div>
+<div class="para">This solution can be verified easily, but it is motivated by considering the linear system of three equations</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-rowechsolution.html ./knowl/xref/thm-rowechsolution.html" id="subsec-rowechelon-16-2-1-10">
+\begin{align*}
+x_2 + 5x_3  + 2 x_5 \amp = 3, \\
+x_4 + 3  x_5 \amp = 2, \\
+0 \amp = 0.
+\end{align*}
+</div>
+<div class="para">The parametrization <span class="process-math">\(\mb{x}( \mb{t})\)</span> is defined through solving these equations by rewriting them as</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-rowechsolution.html ./knowl/xref/thm-rowechsolution.html" id="subsec-rowechelon-16-2-1-12">
+\begin{align*}
+x_2  \amp = 3 - 5x_3  - 2 x_5, \\
+x_4 \amp = 2 -   3  x_5, \\
+0 \amp = 0.
+\end{align*}
+</div>
+<div class="para">putting the basic variables on the left and free variables on the right. Letting the free variables be <span class="process-math">\(t_1, t_2, t_3\)</span> gives the parametrization (notice <span class="process-math">\(x_1\)</span> does not show up in the equations, but is still free to vary).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowechelon-16-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.4.10: Case 3. of Theorem 2.4.7"><a tabindex="-1" href="#subsec-rowechelon-16" title="Copy heading and permalink for Example 2.4.10: Case 3. of Theorem 2.4.7" aria-label="Copy heading and permalink for Example 2.4.10: Case 3. of Theorem 2.4.7">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 2.4.1: Row Echelon Form"><a tabindex="-1" href="#subsec-rowechelon" title="Copy heading and permalink for Subsection 2.4.1: Row Echelon Form" aria-label="Copy heading and permalink for Subsection 2.4.1: Row Echelon Form">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-rowreduction">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Row Reduction</span>
+</h2>
+<div class="para" id="subsec-rowreduction-2">Now that we can solve <em class="emphasis">some</em> matrix equations of a particularly nice form, our task is to put <em class="emphasis">any</em> matrix equation in that form. This technique is known as row reduction or alternatively, Gaussian elimination.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-rowreduction-3">
+<div class="para">For the moment, let us represent our matrix <span class="process-math">\(A\)</span> as a column of row vectors</div>
+<div class="displaymath process-math" id="subsec-rowreduction-3-2">
+\begin{equation*}
+\left[ \begin{matrix} - \amp \mb{r}_1 \amp - \\ - \amp \mb{r}_2 \amp - \\ \amp \vdots \amp \\ - \amp \mb{r}_m \amp - \end{matrix} \right] . 
+\end{equation*}
+</div>
+<div class="para">To manipulate <span class="process-math">\(A\text{,}\)</span> we allow ourselves three types of operations:</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<dl class="description-list">
+<dt id="subsec-rowreduction-4-1">Type I<div class="autopermalink" aria-hidden="true" data-description="Item: Type I"><a tabindex="-1" href="#subsec-rowreduction-4-1" title="Copy heading and permalink for Item: Type I" aria-label="Copy heading and permalink for Item: Type I">🔗</a></div>
+</dt>
+<dd> Switch the <span class="process-math">\(i\)</span>-th row <span class="process-math">\(\mb{r}_i\)</span> and the <span class="process-math">\(j\)</span>-th row <span class="process-math">\(\mb{r}_j\)</span><div class="displaymath process-math" id="subsec-rowreduction-4-1-6">
+\begin{equation*}
+\left[ \begin{matrix} - \amp \mb{r}_1 \amp - \\ \amp \vdots \amp \\ - \amp \mb{r}_i \amp - \\ \amp\vdots \amp \\ - \amp \mb{r}_j \amp - \\  \amp \vdots \amp \\ - \amp \mb{r}_m \amp - \end{matrix} \right] \longrightarrow \left[ \begin{matrix} - \amp \mb{r}_1 \amp - \\ \amp \vdots \amp \\ - \amp \mb{r}_j \amp - \\ \amp\vdots \amp \\ - \amp \mb{r}_i \amp -\\  \amp \vdots \amp \\ - \amp \mb{r}_m \amp - \end{matrix} \right] 
+\end{equation*}
+</div>
+</dd>
+<dt id="subsec-rowreduction-4-2">Type II<div class="autopermalink" aria-hidden="true" data-description="Item: Type II"><a tabindex="-1" href="#subsec-rowreduction-4-2" title="Copy heading and permalink for Item: Type II" aria-label="Copy heading and permalink for Item: Type II">🔗</a></div>
+</dt>
+<dd> Multiply the <span class="process-math">\(i\)</span>-th row <span class="process-math">\(\mb{r}_i\)</span> by a non-zero scalar <span class="process-math">\(c \ne 0\)</span><div class="displaymath process-math" id="subsec-rowreduction-4-2-5">
+\begin{equation*}
+\left[ \begin{matrix} - \amp \mb{r}_1 \amp - \\ \amp \vdots \amp \\ - \amp \mb{r}_i \amp - \\ \amp \vdots \amp \\ - \amp \mb{r}_m \amp - \end{matrix} \right] \longrightarrow \left[ \begin{matrix} - \amp \mb{r}_1 \amp - \\ \amp \vdots \amp \\ - \amp c \, \mb{r}_i \amp - \\ \amp \vdots \amp \\ - \amp \mb{r}_m \amp - \end{matrix} \right] . 
+\end{equation*}
+</div>
+</dd>
+<dt id="subsec-rowreduction-4-3">Type III<div class="autopermalink" aria-hidden="true" data-description="Item: Type III"><a tabindex="-1" href="#subsec-rowreduction-4-3" title="Copy heading and permalink for Item: Type III" aria-label="Copy heading and permalink for Item: Type III">🔗</a></div>
+</dt>
+<dd> Add any scalar multiple <span class="process-math">\(c \, \mb{r}_j\)</span> of the <span class="process-math">\(j\)</span>-th row to the <span class="process-math">\(i\)</span>-th row <span class="process-math">\(\mb{r}_i\)</span><div class="displaymath process-math" id="subsec-rowreduction-4-3-6">
+\begin{equation*}
+\left[ \begin{matrix} - \amp \mb{r}_1 \amp - \\ \amp \vdots \amp \\ - \amp \mb{r}_i \amp - \\ \amp\vdots \amp \\ - \amp \mb{r}_j \amp - \\  \amp \vdots \amp \\ - \amp \mb{r}_m \amp - \end{matrix} \right]  \longrightarrow \left[ \begin{matrix} - \amp \mb{r}_1 \amp - \\ \amp \vdots \amp \\ - \amp \mb{r}_i +  c \, \mb{r}_j \amp - \\ \amp\vdots \amp \\ - \amp \mb{r}_j \amp -\\  \amp \vdots \amp \\ - \amp \mb{r}_m \amp - \end{matrix} \right] 
+\end{equation*}
+</div>
+</dd>
+</dl>
+<div class="para" id="subsec-rowreduction-5">It is important to note a fact concerning these row operations:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<dl class="description-list">
+<dt id="subsec-rowreduction-6-1">Fact<div class="autopermalink" aria-hidden="true" data-description="Item: Fact"><a tabindex="-1" href="#subsec-rowreduction-6-1" title="Copy heading and permalink for Item: Fact" aria-label="Copy heading and permalink for Item: Fact">🔗</a></div>
+</dt>
+<dd> Each step may be reversed through another elementary row operation. More precisely, for the Type I operation, simply repeat the same operation and you return to the original matrix. For Type II operations, multiply the same row by the reciprocal <span class="process-math">\(1/c\)</span> (which you can do because <span class="process-math">\(c \ne 0\)</span>). For Type III add <span class="process-math">\((-c)\,\mb{r}_j\)</span> to the <span class="process-math">\(i\)</span>-th row.</dd>
+</dl>
+<div class="para" id="subsec-rowreduction-7">We will see this fact in another light in our next section on matrices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-rowreduction"><h3 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.11</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="thm-rowreduction-1-1">Every <span class="process-math">\(m \times n\)</span> matrix can be put in reduced row echelon form through applying a sequence of elementary row operations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rowreduction-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 2.4.11"><a tabindex="-1" href="#thm-rowreduction" title="Copy heading and permalink for Theorem 2.4.11" aria-label="Copy heading and permalink for Theorem 2.4.11">🔗</a></div>
+</article>
+<details id="thm-rowreduction-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para" id="thm-rowreduction-2-1">To see that this is the case, we argue by induction. More precisely, we will show that (a) we can put an <span class="process-math">\(m \times 1\)</span> matrix in reduced row echelon form and (b) if we can put an <span class="process-math">\(m \times n\)</span> matrix in reduced row echelon form with elementary row operations, then we can do so with an <span class="process-math">\(m \times (n + 1)\)</span> matrix.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rowreduction-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-rowreduction-2-2">
+<div class="para">To accomplish step (a), suppose <span class="process-math">\(A = (a_{i1})\)</span> is an <span class="process-math">\(m \times 1\)</span> matrix. If <span class="process-math">\(a_{i1} = 0\)</span> for all <span class="process-math">\(1 \leq i \leq m\)</span> then <span class="process-math">\(A\)</span> is in reduced row echelon form already. Otherwise, choose the smallest <span class="process-math">\(i\)</span> for which <span class="process-math">\(a_{i1}\)</span> is non-zero. Using a Type I row operation, switch the <span class="process-math">\(i\)</span>-th row with the first row. Call this matrix <span class="process-math">\(A^\prime = (a_{i1}^\prime)\text{.}\)</span> Now <span class="process-math">\(a_{11}^\prime \ne 0\)</span> and we may use a Type II row operation to multiply the first row by <span class="process-math">\(1 / a_{11}^\prime\)</span> to obtain a matrix of the form</div>
+<div class="displaymath process-math" id="thm-rowreduction-2-2-12">
+\begin{equation*}
+A^{\prime \prime} = \left[ \begin{matrix} 1 \\ a_{21}^\prime \\ \vdots \\ a_{m1}^\prime \end{matrix} \right]. 
+\end{equation*}
+</div>
+<div class="para">Finally, use Type III row operations to clear out the lower entries by adding <span class="process-math">\(-a^\prime_{i1}\)</span> times the first row to the <span class="process-math">\(i\)</span>-th row for each <span class="process-math">\(2 \leq i \leq m\text{.}\)</span> This gives the matrix</div>
+<div class="displaymath process-math" id="eq-firstcol">
+\begin{equation}
+A^{\prime \prime} = \left[ \begin{matrix} 1 \\ 0 \\ \vdots \\ 0 \end{matrix} \right] \tag{2.4.7}
+\end{equation}
+</div>
+<div class="para">which is in reduced row echelon form.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rowreduction-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-rowreduction-2-3">
+<div class="para">Often in induction proofs, step (a) (called the base case) is trivial and the hard part is step (b) (called the induction step). In this proof though, step (a) is really where we learn our algorithm and step (b) is just a rehash of (a). Indeed, if we know that we can put an <span class="process-math">\(m \times n\)</span> matrix in reduced row echelon form and <span class="process-math">\(A\)</span> is an <span class="process-math">\(m \times (n + 1)\)</span> matrix then we can put the submatrix of <span class="process-math">\(A\)</span> consisting of the first <span class="process-math">\(n\)</span> columns in reduced echelon form with elementary row operations while ignoring the last column. What we will be left with is a matrix</div>
+<div class="displaymath process-math" id="thm-rowreduction-2-3-6">
+\begin{equation*}
+A^\prime  = \left[ \begin{array}{cccccccc|c}  0 \amp \cdots \amp 0 \amp 1 \amp * \amp \cdots \amp 0 \amp \cdots  \amp a_{1(n+1)} \\ 0 \amp \cdots \amp 0 \amp 0 \amp \cdots \amp 0 \amp 1 \amp \cdots  \amp a_{2(n+1)} \\ \vdots \amp  \amp  \amp  \amp  \amp \vdots \amp  \amp  \amp \vdots \\ 0 \amp 0  \amp \cdots  \amp  \amp  \amp \cdots \amp  \amp 0 \amp a_{r(n + 1)} \\ \vdots \amp  \amp \cdots  \amp  \amp  \amp \cdots \amp  \amp \vdots  \amp \vdots \\ 0 \amp 0   \amp \cdots  \amp  \amp  \amp \cdots \amp  \amp 0 \amp a_{m(n + 1)} \end{array} \right].
+\end{equation*}
+</div>
+<div class="para">Here, we assume all the rows up to the <span class="process-math">\(r\)</span>-th row of the <span class="process-math">\(m \times n\)</span> submatrix are non-zero, and from the <span class="process-math">\(r\)</span>-th down are zero. But then apply part (a) of the argument to the last  part of the last column</div>
+<div class="displaymath process-math" id="thm-rowreduction-2-3-10">
+\begin{equation*}
+\threevec{a_{r(n + 1)}}{{\vdots}}{{a_{m(n + 1)}}} . 
+\end{equation*}
+</div>
+<div class="para">Since the columns before this are all zero (for the affected rows), there is no effect on the left hand side.  If there’s a non-zero entry of the above vector we obtain a matrix of the form</div>
+<div class="displaymath process-math" id="thm-rowreduction-2-3-11">
+\begin{equation*}
+A^{\prime \prime} = \left[ \begin{array}{cccccccc|c}  0 \amp \cdots \amp 0 \amp 1 \amp * \amp \cdots \amp 0 \amp \cdots  \amp a_{1(n+1)} \\ 0 \amp \cdots \amp 0 \amp 0 \amp \cdots \amp 0 \amp 1 \amp \cdots  \amp a_{2(n+1)} \\ \vdots \amp  \amp  \amp  \amp  \amp \vdots \amp  \amp  \amp \vdots \\ 0 \amp 0  \amp \cdots  \amp  \amp  \amp \cdots \amp  \amp 0 \amp 1 \\ 0 \amp 0  \amp \cdots  \amp  \amp  \amp \cdots \amp  \amp \vdots  \amp \vdots \\ \vdots \amp \vdots  \amp \cdots  \amp  \amp  \amp \cdots \amp  \amp 0 \amp 0 \end{array} \right]. 
+\end{equation*}
+</div>
+<div class="para">Adding multiples <span class="process-math">\(-a_{i(n + 1)}\)</span> of the <span class="process-math">\(r\)</span>-th row to the <span class="process-math">\(i\)</span>-th row puts this final matrix into reduced row echelon form.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rowreduction-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 2.4.11.1"><a tabindex="-1" href="#thm-rowreduction-2" title="Copy heading and permalink for Proof 2.4.11.1" aria-label="Copy heading and permalink for Proof 2.4.11.1">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-rowreduction-9">The proof of <a href="sec-matrices2.html#thm-rowreduction" class="xref" data-knowl="./knowl/xref/thm-rowreduction.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.4.11">Theorem 2.4.11</a> provides the algorithm to row reduce a matrix. Start at the first column and perform row operations (on the whole matrix) to get it into the form of equation <a href="sec-matrices2.html#eq-firstcol" class="xref" data-knowl="./knowl/xref/eq-firstcol.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.4.7">(2.4.7)</a>. Then proceed left to right, column by column, as in the proof of part (b).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-rowreduction-10">
+<div class="para">To solve a linear system using this algorithm, it pays to augment the matrix <span class="process-math">\(A\)</span> with the constant vector <span class="process-math">\(\mb{b}\text{.}\)</span> In other words, row reduce the matrix <span class="process-math">\(A\)</span> but perform the row operations on the larger matrix</div>
+<div class="displaymath process-math" id="subsec-rowreduction-10-4">
+\begin{equation*}
+\left[ \begin{matrix} A \amp \mb{b} \end{matrix} \right]  =  \left[ \begin{array}{cccc|c} a_{11} \amp a_{12} \amp \cdots \amp a_{1n} \amp b_1 \\ a_{21} \amp a_{22} \amp \cdots \amp a_{2n} \amp b_2  \\ \vdots \amp \ddots \amp \amp \vdots \amp \vdots \\ a_{m1} \amp a_{m2} \amp \cdots \amp a_{mn} \amp b_m \end{array} \right] .
+\end{equation*}
+</div>
+<div class="para">In the end, obtain the augmented matrix</div>
+<div class="displaymath process-math" id="subsec-rowreduction-10-5">
+\begin{equation*}
+\left[ \begin{matrix} A^\prime \amp \mb{b}^\prime \end{matrix} \right] 
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(A^\prime\)</span> is in reduced row echelon form. As you will show in the exercises, our original equation is then equivalent to the new equation</div>
+<div class="displaymath process-math" id="subsec-rowreduction-10-7">
+\begin{equation*}
+A^\prime \mb{x} = \mb{b}^\prime. 
+\end{equation*}
+</div>
+<div class="para">We see this procedure in an example.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-rowreduction-11" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Row reduction of a matrix.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-rowreduction-11-2-1">
+<div class="para">Let</div>
+<div class="displaymath process-math" id="subsec-rowreduction-11-2-1-1">
+\begin{equation*}
+A = \left[ \begin{matrix} 0 \amp 0 \amp -1 \amp 1 \\ -1 \amp 2 \amp 1 \amp 0 \\ 2 \amp -4 \amp - 1 \amp 0 \end{matrix} \right], \hspace{.2in} \mb{x} = \left[ \begin{matrix} x_1 \\ x_2 \\ x_3 \\ x_4 \end{matrix} \right],\hspace{.2in} \mb{b} = \left[ \begin{matrix} 0 \\ -2 \\ 4  \end{matrix} \right] 
+\end{equation*}
+</div>
+<div class="para">Then we make the augmented matrix</div>
+<div class="displaymath process-math" id="subsec-rowreduction-11-2-1-2">
+\begin{equation*}
+A = \left[ \begin{array}{cccc|c} 0 \amp 0 \amp -1 \amp 1 \amp 0 \\ -1 \amp 2 \amp 1 \amp 0 \amp -2 \\ 2 \amp -4 \amp - 1 \amp 0 \amp 4 \end{array} \right] 
+\end{equation*}
+</div>
+<div class="para">and row reduce as follows:</div>
+<div class="displaymath process-math" id="subsec-rowreduction-11-2-1-3">
+\begin{align*}
+\left[ \begin{array}{cccc|c} 0 \amp 0 \amp -1 \amp 1 \amp 0 \\ -1 \amp 2 \amp 1 \amp 0 \amp -2 \\ 2 \amp -4 \amp - 1 \amp 0 \amp 4 \end{array} \right] \amp \stackrel{\mb{r}_1 \leftrightarrow \mb{r}_2}{\longrightarrow} \left[ \begin{array}{cccc|c} -1 \amp 2 \amp 1 \amp 0 \amp -2 \\ 0 \amp 0 \amp -1 \amp 1 \amp 0 \\ 2 \amp -4 \amp - 1 \amp 0 \amp 4 \end{array} \right] , \\
+\amp \stackrel{ - \mb{r}_1 }{\longrightarrow} \hspace{.1in} \left[ \begin{array}{cccc|c} 1 \amp -2 \amp - 1 \amp 0 \amp 2 \\ 0 \amp 0 \amp -1 \amp 1 \amp 0 \\ 2 \amp -4 \amp - 1 \amp 0 \amp 4 \end{array} \right] , \\
+\amp \stackrel{ \mb{r}_3  - 2 \mb{r}_1 }{\longrightarrow}  \left[ \begin{array}{cccc|c} 1 \amp -2 \amp - 1 \amp 0 \amp 2 \\ 0 \amp 0 \amp -1 \amp 1 \amp 0 \\ 0 \amp 0 \amp  1 \amp 0 \amp 0 \end{array} \right] , \\
+\amp \stackrel{ - \mb{r}_2 }{\longrightarrow}  \hspace{.1in} \left[ \begin{array}{cccc|c} 1 \amp -2 \amp - 1 \amp 0 \amp 2 \\ 0 \amp 0 \amp 1 \amp - 1 \amp 0 \\ 0 \amp 0 \amp  1 \amp 0 \amp 0 \end{array} \right] ,  \\
+\amp \stackrel{ \mb{r}_3 - \mb{r}_2 }{\longrightarrow}   \left[ \begin{array}{cccc|c} 1 \amp -2 \amp - 1 \amp 0 \amp 2 \\ 0 \amp 0 \amp 1 \amp - 1 \amp 0 \\ 0 \amp 0 \amp  0 \amp 1 \amp 0 \end{array} \right] ,  \\
+\amp \stackrel{ \mb{r}_1 + \mb{r}_2 }{\longrightarrow}   \left[ \begin{array}{cccc|c} 1 \amp -2 \amp 0 \amp -1 \amp 2 \\ 0 \amp 0 \amp 1 \amp -1 \amp 0 \\ 0 \amp 0 \amp  0 \amp 1 \amp 0 \end{array} \right] ,  \\
+\amp \stackrel{ \mb{r}_1 + \mb{r}_3 }{\longrightarrow}   \left[ \begin{array}{cccc|c} 1 \amp -2 \amp 0 \amp 0 \amp 2 \\ 0 \amp 0 \amp 1 \amp -1 \amp 0 \\ 0 \amp 0 \amp  0 \amp 1 \amp 0 \end{array} \right], \\
+\amp \stackrel{ \mb{r}_2 + \mb{r}_3 }{\longrightarrow}   \left[ \begin{array}{cccc|c} 1 \amp -2 \amp 0 \amp 0 \amp 2 \\ 0 \amp 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp  0 \amp 1 \amp 0 \end{array} \right] 
+\end{align*}
+</div>
+<div class="para">Now we can write the reduced row echelon system of equations as</div>
+<div class="displaymath process-math" id="subsec-rowreduction-11-2-1-4">
+\begin{align*}
+x_1 - 2x_2 \amp = 2,\\
+x_3 \amp = 0, \\ x_4 \amp = 0.
+\end{align*}
+</div>
+<div class="para">So we have one free variable <span class="process-math">\(x_2\)</span> and our general solution is</div>
+<div class="displaymath process-math" id="subsec-rowreduction-11-2-1-6">
+\begin{equation*}
+\mb{x} (t) = \left[ \begin{matrix} {2 + 2t} \\ t \\ 0 \\ 0 \end{matrix} \right]. 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-11-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.4.12: Row reduction of a matrix"><a tabindex="-1" href="#subsec-rowreduction-11" title="Copy heading and permalink for Example 2.4.12: Row reduction of a matrix" aria-label="Copy heading and permalink for Example 2.4.12: Row reduction of a matrix">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-rowreduction-12">Of course, as row reduction is a very explicit computational algorithm, every linear algebra library for a given programming language has a method that will perform this automatically. In Sage (and Matlab), this is the <code class="code-inline tex2jax_ignore"> .rref() </code> command which procedes the matrix. We can also take a matrix <span class="process-math">\(A\)</span> and augment it by <span class="process-math">\(b\)</span> using the method <code class="code-inline tex2jax_ignore">.augment(b)</code>. Let’s see how this works with the last example.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div id="subsec-rowreduction-13" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">A = matrix([[0, 0, -1, 1],[-1, 2, 1, 0],[2, -4, -1, 0]])
+b = vector([0,-2,4])
+augA = A.augment(b)
+augA.rref()
+</script></div>
+<div class="para" id="subsec-rowreduction-14">It is certainly a helpful check to follow up a hand calculation with the computer version to find the inevitable errors that occur. We end this section with a little bit of vocabulary.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-basicfreecol"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.13</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-basicfreecol-2-1">Given a matrix <span class="process-math">\(A\)</span> with reduced row echelon form <span class="process-math">\(A^\prime\text{,}\)</span> we say that the <span class="process-math">\(j\)</span>-th column is <dfn class="terminology">free</dfn> if the variable associated to a linear system <span class="process-math">\(A^\prime \mb{x} = \mb{b}\)</span> is free. Otherwise we say the column is <dfn class="terminology">basic</dfn>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-basicfreecol-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.4.13"><a tabindex="-1" href="#def-basicfreecol" title="Copy heading and permalink for Definition 2.4.13" aria-label="Copy heading and permalink for Definition 2.4.13">🔗</a></div>
+</article>
+<div class="para" id="subsec-rowreduction-16">It is a bit unusual to call columns free and basic rather than variables, but these terms make discussing matrix equations more fluid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-rowreduction-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 2.4.2: Row Reduction"><a tabindex="-1" href="#subsec-rowreduction" title="Copy heading and permalink for Subsection 2.4.2: Row Reduction" aria-label="Copy heading and permalink for Subsection 2.4.2: Row Reduction">🔗</a></div>
+</section>
+<section class="exercises" id="exe-matrices2">
+<h2 class="heading hide-type">
+<span class="type">Exercises</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.4.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Exercises</span>
+</h2>
+<article class="exercise exercise-like" id="exe-matricestoechelon"><h3 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="exe-matricestoechelon-1">
+<div class="para" id="exe-matricestoechelon-1-1">Using elementary row operations, convert the matrix into reduced row echelon form. Show each step.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matricestoechelon-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exe-matricestoechelon-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para logical" id="exe-matricestoechelon-2-1-1">
+<div class="displaymath process-math" id="exe-matricestoechelon-2-1-1-1">
+\begin{equation*}
+\left[ \begin{matrix} -1 \amp 4 \amp 9 \\ -1 \amp 3 \amp 7 \\ 3 \amp -8 \amp -19 \end{matrix} \right] 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matricestoechelon-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.4.3.1.a"><a tabindex="-1" href="#exe-matricestoechelon-2" title="Copy heading and permalink for Task 2.4.3.1.a" aria-label="Copy heading and permalink for Task 2.4.3.1.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-matricestoechelon-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para logical" id="exe-matricestoechelon-3-1-1">
+<div class="displaymath process-math" id="exe-matricestoechelon-3-1-1-1">
+\begin{equation*}
+\left[ \begin{matrix} 2 \amp -5 \\ -1 \amp 3 \end{matrix} \right] 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matricestoechelon-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.4.3.1.b"><a tabindex="-1" href="#exe-matricestoechelon-3" title="Copy heading and permalink for Task 2.4.3.1.b" aria-label="Copy heading and permalink for Task 2.4.3.1.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-matricestoechelon-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para logical" id="exe-matricestoechelon-4-1-1">
+<div class="displaymath process-math" id="exe-matricestoechelon-4-1-1-1">
+\begin{equation*}
+\left[ \begin{matrix} 3 \amp 3 \amp -4 \\ -2 \amp -2 \amp 3 \\ 1 \amp 1 \amp -2 \\ -2 \amp -2 \amp 3 \end{matrix} \right] 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matricestoechelon-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.4.3.1.c"><a tabindex="-1" href="#exe-matricestoechelon-4" title="Copy heading and permalink for Task 2.4.3.1.c" aria-label="Copy heading and permalink for Task 2.4.3.1.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-matricestoechelon-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para logical" id="exe-matricestoechelon-5-1-1">
+<div class="displaymath process-math" id="exe-matricestoechelon-5-1-1-1">
+\begin{equation*}
+\left[ \begin{matrix} 1 \amp 1 \amp 0 \amp 1 \\ -1 \amp -1 \amp 1 \amp 0 \end{matrix} \right] 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matricestoechelon-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.4.3.1.d"><a tabindex="-1" href="#exe-matricestoechelon-5" title="Copy heading and permalink for Task 2.4.3.1.d" aria-label="Copy heading and permalink for Task 2.4.3.1.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 2.4.3.1"><a tabindex="-1" href="#exe-matricestoechelon" title="Copy heading and permalink for Exercise 2.4.3.1" aria-label="Copy heading and permalink for Exercise 2.4.3.1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-matrices2-2"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="exe-matrices2-2-1">
+<div class="para" id="exe-matrices2-2-1-1">Give the general solution, if it exists, for the matrix equations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matrices2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exe-matrices2-2-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para logical" id="exe-matrices2-2-2-1-1">
+<div class="displaymath process-math" id="exe-matrices2-2-2-1-1-1">
+\begin{equation*}
+\left[ \begin{matrix} 1 \amp 0 \amp 0 \\ -1 \amp 0 \amp 1 \\ 1 \amp 0 \amp -1 \end{matrix} \right] \threevec{x_1}{x_2}{x_3} = \threevec{-2}{0}{1} 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matrices2-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.4.3.2.a"><a tabindex="-1" href="#exe-matrices2-2-2" title="Copy heading and permalink for Task 2.4.3.2.a" aria-label="Copy heading and permalink for Task 2.4.3.2.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-matrices2-2-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para logical" id="exe-matrices2-2-3-1-1">
+<div class="displaymath process-math" id="exe-matrices2-2-3-1-1-1">
+\begin{equation*}
+\left[ \begin{matrix} 1 \amp 1 \amp 1 \\ -1 \amp 0 \amp -2 \end{matrix} \right] \threevec{x_1}{x_2}{x_3} = \twovec{-1}{0} 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matrices2-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.4.3.2.b"><a tabindex="-1" href="#exe-matrices2-2-3" title="Copy heading and permalink for Task 2.4.3.2.b" aria-label="Copy heading and permalink for Task 2.4.3.2.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-matrices2-2-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para logical" id="exe-matrices2-2-4-1-1">
+<div class="displaymath process-math" id="exe-matrices2-2-4-1-1-1">
+\begin{equation*}
+\left[ \begin{matrix} -1 \amp 3  \\ -1 \amp 2  \\ 1 \amp  -3  \end{matrix} \right] \twovec{x_1}{x_2} = \threevec{-5}{-3}{5} 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matrices2-2-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 2.4.3.2.c"><a tabindex="-1" href="#exe-matrices2-2-4" title="Copy heading and permalink for Task 2.4.3.2.c" aria-label="Copy heading and permalink for Task 2.4.3.2.c">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 2.4.3.2"><a tabindex="-1" href="#exe-matrices2-2" title="Copy heading and permalink for Exercise 2.4.3.2" aria-label="Copy heading and permalink for Exercise 2.4.3.2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-matrices2-3"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="exe-matrices2-3-1-1">
+<div class="para">Let <span class="process-math">\(A\)</span> be a matrix, <span class="process-math">\(A^\prime\)</span> its reduced echelon form, <span class="process-math">\([A | \mb{b}]\)</span> an augmented matrix and <span class="process-math">\([A^\prime | \mb{b}^\prime]\)</span> the augmented matrix obtained by row reducing <span class="process-math">\(A\text{.}\)</span> Explain why every solution to the row reduced matrix equation</div>
+<div class="displaymath process-math" id="exe-matrices2-3-1-1-6">
+\begin{equation*}
+A^\prime \mb{x} = \mb{b}^\prime 
+\end{equation*}
+</div>
+<div class="para">is also a solution to the original equation</div>
+<div class="displaymath process-math" id="exe-matrices2-3-1-1-7">
+\begin{equation*}
+A \mb{x} = \mb{b}. 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-matrices2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 2.4.3.3"><a tabindex="-1" href="#exe-matrices2-3" title="Copy heading and permalink for Exercise 2.4.3.3" aria-label="Copy heading and permalink for Exercise 2.4.3.3">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercises 2.4.3"><a tabindex="-1" href="#exe-matrices2" title="Copy heading and permalink for Exercises 2.4.3" aria-label="Copy heading and permalink for Exercises 2.4.3">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 2.4: Matrices II"><a tabindex="-1" href="#sec-matrices2" title="Copy heading and permalink for Section 2.4: Matrices II" aria-label="Copy heading and permalink for Section 2.4: Matrices II">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-lineartransformations1.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-vectorspaces2.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>

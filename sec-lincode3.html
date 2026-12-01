@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Linear Constant Coefficient ODE III</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: true,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Mathematical Scholars Calculus 3">
+<meta property="og:title" content="Mathematical Scholars Calculus 3">
+<meta property="book:title" content="Mathematical Scholars Calculus 3">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.4';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="ms-calculus-3.html"><span class="title">Mathematical Scholars Calculus 3</span></a></div>
+<p class="byline">Gabriel Kerr</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-lincode2.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-ordinary-differential-equations.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-linode.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\diff}{\text{d}}
+\newcommand{\mb}[1]{\mathbf{#1}}
+\newcommand{\coord}[2]{[#1]^{#2}}
+\newcommand{\chart}[2]{[#1]_{#2}}
+\newcommand{\twovec}[2]{\left[ \begin{matrix} #1 \\ #2 \end{matrix} \right]}
+\newcommand{\threevec}[3]{\left[ \begin{matrix} #1 \\ #2 \\ #3 \end{matrix} \right]}
+\newcommand{\im}{{\text{im}}}
+\newcommand{\cob}[3]{[#1]^{#3}_{#2}}
+\newcommand{\rk}{\textnormal{rank}}
+\newcommand{\nullity}{\textnormal{nullity}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-basics.html" class="internal"><span class="codenumber">1</span> <span class="title">Over(re)view</span></a></div>
+<ul id="ptx-toc-group-ch-basics" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-arithmetic.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Arithmetic Review</span></a></div>
+<ul id="ptx-toc-group-sec-arithmetic" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-arithmetic.html#exe-arithmetic-review" class="internal"><span class="codenumber">1.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-setsandfunctions.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Sets and Functions Review</span></a></div>
+<ul id="ptx-toc-group-sec-setsandfunctions" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-setsandfunctions.html#exe-setsandfunctions" class="internal"><span class="codenumber">1.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-equation.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Equations Review</span></a></div>
+<ul id="ptx-toc-group-sec-equation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-equation.html#sec-equation-3" class="internal"><span class="codenumber">1.3.1</span> <span class="title">General First Order ODE</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-equation.html#exe-equation" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-algebra.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Algebra</span></a></div>
+<ul id="ptx-toc-group-ch-linear-algebra" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices1.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Matrices I</span></a></div>
+<ul id="ptx-toc-group-sec-matrices1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices1.html#exe-matrices1" class="internal"><span class="codenumber">2.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces1.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Vector Spaces I</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces1.html#exe-vectorspaces1" class="internal"><span class="codenumber">2.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations1.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Linear Transformations I</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations1.html#exe-lineartransformations1" class="internal"><span class="codenumber">2.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices2.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Matrices II</span></a></div>
+<ul id="ptx-toc-group-sec-matrices2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowechelon" class="internal"><span class="codenumber">2.4.1</span> <span class="title">Row Echelon Form</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowreduction" class="internal"><span class="codenumber">2.4.2</span> <span class="title">Row Reduction</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices2.html#exe-matrices2" class="internal"><span class="codenumber">2.4.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces2.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Vector Spaces II</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-linearindependence" class="internal"><span class="codenumber">2.5.1</span> <span class="title">Independence and Dimension</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-annihilators" class="internal"><span class="codenumber">2.5.2</span> <span class="title">Annihilators</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces2.html#exe-vectorspaces2" class="internal"><span class="codenumber">2.5.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations2.html" class="internal"><span class="codenumber">2.6</span> <span class="title">Linear Transformations II</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations2.html#exe-lineartransformations2" class="internal"><span class="codenumber">2.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices3.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Matrices III</span></a></div>
+<ul id="ptx-toc-group-sec-matrices3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-elementarymatrices" class="internal"><span class="codenumber">2.7.1</span> <span class="title">Elementary Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-determinants" class="internal"><span class="codenumber">2.7.2</span> <span class="title">Determinants</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-proofofthm" class="internal"><span class="codenumber">2.7.3</span> <span class="title">Proof of Theorem 2.7.10</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-inverseformula" class="internal"><span class="codenumber">2.7.4</span> <span class="title">Formula for the Inverse</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices3.html#exe-matrices3" class="internal"><span class="codenumber">2.7.5</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-geometry.html" class="internal"><span class="codenumber">3</span> <span class="title">Linear Geometry</span></a></div>
+<ul id="ptx-toc-group-ch-linear-geometry" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom1.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Geometry I</span></a></div>
+<ul id="ptx-toc-group-sec-geom1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-transpose" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Transpose Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-dotproduct" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Dot Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-otherexamples" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Other Examples</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom1.html#exe-geom1" class="internal"><span class="codenumber">3.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom2.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Geometry II</span></a></div>
+<ul id="ptx-toc-group-sec-geom2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom2.html#exe-geom2" class="internal"><span class="codenumber">3.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-operators.html" class="internal"><span class="codenumber">4</span> <span class="title">Linear Operators</span></a></div>
+<ul id="ptx-toc-group-ch-linear-operators" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-diag1.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Diagonalization</span></a></div>
+<ul id="ptx-toc-group-sec-diag1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-eigenvalueproblem" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Eigenvalue Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#sec-diag1-4" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Eigenvector Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-diagprob" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Diagonalization Problem</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-diag1.html#exe-diag1" class="internal"><span class="codenumber">4.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-jnf.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Jordan Normal Form</span></a></div>
+<ul id="ptx-toc-group-sec-jnf" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-jnf.html#exe-jnf" class="internal"><span class="codenumber">4.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-spectral.html" class="internal"><span class="codenumber">4.3</span> <span class="title">The Spectral Theorem</span></a></div>
+<ul id="ptx-toc-group-sec-spectral" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-quadraticforms" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Quadratic Forms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-covmat" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Covariance Matrices</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-spectral.html#exe-spectral" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-ordinary-differential-equations.html" class="internal"><span class="codenumber">5</span> <span class="title">Ordinary Differential Equations</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-ordinary-differential-equations">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-paths.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Paths</span></a></div>
+<ul id="ptx-toc-group-sec-paths" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#sec-paths-3" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Curves vs. Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-tangentvectors" class="internal"><span class="codenumber">5.1.2</span> <span class="title">Tangent Vectors of Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-curvegeometry" class="internal"><span class="codenumber">5.1.3</span> <span class="title">The Geometry of Curves</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-paths.html#exe-paths" class="internal"><span class="codenumber">5.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode1.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Linear Constant Coefficient ODE I</span></a></div>
+<ul id="ptx-toc-group-sec-lincode1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode1.html#exe-lincode1" class="internal"><span class="codenumber">5.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode2.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Linear Constant Coefficient ODE II</span></a></div>
+<ul id="ptx-toc-group-sec-lincode2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode2.html#exe-lincode2" class="internal"><span class="codenumber">5.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-lincode3.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Linear Constant Coefficient ODE III</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-lincode3">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-lincode3.html#subsec-hode" class="internal"><span class="codenumber">5.4.1</span> <span class="title">Higher order linear ODE’s</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode3.html#exe-lincode3" class="internal"><span class="codenumber">5.4.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-linode.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Linear Ordinary Differential Equations</span></a></div>
+<ul id="ptx-toc-group-sec-linode" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-matrixexp" class="internal"><span class="codenumber">5.5.1</span> <span class="title">The Matrix Exponential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-higherode2" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Higher order linear ODE’s II</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-powerseries" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Power Series Methods</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-linode.html#exe-linode" class="internal"><span class="codenumber">5.5.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-laplace.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Laplace Transforms</span></a></div>
+<ul id="ptx-toc-group-sec-laplace" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-laplace.html#exe-laplace" class="internal"><span class="codenumber">5.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-lincode3">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Linear Constant Coefficient ODE III</span>
+</h1>
+<section class="introduction" id="sec-lincode3-2">
+<div class="para logical" id="sec-lincode3-2-1">
+<div class="para">In this section we will complete the study of this type of ODE by removing the homogeneous condition. The form of such an equation in <span class="process-math">\(K^n\)</span> is</div>
+<div class="displaymath process-math" id="eq-linearccnhODE">
+\begin{equation}
+\dot{\mb{x}} = A \mb{x} + \mb{f}\tag{5.4.1}
+\end{equation}
+</div>
+<div class="para">where</div>
+<div class="displaymath process-math" id="sec-lincode3-2-1-3">
+\begin{equation*}
+\mb{f} = \threevec{f_1 (t)}{\vdots}{f_n (t)}.
+\end{equation*}
+</div>
+<div class="para">As always, if <span class="process-math">\(A\)</span> is diagonalizable, we can change to our eigenbasis and get an immediate solution. This will be the case we focus on.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-lincode3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-particularsolutionnhode"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Solutions to Inhomogeneous  ODEs.</span>
+</h2>
+<div class="para logical" id="thm-particularsolutionnhode-2-1">
+<div class="para">Suppose <span class="process-math">\(A\)</span> is diagonalizable and <span class="process-math">\(P\)</span> is a change of basis matrix so that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-linearccnhODE.html" id="thm-particularsolutionnhode-2-1-3">
+\begin{equation*}
+P^{-1} A P = \text{Diag} ( \lambda_1, \ldots, \lambda_n ) 
+\end{equation*}
+</div>
+<div class="para">and let</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-linearccnhODE.html" id="thm-particularsolutionnhode-2-1-4">
+\begin{equation*}
+\threevec{g_1 (t)}{\vdots}{g_n (t)} = \mb{g} = P^{-1} \mb{f}. 
+\end{equation*}
+</div>
+<div class="para">If</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-linearccnhODE.html" id="thm-particularsolutionnhode-2-1-5">
+\begin{equation*}
+y_j (t) = e^{\lambda_j t} \int e^{-\lambda_j t} g_j (t) \diff{t} 
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-linearccnhODE.html" id="thm-particularsolutionnhode-2-1-6">
+\begin{equation*}
+\mb{y} (t) = \threevec{y_1 (t)}{\vdots}{y_n (t)} 
+\end{equation*}
+</div>
+<div class="para">then</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-linearccnhODE.html" id="thm-particularsolutionnhode-2-1-7">
+\begin{equation*}
+\mb{x} (t) = P \,\mb{y} (t) 
+\end{equation*}
+</div>
+<div class="para">is a solution to equation <a href="sec-lincode3.html#eq-linearccnhODE" class="xref" data-knowl="./knowl/xref/eq-linearccnhODE.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.1">(5.4.1)</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-particularsolutionnhode-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 5.4.1: Solutions to Inhomogeneous  ODEs"><a tabindex="-1" href="#thm-particularsolutionnhode" title="Copy heading and permalink for Theorem 5.4.1: Solutions to Inhomogeneous  ODEs" aria-label="Copy heading and permalink for Theorem 5.4.1: Solutions to Inhomogeneous  ODEs">🔗</a></div>
+</article>
+<details id="thm-particularsolutionnhode-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="thm-particularsolutionnhode-3-1">
+<div class="para">Since we are asserting only that we have found a solution, we need only check that equation <a href="sec-lincode3.html#eq-linearccnhODE" class="xref" data-knowl="./knowl/xref/eq-linearccnhODE.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.1">(5.4.1)</a> holds. First we observe that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-linearccnhODE.html" id="thm-particularsolutionnhode-3-1-2">
+\begin{align*}
+y_j^\prime (t) \amp = \frac{d}{dt} \left( e^{\lambda_j t} \int e^{-\lambda_j t} g_j (t) \diff{t} \right), \\
+\amp = \left( \frac{d}{dt} e^{\lambda_j t}  \right) \int e^{-\lambda_j t} g_j (t) \diff{t} + e^{\lambda_j t} \left(\frac{d}{dt}  \int e^{-\lambda_j t} g_j (t) \diff{t} \right), \\
+\amp = \lambda_j e^{\lambda_j t} \int e^{-\lambda_j t} g_j (t) \diff{t}  + e^{\lambda_j t} e^{-\lambda_j t} g_j (t) , \\
+\amp = \lambda_j y_j (t) + g_j (t). 
+\end{align*}
+</div>
+<div class="para">Using this, we then compute</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-linearccnhODE.html" id="thm-particularsolutionnhode-3-1-3">
+\begin{align*}
+\mb{x}^\prime (t) \amp = \frac{d}{dt} \left( P \,\mb{y}  (t) \right), \\
+\amp = P \, \mb{y}^\prime (t), \\
+\amp = P \, \threevec{y_1^\prime (t)}{\vdots}{y_n^\prime (t)}, \\
+\amp = P \left( \threevec{\lambda_1 y_1 (t) + g_1 (t)}{\vdots}{\lambda_n y_n (t) + g_n (t)} \right), \\
+\amp =  P\, \left( \threevec{\lambda_1 y_1 (t)}{\vdots}{\lambda_n y_n (t)} + \threevec{ g_1 (t)}{\vdots}{g_n (t)} \right), \\
+\amp = P\, \left( \text{Diag} (\lambda_1 , \ldots, \lambda_n)\, \mb{y} (t) + \mb{g} (t) \right), \\
+\amp = P\, \text{Diag} (\lambda_1 , \ldots, \lambda_n)\,\mb{y} (t) + P\, \mb{g} (t), \\
+\amp = P\, \text{Diag} (\lambda_1 , \ldots, \lambda_n)\, P^{-1}\, \mb{x} (t) + P\, \mb{g} (t), \\
+\amp = A\, \mb{x} (t) + \mb{f} (t). 
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-particularsolutionnhode-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.4.1.1"><a tabindex="-1" href="#thm-particularsolutionnhode-3" title="Copy heading and permalink for Proof 5.4.1.1" aria-label="Copy heading and permalink for Proof 5.4.1.1">🔗</a></div>
+</article></details>
+<div class="para" id="sec-lincode3-2-3">As it turns out, once we obtain a particular solution to the non-homogeneous equation, we can use our previous homogeneous solutions to get the general solution.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-lincode3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="corollary theorem-like" id="cor-generalnonhomosolution"><h2 class="heading">
+<span class="type">Corollary</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="cor-generalnonhomosolution-1-1">
+<div class="para">If <span class="process-math">\(\mb{x}_1, \ldots, \mb{x}_n\)</span> are linearly independent solutions to the homogeneous equation</div>
+<div class="displaymath process-math" id="cor-generalnonhomosolution-1-1-2">
+\begin{equation*}
+\dot{\mb{x}} = A \mb{x} 
+\end{equation*}
+</div>
+<div class="para">and <span class="process-math">\(\mb{x}_p\)</span> is a particular solution to</div>
+<div class="displaymath process-math" id="cor-generalnonhomosolution-1-1-4">
+\begin{equation*}
+\dot{\mb{x}} = A \mb{x} + \mb{f} 
+\end{equation*}
+</div>
+<div class="para">then the general solution is given by</div>
+<div class="displaymath process-math" id="eq-generalnonhomosolution">
+\begin{equation}
+\mb{x}  = \mb{x}_p + C_1 \mb{x}_1 + \cdots + C_n \mb{x}_n .\tag{5.4.2}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-generalnonhomosolution-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Corollary 5.4.2"><a tabindex="-1" href="#cor-generalnonhomosolution" title="Copy heading and permalink for Corollary 5.4.2" aria-label="Copy heading and permalink for Corollary 5.4.2">🔗</a></div>
+</article>
+<details id="cor-generalnonhomosolution-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="cor-generalnonhomosolution-2-1">
+<div class="para">It is an exercise to see that <span class="process-math">\(\mb{x}\)</span> is a solution to the non-homogeneous equation. If <span class="process-math">\(\mb{y}\)</span> is any solution, then from the uniqueness theorem, any solution <span class="process-math">\(\mb{x}\)</span> with <span class="process-math">\(\mb{x} (0) = \mb{y} (0)\)</span> must equal <span class="process-math">\(\mb{y}\text{.}\)</span> But since <span class="process-math">\(\mb{x}_1, \ldots, \mb{x}_n\)</span> are linearly independent, so are <span class="process-math">\(\mb{x}_1 (0), \ldots, \mb{x}_n (0)\)</span> which implies they form a basis of <span class="process-math">\(\mathbb{R}^n\text{.}\)</span> Thus there are constants <span class="process-math">\(C_1, \ldots, C_n\)</span> so that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-generalnonhomosolution.html" id="cor-generalnonhomosolution-2-1-10">
+\begin{equation*}
+\mb{y}(0) - \mb{x}_p (0) = C_1 \mb{x}_1 (0) + \cdots + C_n \mb{x}_n (0). 
+\end{equation*}
+</div>
+<div class="para">This then means that <span class="process-math">\(\mb{y} (0) = \mb{x} (0)\)</span> for the solution in equation <a href="sec-lincode3.html#eq-generalnonhomosolution" class="xref" data-knowl="./knowl/xref/eq-generalnonhomosolution.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.2">(5.4.2)</a> and we are done.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-generalnonhomosolution-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.4.2.1"><a tabindex="-1" href="#cor-generalnonhomosolution-2" title="Copy heading and permalink for Proof 5.4.2.1" aria-label="Copy heading and permalink for Proof 5.4.2.1">🔗</a></div>
+</article></details>
+<div class="para" id="sec-lincode3-2-5">Combining <a href="sec-lincode3.html#thm-particularsolutionnhode" class="xref" data-knowl="./knowl/xref/thm-particularsolutionnhode.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.4.1: Solutions to Inhomogeneous  ODEs">Theorem 5.4.1</a>, <a href="sec-lincode1.html#thm-generallinearhomogeneoussol" class="xref" data-knowl="./knowl/xref/thm-generallinearhomogeneoussol.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.2.5">Theorem 5.2.5</a> and <a href="sec-lincode3.html#cor-generalnonhomosolution" class="xref" data-knowl="./knowl/xref/cor-generalnonhomosolution.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 5.4.2">Corollary 5.4.2</a> gives us the methods to obtain general solutions to any constant coefficient linear ODE. That said, these methods can contain obstacles that are difficult to overcome such as finding roots of polynomials or integrating difficult functions. Moreover, many linear ordinary differential equations of interest do not have constant coefficients and of course, there are non-linear ordinary differential equations that are also of great interest. In coming sections, we will build some new tools to address some of these cases. For now though, let us look at a couple of examples of the nonhomogeneous case.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-lincode3-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-lineardiagonalode4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A non-homogeneous two dimensional equation.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="ex-lineardiagonalode4-2-1">
+<div class="para">In <a href="sec-lincode2.html#ex-lineardiagonalode" class="xref" data-knowl="./knowl/xref/ex-lineardiagonalode.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 5.3.2: Two real dimensional equation">Example 5.3.2</a> we considered the linear system</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-2">
+\begin{align*}
+x^\prime (t) \amp = -4 x(t) - 3 y(t), \\
+y^\prime (t) \amp = 6 x (t) + 5 y(t). 
+\end{align*}
+</div>
+<div class="para">Let us consider a non-homogeneous version of this system such as</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-3">
+\begin{align*}
+x^\prime (t) \amp = -4 x(t) - 3 y(t) + t, \\
+y^\prime (t) \amp = 6 x (t) + 5 y(t) - 3t. 
+\end{align*}
+</div>
+<div class="para">We can write this as the matrix equation</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-4">
+\begin{equation*}
+\dot{\mb{x}} = \left[ \begin{matrix} -4 \amp -3 \\ 6 \amp 5 \end{matrix} \right] \mb{x} + \twovec{t}{-3t}.
+\end{equation*}
+</div>
+<div class="para">In this case we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-5">
+\begin{equation*}
+\mb{f} (t) = \twovec{t}{-3t}.
+\end{equation*}
+</div>
+<div class="para">Looking back to the example, we see that we found the <span class="process-math">\((-1)\)</span>-eigenvector <span class="process-math">\(\mb{v}_1\)</span> and <span class="process-math">\(2\)</span>-eigenvector <span class="process-math">\(\mb{v}_2\)</span> which form an eigenbasis</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-10">
+\begin{equation*}
+\mathcal{B} = \left\{  \mb{v}_1 , \mb{v}_2 \right\} = \left\{ \twovec{1}{-1},  \twovec{-1}{2} \right\}.
+\end{equation*}
+</div>
+<div class="para">From these we had the change of basis matrices</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-11">
+\begin{equation*}
+P = \left[ \begin{matrix} 1 \amp -1 \\ -1 \amp 2 \end{matrix} \right] , \hspace{.3in} P^{-1} = \left[ \begin{matrix} 2 \amp 1 \\ 1 \amp 1 \end{matrix} \right].
+\end{equation*}
+</div>
+<div class="para">Using this, we apply <a href="sec-lincode3.html#thm-particularsolutionnhode" class="xref" data-knowl="./knowl/xref/thm-particularsolutionnhode.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.4.1: Solutions to Inhomogeneous  ODEs">Theorem 5.4.1</a> to find</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-13">
+\begin{equation*}
+\mb{g} (t) = \twovec{g_1 (t)}{g_2 (t)} = P^{-1} \mb{f} (t) = \twovec{2 t - 3t}{t - 3t} = \twovec{-t}{-2t}.
+\end{equation*}
+</div>
+<div class="para">We then can calculate the integrals using integration by parts</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-14">
+\begin{align*}
+y_1 (t) \amp = e^{-t} \int e^t (-t) \diff{t}, \\
+\amp = - e^{-t} (t e^t - e^t), \\
+\amp = 1 - t. \\
+y_2 (t) \amp = e^{2t} \int e^{-2t} (-2t) \diff{t}, \\
+\amp = e^{2t} \left( t e^{-2t} + \frac{1}{2}e^{-2t}\right), \\
+\amp = t + \frac{1}{2}. 
+\end{align*}
+</div>
+<div class="para">Finally, we then obtain a particular solution</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-15">
+\begin{equation*}
+\mb{x}_p (t) = P \mb{y} (t) = \left[ \begin{matrix} 1 \amp -1 \\ -1 \amp 2 \end{matrix} \right] \twovec{1 - t}{t + 1/2} = \twovec{1/2 - 2t}{3t}.
+\end{equation*}
+</div>
+<div class="para">Using the homogeneous solutions <a href="sec-lincode2.html#ex-lineardiagonalode-2-2-16" class="xref" data-knowl="./knowl/xref/eq-lindiagsol.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.3.3">(5.3.3)</a> gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-lineardiagonalode.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-lindiagsol.html" id="ex-lineardiagonalode4-2-1-17">
+\begin{align*}
+\mb{x} (t) \amp = C_1 e^{-t} \mb{v}_1 + C_2 e^{2t} \mb{v}_2 + \mb{x}_p (t), \\
+\amp = \twovec{C_1 e^{-t} - C_2 e^{2t}  - 2t + 1/2 }{ - C_1 e^{-t} + 2 C_2 e^{2t} + 3t }. 
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-lineardiagonalode4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.4.3: A non-homogeneous two dimensional equation"><a tabindex="-1" href="#ex-lineardiagonalode4" title="Copy heading and permalink for Example 5.4.3: A non-homogeneous two dimensional equation" aria-label="Copy heading and permalink for Example 5.4.3: A non-homogeneous two dimensional equation">🔗</a></div>
+</article></details>
+<div class="para" id="sec-lincode3-2-7">We now consider a second order scalar ODE.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-lincode3-2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-resonance" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Resonance.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="ex-resonance-2-1">
+<div class="para">One of the most fascinating applications of linear ODE’s is the spring-mass explored in <a href="sec-lincode2.html#ex-springmass" class="xref" data-knowl="./knowl/xref/ex-springmass.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 5.3.6: ">Example 5.3.6</a>. Recall the homogeneous equation was</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-2">
+\begin{equation*}
+x^{\prime \prime} + \tilde{b} x^\prime + \tilde{k} x = 0.
+\end{equation*}
+</div>
+<div class="para">Adding an inhomgeneous term to this equation gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-3">
+\begin{equation*}
+x^{\prime \prime} + \tilde{b} x^\prime + \tilde{k} x = f(t).
+\end{equation*}
+</div>
+<div class="para">To adopt this into the first order framework, we may rewrite the equation as</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-4">
+\begin{equation*}
+\dot{\mb{x}} = \left[ \begin{matrix} 0 \amp 1 \\ -\tilde{k} \amp - \tilde{b} \end{matrix} \right] \mb{x} + \twovec{0}{f(t)} \hspace{.3in} \text{where} \hspace{.2in} \mb{x} = \twovec{x_0 (t)}{x_1 (t)}.
+\end{equation*}
+</div>
+<div class="para">We now focus our attention on the case of <span class="process-math">\(\tilde{b} \lt 2 \sqrt{\tilde{k}}\)</span> where there is some oscillation. By equation <a href="sec-lincode2.html#eq-springmasseigenbasis" class="xref" data-knowl="./knowl/xref/eq-springmasseigenbasis.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.3.11">(5.3.11)</a> we have the eigenvalues</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-7">
+\begin{equation*}
+\lambda = - \alpha + i \beta, \hspace{.5in} \bar{\lambda} = - \alpha - i \beta.
+\end{equation*}
+</div>
+<div class="para">which are roots of the characteristic polynomial. Here <span class="process-math">\(\alpha \geq 0\)</span> and we have the eigenbasis</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="eq-springmasseigenbasis2">
+\begin{equation}
+\mathcal{B} = \left\{ \mb{w}_1, \bar{\mb{w}}_1 \right\} = \left\{ \twovec{1}{\lambda}, \twovec{1}{\bar{\lambda}} \right\}.\tag{5.4.3}
+\end{equation}
+</div>
+<div class="para">This gives the matrix</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-10">
+\begin{equation*}
+P = \left[ \begin{matrix} 1 \amp 1 \\ \lambda \amp \bar{\lambda} \end{matrix} \right]
+\end{equation*}
+</div>
+<div class="para">which has inverse</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-11">
+\begin{equation*}
+P^{-1} = \frac{i}{2\beta} \left[ \begin{matrix} \bar{\lambda} \amp -1 \\ -\lambda \amp 1 \end{matrix} \right]
+\end{equation*}
+</div>
+<div class="para">Now</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-12">
+\begin{equation*}
+\mb{g} (t) = \twovec{g_1 (t)}{g_2 (t)} = P^{-1} \twovec{0}{f (t)} = \frac{i}{2\beta} \twovec{- f (t)}{f(t)}
+\end{equation*}
+</div>
+<div class="para">can be used with <a href="sec-lincode3.html#thm-particularsolutionnhode" class="xref" data-knowl="./knowl/xref/thm-particularsolutionnhode.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 5.4.1: Solutions to Inhomogeneous  ODEs">Theorem 5.4.1</a> to obtain a particular solution which is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="eq-particularspringmass">
+\begin{equation}
+x_p (t) = \frac{i}{2 \beta} \left( - e^{\lambda t} \int e^{- \lambda t} f(t) \diff{t} + e^{\bar{\lambda} t} \int e^{- \bar{\lambda} t} f(t) \diff{t} \right).\tag{5.4.4}
+\end{equation}
+</div>
+<div class="para">Thus to obtain the solution, we must start by calculating</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-15">
+\begin{equation*}
+e^{\zeta t} \int e^{- \zeta t} f(t) \diff{t}.
+\end{equation*}
+</div>
+<div class="para">Now, given any <span class="process-math">\(f(t)\)</span> this problem could become quite a difficult (even impossible) integral problem. However, one practical case to consider is when <span class="process-math">\(f(t)\)</span> is an exponential <span class="process-math">\(e^{\omega t}\)</span> itself for some complex number <span class="process-math">\(\omega\text{.}\)</span> The reason this is practical is that such <span class="process-math">\(f(t)\)</span> can be thought of as an external force acting on the spring-mass system and may involve some periodicity. So we will consider the case of</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-21">
+\begin{equation*}
+f(t) = e^{\omega t}
+\end{equation*}
+</div>
+<div class="para">and note we can obtain <span class="process-math">\(\sin\)</span> and <span class="process-math">\(\cos\)</span> functions by taking real and complex parts of this one. Writing this out, we obtain</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-24">
+\begin{equation*}
+e^{\zeta t} \int e^{- \zeta t} e^{\omega t} \diff{t} = e^{\zeta t} \int e^{(\omega - \zeta ) t}  \diff{t},
+\end{equation*}
+</div>
+<div class="para">It is here that we notice a very special situation can occur, namely the case when  <span class="process-math">\(\omega = \zeta\text{.}\)</span> First let us assume this is not the case and compute</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-1-26">
+\begin{equation*}
+e^{\zeta t} \int e^{- \zeta t} e^{\omega t} \diff{t} = \frac{e^{\omega t}}{\omega - \zeta} . 
+\end{equation*}
+</div>
+<div class="para">Then the particular solution in equation <a href="sec-lincode3.html#eq-particularspringmass" class="xref" data-knowl="./knowl/xref/eq-particularspringmass.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.4">(5.4.4)</a>  is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-springmass.html ./knowl/xref/eq-springmasseigenbasis.html ./knowl/xref/thm-particularsolutionnhode.html ./knowl/xref/eq-particularspringmass.html" id="eq-solutionspringmass">
+\begin{align}
+x_p (t) \amp = \frac{i}{2 \beta} \left( - \frac{e^{\omega t}}{\omega - \lambda} + \frac{e^{\omega t}}{\omega - \bar{\lambda}} \right), \tag{5.4.5}\\
+\amp = \frac{i e^{\omega t}}{2 \beta} \left( \frac{\bar{\lambda} - \lambda}{(\omega - \lambda) (\omega - \bar{\lambda})} \right),\tag{5.4.6}\\
+\amp = \frac{e^{\omega t}}{(\omega - \lambda) (\omega - \bar{\lambda})}. \tag{5.4.7}
+\end{align}
+</div>
+<div class="para">Adding a homogeneous term gives the general solution.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-resonance-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="ex-resonance-2-2">
+<div class="para">This case when <span class="process-math">\(\omega = \lambda\)</span> or <span class="process-math">\(\omega = \bar{\lambda}\)</span> (usually when no damping is present and <span class="process-math">\(\omega\)</span> is purely imaginary) is called <dfn class="terminology">pure resonance</dfn>. Let’s assume <span class="process-math">\(\omega = \lambda\)</span> so that equation <a href="sec-lincode3.html#eq-particularspringmass" class="xref" data-knowl="./knowl/xref/eq-particularspringmass.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.4">(5.4.4)</a> gives us the solution</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-2-7">
+\begin{align*}
+x_p (t) \amp = \frac{i}{2\beta}  \left( - e^{\lambda t} t + \frac{e^{\lambda t}}{\lambda - \bar{\lambda}} \right), \\
+\amp = \frac{e^{\lambda t}\left( 1 - 2\beta i t \right)}{4\beta^2}
+\end{align*}
+</div>
+<div class="para">To understand this solution, let’s consider when there is no damping so that <span class="process-math">\(\lambda = i \beta\)</span> and take the real part of the homogeneous term <span class="process-math">\(\operatorname{Re} (f(t)) = \cos (\beta t)\)</span> and thus the real part of our solution to find a shocking solution</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-particularspringmass.html" id="ex-resonance-2-2-10">
+\begin{equation*}
+\operatorname{Re} (x_p (t)) = \frac{1}{4\beta^2}  \cos (\beta t) + \frac{t \sin (\beta t )}{2 \beta }.
+\end{equation*}
+</div>
+<div class="para">Why is this so shocking? Well, observe that there is a <span class="process-math">\(t\)</span> in the amplitude of the <span class="process-math">\(\sin \)</span> function which means that this solution oscillates but is <em class="emphasis">unbounded</em>. This resonance occurs when the intrinsic frequency of the spring matches the forcing frequency and explains many tragic disasters (like suspension bridges being destroyed by the wind blowing in certain frequencies). Examining the prior solutions show that all other solutions (with bounded forcing term) are in fact bounded solutions and most experience exponential decay (which is certainly good for bridges and other things!).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-resonance-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.4.4: Resonance"><a tabindex="-1" href="#ex-resonance" title="Copy heading and permalink for Example 5.4.4: Resonance" aria-label="Copy heading and permalink for Example 5.4.4: Resonance">🔗</a></div>
+</article></details></section>
+<section class="subsection" id="subsec-hode">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Higher order linear ODE’s</span>
+</h2>
+<div class="para" id="subsec-hode-2">While we solved the spring-mass system as a first order system of differential equations, it is in fact easier to find these solutions if we consider the whole equation as a single differential operator equation. This generalizes to all higher order linear differential equations with constant coefficients and we take a moment to explain this more elementary approach.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-hode-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-hode-3">First, we make a definition.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-hode-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-smoothpath"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-smoothpath-2-1">For an inner product space <span class="process-math">\(V\text{,}\)</span> a path <span class="process-math">\(\mb{x} : I \to V\)</span> is called <dfn class="terminology">smooth</dfn> if tangent vectors exist to any order.  The vector space of smooth paths is denoted <span class="process-math">\(C^\infty (I, V)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-smoothpath-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.4.5"><a tabindex="-1" href="#def-smoothpath" title="Copy heading and permalink for Definition 5.4.5" aria-label="Copy heading and permalink for Definition 5.4.5">🔗</a></div>
+</article>
+<div class="para logical" id="subsec-hode-5">
+<div class="para">As infinite dimensional vector spaces go, <span class="process-math">\(C^\infty (I, V)\)</span> is not optimal and is often replaced with a Hilbert space. Nevertheless, for our purpose, it will do just fine. We will consider the case where <span class="process-math">\(V = \mathbb{C}\text{.}\)</span> In this case, we have the linear transformation</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-3">
+\begin{equation*}
+\frac{d}{dt} : C^\infty (I , \mathbb{C} ) \to C^\infty (I, \mathbb{C} ) .
+\end{equation*}
+</div>
+<div class="para">This is the most basic of differential operators, but perhaps it is a new experience to consider this as a linear transformation. If we do, then we note that the eigenvalues are in fact all complex numbers! Indeed, taking <span class="process-math">\(\lambda \in \mathbb{C}\)</span> we have the eigenfunction</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-5">
+\begin{equation*}
+e^{\lambda t}
+\end{equation*}
+</div>
+<div class="para">which spans the <span class="process-math">\(\lambda\)</span>-eigenspace of the derivative. How can this be used? Well, let’s look at our homogeneous higher order differential equation again</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-7">
+\begin{equation*}
+x^{(n)} (t) + a_{n - 1}x^{(n - 1)} (t) + \cdots + a_1 x^\prime (t) + a_0 x(t) = 0 .
+\end{equation*}
+</div>
+<div class="para">and see that if the characteristic equation</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-8">
+\begin{equation*}
+s^n + a_{n - 1} \lambda^{n - 1} + \cdots + a_1 s + a_0 = 0
+\end{equation*}
+</div>
+<div class="para">has solutions <span class="process-math">\(\lambda_1, \ldots, \lambda_n\)</span> then our equation becomes</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-10">
+\begin{equation*}
+\left( \frac{d}{dt} - \lambda_1 I \right) \cdots \left( \frac{d}{dt} - \lambda_n I \right) x (t) = 0.
+\end{equation*}
+</div>
+<div class="para">The expression</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-11">
+\begin{equation*}
+\left( \frac{d}{dt} - \lambda_1 I \right) \cdots \left( \frac{d}{dt} - \lambda_n \right) 
+\end{equation*}
+</div>
+<div class="para">is a linear transformation from <span class="process-math">\(C^{\infty} (\mathbb{C})\)</span> to itself and thus solutions to the homogeneous equation are just elements of the kernel of this transformation. If each of the <span class="process-math">\(\lambda_i\)</span> are distinct, then it is not hard to see that these are just the eigenfunctions of the derivative</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-14">
+\begin{equation*}
+e^{\lambda_1 t}, \ldots e^{\lambda_n t}.
+\end{equation*}
+</div>
+<div class="para">In the case when there is multiplicity, we have a factor of the differential operator of the form</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-15">
+\begin{equation*}
+\left( \frac{d}{dt} - \lambda I \right)^k .
+\end{equation*}
+</div>
+<div class="para">Finding vectors in the kernel of this operator is precisely the same as finding generalized <span class="process-math">\(\lambda\)</span>-eigenvectors of <span class="process-math">\(\frac{d}{dt}\text{.}\)</span> In fact, the space of generalized <span class="process-math">\(\lambda\)</span>-eigenvectors is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-19">
+\begin{equation*}
+e^{\lambda t}, t e^{\lambda t}, \frac{t^2}{2!} e^{\lambda t}, \ldots
+\end{equation*}
+</div>
+<div class="para">so this derivative operator not only has every number as an eigenvalue, every eigenvalue has an infinite dimensional generalized eigenspace! Of course, only the first <span class="process-math">\(k\)</span> generalized eigenvectors solve the equation</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-21">
+\begin{equation*}
+\left( \frac{d}{dt} - \lambda I \right)^k x (t) = 0.
+\end{equation*}
+</div>
+<div class="para">Thus if the characteristic polynomial is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-22">
+\begin{equation*}
+(s - \lambda_1)^{k_1} \cdots (s - \lambda_r)^{k_r} 
+\end{equation*}
+</div>
+<div class="para">then the general solution to the homogeneous differential equation (as a complex valued function) is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="subsec-hode-5-23">
+\begin{align*}
+x (t) \amp = e^{\lambda_1 t} \left( C_{1,0} + C_{1,1} t + \cdots + C_{1, k_1 - 1} \frac{t^{k_1 - 1}}{(k_1 - 1)!} \right) + \cdots\\
+\amp  \cdots +  e^{\lambda_r t} \left( C_{r,0} + C_{r,1} t + \cdots + C_{r, k_r - 1} \frac{t^{k_r - 1}}{(k_r - 1)!} \right)
+\end{align*}
+</div>
+<div class="para">Now, the non-homogeneous case with eigenfunction <span class="process-math">\(f(t) = e^{\omega t}\)</span> looks like</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="eq-diffoperator">
+\begin{equation}
+\left( \frac{d}{dt} - \lambda_1 I \right)^{k_1} \cdots \left( \frac{d}{dt} - \lambda_r I \right)^{k_r} x (t) = e^{\omega t} .\tag{5.4.8}
+\end{equation}
+</div>
+<div class="para">If <span class="process-math">\(\omega\)</span> is not one of the <span class="process-math">\(\lambda_i\text{,}\)</span> one sees that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-generalnonhomosolution.html" id="eq-solutioncomplex">
+\begin{equation}
+x_p (t) = \frac{e^{\omega t}}{(\omega - \lambda_1)^{k_1} \cdots (\omega - \lambda_r)^{k_r} }\tag{5.4.9}
+\end{equation}
+</div>
+<div class="para">gives a solution. Using <a href="sec-lincode3.html#cor-generalnonhomosolution" class="xref" data-knowl="./knowl/xref/cor-generalnonhomosolution.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 5.4.2">Corollary 5.4.2</a> gives the general solution in this case.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-hode-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-hode-6">
+<div class="para">When <span class="process-math">\(\omega\)</span> does occur as one of the <span class="process-math">\(\lambda_i\)</span> (which is the case of resonance), we must use the appropriate generalized <span class="process-math">\(\omega\)</span>-eigenfunction. Suppose, for example, that <span class="process-math">\(\omega = \lambda_1\)</span> then</div>
+<div class="displaymath process-math" id="eq-solutioncomplex2">
+\begin{equation}
+x_p (t) = \frac{t^{k_1} e^{\omega t}}{k_1! \, (\omega - \lambda_2)^{k_2} \cdots (\omega - \lambda_r)^{k_r}}\tag{5.4.10}
+\end{equation}
+</div>
+<div class="para">These general solutions then lead to what is called the <dfn class="terminology">method of undetermined coefficients</dfn>. In truth, this is simply writing the general solution and solving the linear algebra problem presented by the initial conditions. Let us work through an example.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-hode-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-methodundcoef" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Method of undetermined coefficients.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="ex-methodundcoef-2-1">
+<div class="para">Consider the differential equation</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-1">
+\begin{equation*}
+x^{\prime \prime \prime} (t) - x^{\prime \prime} (t) + x^\prime (t) - x (t)  =  \sin (t).
+\end{equation*}
+</div>
+<div class="para">with initial conditions <span class="process-math">\(x (0) = 0\text{,}\)</span> <span class="process-math">\(x^\prime (0) = 1/4\)</span> and <span class="process-math">\(x^{\prime \prime} (t) = - 1 /2\text{.}\)</span> We calculate and factor the characteristic polynomial to see</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-5">
+\begin{equation*}
+s^3 - s^2 + s - 1 = (s - 1) (s^2 + 1) = (s - 1) (s - i ) (s + i ).
+\end{equation*}
+</div>
+<div class="para">So the homogeneous solutions can be written in the form</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-6">
+\begin{equation*}
+x_h (t) = C_1 e^{i t} + C_2 e^{ - i t} + C_3 e^{t}.
+\end{equation*}
+</div>
+<div class="para">Now, we take a look at the inhomogeneous term <span class="process-math">\(t \sin (t)\)</span> and use our impressive knowledge to suggestively rewrite it</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-8">
+\begin{equation*}
+\sin (t) = \frac{i }{2} \left( e^{-it} - e^{it} \right) =  \frac{i }{2} e^{-it} - \frac{i }{2}  e^{it} .
+\end{equation*}
+</div>
+<div class="para">We observe that the functions <span class="process-math">\(e^{it}\)</span> and <span class="process-math">\(e^{-it}\)</span> are <span class="process-math">\(i\)</span> and <span class="process-math">\((-i)\)</span>-eigenfunctions for the derivative. Applying equation <a href="sec-lincode3.html#eq-solutioncomplex" class="xref" data-knowl="./knowl/xref/eq-solutioncomplex.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.9">(5.4.9)</a> and linearity gives the particular solution,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-14">
+\begin{align*}
+x_p (t) \amp = \frac{i}{2}  \frac{t e^{-it}}{(-i - 1)(-i - i)}  - \frac{i}{2}  \frac{t e^{it}}{(i - 1)(i + i)}, \\
+\amp = \frac{t}{4} \left( \frac{e^{-it}}{1 + i} + \frac{e^{it}}{1 - i} \right),\\
+\amp = \frac{t}{2} \operatorname{Re} \left( \frac{e^{-it}}{1 + i} \right), \\
+\amp = \frac{t}{4} \operatorname{Re} \left( (1 - i ) e^{-it} \right), \\
+\amp = \frac{t}{4} \operatorname{Re} \left( \cos (t) - i \sin (t) - i \cos (t) + \sin (t)   \right), \\
+\amp =  \frac{t \cos (t) - t \sin (t)}{4}.
+\end{align*}
+</div>
+<div class="para">Thus the general solution is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-15">
+\begin{equation*}
+x (t) = x_h (t) + x_p (t) = C_1 e^{i t} + C_2 e^{ - i t} + C_3 e^{t} + \frac{t \cos (t) - t \sin (t)}{4}. 
+\end{equation*}
+</div>
+<div class="para">To find our actual solution we simply apply initial conditions and see</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-16">
+\begin{align*}
+C_1 + C_2 + C_3 \amp = x(0) = 0,\\
+iC_1 - iC_2 + C_3 + 1/4 \amp = x^\prime (0) = 1/4,\\
+-C_1 - C_2 + C_3 - 1/2 \amp = x^{\prime \prime} (0) =  1/2. 
+\end{align*}
+</div>
+<div class="para">This is a linear system which can be written as</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-17">
+\begin{equation*}
+\left[ \begin{matrix} 1 \amp 1 \amp 1 \\ i \amp -i \amp 1 \\ -1 \amp -1 \amp 1 \end{matrix} \right] \threevec{C_1}{C_2}{C_3}  = \threevec{0}{0}{1}.
+\end{equation*}
+</div>
+<div class="para">Solving this system gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-18">
+\begin{equation*}
+\threevec{C_1}{C_2}{C_3} = \threevec{\frac{-1 + i}{4}}{\frac{-1 - i}{4}}{\frac{1}{2}} . 
+\end{equation*}
+</div>
+<div class="para">Putting this into our general solution and simplifying gives the real function</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-solutioncomplex.html" id="ex-methodundcoef-2-1-19">
+\begin{equation*}
+x (t) =  \frac{(t - 2)\cos (t) + (t - 2) \sin (t) + 2e^t}{4} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-methodundcoef-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.4.6: Method of undetermined coefficients"><a tabindex="-1" href="#ex-methodundcoef" title="Copy heading and permalink for Example 5.4.6: Method of undetermined coefficients" aria-label="Copy heading and permalink for Example 5.4.6: Method of undetermined coefficients">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 5.4.1: Higher order linear ODE’s"><a tabindex="-1" href="#subsec-hode" title="Copy heading and permalink for Subsection 5.4.1: Higher order linear ODE’s" aria-label="Copy heading and permalink for Subsection 5.4.1: Higher order linear ODE’s">🔗</a></div>
+</section>
+<section class="exercises" id="exe-lincode3">
+<h2 class="heading hide-type">
+<span class="type">Exercises</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.4.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Exercises</span>
+</h2>
+<article class="exercise exercise-like" id="exe-lincode3-1"><h3 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="exe-lincode3-1-1-1">
+<div class="para">Find the solution to the non-homogeneous linear system</div>
+<div class="displaymath process-math" id="exe-lincode3-1-1-1-1">
+\begin{align*}
+x_1^\prime (t) \amp = -3 x_1(t) - 6 x_2(t) + 2t, \\
+x_2^\prime (t) \amp = 2 x_1 (t) + 4 x_2 (t) - t. 
+\end{align*}
+</div>
+<div class="para">with initial conditions <span class="process-math">\(x_1(0) = 1 = x_2(0)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-lincode3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.4.2.1"><a tabindex="-1" href="#exe-lincode3-1" title="Copy heading and permalink for Exercise 5.4.2.1" aria-label="Copy heading and permalink for Exercise 5.4.2.1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-lincode3-2"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-lincode3-2-1-1">Show that when <span class="process-math">\(\omega\)</span> is distinct from <span class="process-math">\(\lambda_1, \ldots, \lambda_r\text{,}\)</span> <span class="process-math">\(x_p (t)\)</span> in equation <a href="sec-lincode3.html#eq-solutioncomplex" class="xref" data-knowl="./knowl/xref/eq-solutioncomplex.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.9">(5.4.9)</a> solves the non-homogeneous equation <a href="sec-lincode3.html#eq-diffoperator" class="xref" data-knowl="./knowl/xref/eq-diffoperator.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.8">(5.4.8)</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-lincode3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.4.2.2"><a tabindex="-1" href="#exe-lincode3-2" title="Copy heading and permalink for Exercise 5.4.2.2" aria-label="Copy heading and permalink for Exercise 5.4.2.2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-lincode3-3"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-lincode3-3-1-1">Show that when <span class="process-math">\(\omega = \lambda_1\text{,}\)</span> <span class="process-math">\(x_p (t)\)</span> in equation <a href="sec-lincode3.html#eq-solutioncomplex2" class="xref" data-knowl="./knowl/xref/eq-solutioncomplex2.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.10">(5.4.10)</a> solves the non-homogeneous equation <a href="sec-lincode3.html#eq-diffoperator" class="xref" data-knowl="./knowl/xref/eq-diffoperator.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.4.8">(5.4.8)</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-lincode3-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.4.2.3"><a tabindex="-1" href="#exe-lincode3-3" title="Copy heading and permalink for Exercise 5.4.2.3" aria-label="Copy heading and permalink for Exercise 5.4.2.3">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-lincode-nh"><h3 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="exe-lincode-nh-1-1">
+<div class="para">Solve the differential equation</div>
+<div class="displaymath process-math" id="exe-lincode-nh-1-1-1">
+\begin{equation*}
+x^{\prime \prime} (t) + x^\prime (t) + x(t) =   \cos \left(t \right). 
+\end{equation*}
+</div>
+<div class="para">if <span class="process-math">\(x (0) = x^\prime (0)  = 0\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-lincode-nh-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.4.2.4"><a tabindex="-1" href="#exe-lincode-nh" title="Copy heading and permalink for Exercise 5.4.2.4" aria-label="Copy heading and permalink for Exercise 5.4.2.4">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercises 5.4.2"><a tabindex="-1" href="#exe-lincode3" title="Copy heading and permalink for Exercises 5.4.2" aria-label="Copy heading and permalink for Exercises 5.4.2">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 5.4: Linear Constant Coefficient ODE III"><a tabindex="-1" href="#sec-lincode3" title="Copy heading and permalink for Section 5.4: Linear Constant Coefficient ODE III" aria-label="Copy heading and permalink for Section 5.4: Linear Constant Coefficient ODE III">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-lincode2.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-linode.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>

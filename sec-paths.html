@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Paths</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: true,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Mathematical Scholars Calculus 3">
+<meta property="og:title" content="Mathematical Scholars Calculus 3">
+<meta property="book:title" content="Mathematical Scholars Calculus 3">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.4';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="ms-calculus-3.html"><span class="title">Mathematical Scholars Calculus 3</span></a></div>
+<p class="byline">Gabriel Kerr</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="ch-ordinary-differential-equations.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-ordinary-differential-equations.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-lincode1.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\diff}{\text{d}}
+\newcommand{\mb}[1]{\mathbf{#1}}
+\newcommand{\coord}[2]{[#1]^{#2}}
+\newcommand{\chart}[2]{[#1]_{#2}}
+\newcommand{\twovec}[2]{\left[ \begin{matrix} #1 \\ #2 \end{matrix} \right]}
+\newcommand{\threevec}[3]{\left[ \begin{matrix} #1 \\ #2 \\ #3 \end{matrix} \right]}
+\newcommand{\im}{{\text{im}}}
+\newcommand{\cob}[3]{[#1]^{#3}_{#2}}
+\newcommand{\rk}{\textnormal{rank}}
+\newcommand{\nullity}{\textnormal{nullity}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-basics.html" class="internal"><span class="codenumber">1</span> <span class="title">Over(re)view</span></a></div>
+<ul id="ptx-toc-group-ch-basics" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-arithmetic.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Arithmetic Review</span></a></div>
+<ul id="ptx-toc-group-sec-arithmetic" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-arithmetic.html#exe-arithmetic-review" class="internal"><span class="codenumber">1.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-setsandfunctions.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Sets and Functions Review</span></a></div>
+<ul id="ptx-toc-group-sec-setsandfunctions" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-setsandfunctions.html#exe-setsandfunctions" class="internal"><span class="codenumber">1.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-equation.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Equations Review</span></a></div>
+<ul id="ptx-toc-group-sec-equation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-equation.html#sec-equation-3" class="internal"><span class="codenumber">1.3.1</span> <span class="title">General First Order ODE</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-equation.html#exe-equation" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-algebra.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Algebra</span></a></div>
+<ul id="ptx-toc-group-ch-linear-algebra" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices1.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Matrices I</span></a></div>
+<ul id="ptx-toc-group-sec-matrices1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices1.html#exe-matrices1" class="internal"><span class="codenumber">2.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces1.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Vector Spaces I</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces1.html#exe-vectorspaces1" class="internal"><span class="codenumber">2.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations1.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Linear Transformations I</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations1.html#exe-lineartransformations1" class="internal"><span class="codenumber">2.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices2.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Matrices II</span></a></div>
+<ul id="ptx-toc-group-sec-matrices2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowechelon" class="internal"><span class="codenumber">2.4.1</span> <span class="title">Row Echelon Form</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowreduction" class="internal"><span class="codenumber">2.4.2</span> <span class="title">Row Reduction</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices2.html#exe-matrices2" class="internal"><span class="codenumber">2.4.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces2.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Vector Spaces II</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-linearindependence" class="internal"><span class="codenumber">2.5.1</span> <span class="title">Independence and Dimension</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-annihilators" class="internal"><span class="codenumber">2.5.2</span> <span class="title">Annihilators</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces2.html#exe-vectorspaces2" class="internal"><span class="codenumber">2.5.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations2.html" class="internal"><span class="codenumber">2.6</span> <span class="title">Linear Transformations II</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations2.html#exe-lineartransformations2" class="internal"><span class="codenumber">2.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices3.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Matrices III</span></a></div>
+<ul id="ptx-toc-group-sec-matrices3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-elementarymatrices" class="internal"><span class="codenumber">2.7.1</span> <span class="title">Elementary Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-determinants" class="internal"><span class="codenumber">2.7.2</span> <span class="title">Determinants</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-proofofthm" class="internal"><span class="codenumber">2.7.3</span> <span class="title">Proof of Theorem 2.7.10</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-inverseformula" class="internal"><span class="codenumber">2.7.4</span> <span class="title">Formula for the Inverse</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices3.html#exe-matrices3" class="internal"><span class="codenumber">2.7.5</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-geometry.html" class="internal"><span class="codenumber">3</span> <span class="title">Linear Geometry</span></a></div>
+<ul id="ptx-toc-group-ch-linear-geometry" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom1.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Geometry I</span></a></div>
+<ul id="ptx-toc-group-sec-geom1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-transpose" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Transpose Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-dotproduct" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Dot Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-otherexamples" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Other Examples</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom1.html#exe-geom1" class="internal"><span class="codenumber">3.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom2.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Geometry II</span></a></div>
+<ul id="ptx-toc-group-sec-geom2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom2.html#exe-geom2" class="internal"><span class="codenumber">3.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-operators.html" class="internal"><span class="codenumber">4</span> <span class="title">Linear Operators</span></a></div>
+<ul id="ptx-toc-group-ch-linear-operators" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-diag1.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Diagonalization</span></a></div>
+<ul id="ptx-toc-group-sec-diag1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-eigenvalueproblem" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Eigenvalue Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#sec-diag1-4" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Eigenvector Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-diagprob" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Diagonalization Problem</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-diag1.html#exe-diag1" class="internal"><span class="codenumber">4.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-jnf.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Jordan Normal Form</span></a></div>
+<ul id="ptx-toc-group-sec-jnf" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-jnf.html#exe-jnf" class="internal"><span class="codenumber">4.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-spectral.html" class="internal"><span class="codenumber">4.3</span> <span class="title">The Spectral Theorem</span></a></div>
+<ul id="ptx-toc-group-sec-spectral" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-quadraticforms" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Quadratic Forms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-covmat" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Covariance Matrices</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-spectral.html#exe-spectral" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-ordinary-differential-equations.html" class="internal"><span class="codenumber">5</span> <span class="title">Ordinary Differential Equations</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-ordinary-differential-equations">
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-paths.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Paths</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-paths">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#sec-paths-3" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Curves vs. Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-tangentvectors" class="internal"><span class="codenumber">5.1.2</span> <span class="title">Tangent Vectors of Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-curvegeometry" class="internal"><span class="codenumber">5.1.3</span> <span class="title">The Geometry of Curves</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-paths.html#exe-paths" class="internal"><span class="codenumber">5.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode1.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Linear Constant Coefficient ODE I</span></a></div>
+<ul id="ptx-toc-group-sec-lincode1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode1.html#exe-lincode1" class="internal"><span class="codenumber">5.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode2.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Linear Constant Coefficient ODE II</span></a></div>
+<ul id="ptx-toc-group-sec-lincode2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode2.html#exe-lincode2" class="internal"><span class="codenumber">5.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode3.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Linear Constant Coefficient ODE III</span></a></div>
+<ul id="ptx-toc-group-sec-lincode3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-lincode3.html#subsec-hode" class="internal"><span class="codenumber">5.4.1</span> <span class="title">Higher order linear ODE’s</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode3.html#exe-lincode3" class="internal"><span class="codenumber">5.4.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-linode.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Linear Ordinary Differential Equations</span></a></div>
+<ul id="ptx-toc-group-sec-linode" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-matrixexp" class="internal"><span class="codenumber">5.5.1</span> <span class="title">The Matrix Exponential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-higherode2" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Higher order linear ODE’s II</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-powerseries" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Power Series Methods</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-linode.html#exe-linode" class="internal"><span class="codenumber">5.5.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-laplace.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Laplace Transforms</span></a></div>
+<ul id="ptx-toc-group-sec-laplace" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-laplace.html#exe-laplace" class="internal"><span class="codenumber">5.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-paths">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Paths</span>
+</h1>
+<section class="introduction" id="sec-paths-2">
+<div class="para" id="sec-paths-2-1">We have now acquired a solid body of linear algebra knowledge. It’s time to apply it to the non-linear world!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="sec-paths-3">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Curves vs. Paths</span>
+</h2>
+<div class="para" id="sec-paths-3-2">Recall that a path is defined to be a function<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-line.html ./knowl/xref/sec-equation.html" id="eq-rnpaths">
+\begin{equation}
+\mb{r} : I \to \mathbb{R}^n\tag{5.1.1}
+\end{equation}
+</div>
+<div class="para" id="sec-paths-3-4">Here the domain <span class="process-math">\(I\)</span> is a (potentially infinite) interval in <span class="process-math">\(\mathbb{R}\text{.}\)</span> A <dfn class="terminology">curve</dfn> is the image of one or more paths. In this course, we distinguish between a path and a curve, although some texts refer to paths as `parameterized curves’, which is a more explicit description of what they are - a path gives a (connected) curve a (non-linear) coordinate or parameter. Let us formalize this notion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-parameterizecurve"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-parameterizecurve-2-1">Given a curve <span class="process-math">\(\mathcal{C}\)</span> in a vector space <span class="process-math">\(V\text{,}\)</span> we say that <span class="process-math">\(\mb{r} : I \to V\)</span> <dfn class="terminology">parameterizes</dfn> <span class="process-math">\(\mathcal{C}\)</span> if it is one-to-one and its range is <span class="process-math">\(\mathcal{C}\)</span> (except possibly at the endpoints). If <span class="process-math">\(I\)</span> is a connected interval <span class="process-math">\((a,b)\text{,}\)</span> <span class="process-math">\((a,b]\)</span> or <span class="process-math">\([a,b]\text{,}\)</span> we will say that <span class="process-math">\(\mathcal{C}\)</span> is a <dfn class="terminology">connected</dfn> curve.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-parameterizecurve-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.1.1"><a tabindex="-1" href="#def-parameterizecurve" title="Copy heading and permalink for Definition 5.1.1" aria-label="Copy heading and permalink for Definition 5.1.1">🔗</a></div>
+</article>
+<div class="para logical" id="sec-paths-3-6">
+<div class="para">There are three common notations we will encounter. If <span class="process-math">\(n = 2\)</span> or <span class="process-math">\(n = 3\text{,}\)</span> we may write</div>
+<div class="displaymath process-math" id="sec-paths-3-6-3">
+\begin{equation*}
+\mb{r} (t) = \twovec{x(t)}{y(t)} \hspace{.2in} \text{ or } \hspace{.2in} \mb{r} (t) = \threevec{x(t)}{y(t)}{z(t)} 
+\end{equation*}
+</div>
+<div class="para">respectively. It is also very common to see these written out as row vectors with the notation</div>
+<div class="displaymath process-math" id="sec-paths-3-6-4">
+\begin{equation*}
+\mb{r} (t) = \left\langle x(t) , y(t) \right\rangle \hspace{.2in} \text{ or } \hspace{.2in} \mb{r} (t) = \left\langle x(t), y(t), z(t) \right\rangle. 
+\end{equation*}
+</div>
+<div class="para">In the general case, we will write</div>
+<div class="displaymath process-math" id="sec-paths-3-6-5">
+\begin{equation*}
+\mb{r} (t) = \threevec{x_1 (t) }{ \vdots}{x_n (t)}  \hspace{.2in}  \text{ or } \hspace{.2in} \mb{r} (t) = \left\langle x_1 (t) , \ldots, x_n (t) \right\rangle. 
+\end{equation*}
+</div>
+<div class="para">In this setting, it is common to write the path as <span class="process-math">\(\mb{x} (t)\)</span> and we often use this instead of <span class="process-math">\(\mb{r} (t)\)</span> in this case. Let us take a look at some common curves and their parameterizations.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-paths-3-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Parameterizing an ellipse.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-paths-3-7-2-1">
+<div class="para">For a fixed positive real number <span class="process-math">\(R\text{,}\)</span> the path</div>
+<div class="displaymath process-math" id="sec-paths-3-7-2-1-2">
+\begin{equation*}
+\mb{r} (t) = \twovec{R \cos t}{R \sin t} 
+\end{equation*}
+</div>
+<div class="para">will be used frequently as it parameterizes the circle <span class="process-math">\(\mathcal{C}_R\)</span> of radius <span class="process-math">\(R\)</span> centered at the origin. In this case, the circle is the curve and <span class="process-math">\(\mb{r} (t)\)</span> is a path. Of course, here we would take the domain of <span class="process-math">\(\mb{r}(t)\)</span> to be an interval like <span class="process-math">\([0, 2\pi]\)</span> or <span class="process-math">\([0, 2\pi)\text{.}\)</span> A variant of this is the path</div>
+<div class="displaymath process-math" id="sec-paths-3-7-2-1-9">
+\begin{equation*}
+\mb{r} (t) = \twovec{a \cos t}{b \sin t}.  
+\end{equation*}
+</div>
+<div class="para">This parameterizes the ellipse given by</div>
+<div class="displaymath process-math" id="sec-paths-3-7-2-1-10">
+\begin{equation*}
+\left( \frac{x}{a} \right)^2 +  \left( \frac{y}{b} \right)^2 = 1 .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-3-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.1.2: Parameterizing an ellipse"><a tabindex="-1" href="#sec-paths-3-7" title="Copy heading and permalink for Example 5.1.2: Parameterizing an ellipse" aria-label="Copy heading and permalink for Example 5.1.2: Parameterizing an ellipse">🔗</a></div>
+</article></details>
+<div class="para" id="sec-paths-3-8">Before giving the next example, let’s define a line!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-line"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-line-2-1">Given a non-zero real vector space <span class="process-math">\(V\text{,}\)</span> a <dfn class="terminology">line</dfn> in <span class="process-math">\(V\)</span> is any subset which equals the translation of a one-dimensional vector subspace in <span class="process-math">\(V\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-line-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.1.3"><a tabindex="-1" href="#def-line" title="Copy heading and permalink for Definition 5.1.3" aria-label="Copy heading and permalink for Definition 5.1.3">🔗</a></div>
+</article>
+<div class="para" id="sec-paths-3-10">The reason for including the translation is that vector subspaces always pass through the origin and we often want to consider lines which do not. Of course, we will consider translating by <span class="process-math">\(\mb{0}\)</span> as an option, so lines passing through the origin do count as lines!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-3-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-paths-3-11" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Parameterizing lines.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-paths-3-11-2-1">
+<div class="para">A quick look at <a href="sec-paths.html#def-line" class="xref" data-knowl="./knowl/xref/def-line.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 5.1.3">Definition 5.1.3</a> will confirm that a line <span class="process-math">\(\ell\)</span> in <span class="process-math">\(V\)</span> is indeed a curve, not a path. It does not come with any given parameterization. However, it does assert that there must be a vector <span class="process-math">\(\mb{v}_0\)</span> and a one dimensional subspace <span class="process-math">\(W\)</span> such that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-line.html" id="sec-paths-3-11-2-1-6">
+\begin{equation*}
+\ell = W + \mb{v}_0 = \left\{ \mb{w} + \mb{v}_0 : \mb{w} \text{ a vector in } W \right\}. 
+\end{equation*}
+</div>
+<div class="para">Given this information, we actually can parameterize <span class="process-math">\(\ell\)</span> by choosing a basis (or in this case, a single non-zero vector) <span class="process-math">\(\{\mb{v} \}\)</span> of <span class="process-math">\(W\text{.}\)</span> Indeed, once we do this, we consider the function</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-line.html" id="sec-paths-3-11-2-1-10">
+\begin{equation*}
+\mb{r} (t) = \mb{v}_0 + t \mb{v}. 
+\end{equation*}
+</div>
+<div class="para">Since every vector in <span class="process-math">\(W\)</span> is uniquely written as a multiple <span class="process-math">\(t \mb{v}\)</span> for some <span class="process-math">\(t \in \mathbb{R}\text{,}\)</span> this will be a one-to-one correspondence from <span class="process-math">\(\mathbb{R}\)</span> to our line <span class="process-math">\(\ell\text{.}\)</span> This is called in some texts the <dfn class="terminology">vector parameterization of <span class="process-math">\(\ell\)</span></dfn>, <span class="process-math">\(\mb{v}_0\)</span> is called the <dfn class="terminology">initial vector</dfn>, and <span class="process-math">\(\mb{v}\)</span> is called the <dfn class="terminology">direction vector</dfn>. Of course, we could have chosen a non-zero multiple of <span class="process-math">\(\tilde{\mb{v}} = - 4 \mb{v}\)</span> as our direction vector and</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-line.html" id="sec-paths-3-11-2-1-22">
+\begin{equation*}
+\tilde{\mb{r}} (t) = \mb{v}_0 - 4 t \mb{v} 
+\end{equation*}
+</div>
+<div class="para">would be another path parameterizing <span class="process-math">\(\ell\text{.}\)</span> Again, paths parameterizing the same curve may be different!</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-3-11-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.1.4: Parameterizing lines"><a tabindex="-1" href="#sec-paths-3-11" title="Copy heading and permalink for Example 5.1.4: Parameterizing lines" aria-label="Copy heading and permalink for Example 5.1.4: Parameterizing lines">🔗</a></div>
+</article></details>
+<div class="para" id="sec-paths-3-12">We recall the discussion from <a href="sec-equation.html" class="internal" title="Section 1.3: Equations Review">Section 1.3</a> about the fact that in the path setting, we assign a number to each point of the curve. So the path has much more information in it than the curve. In some ways, this information is useful because we can compute. But often, we are not as interested in the extra information as we are the curve itself. For example, we may want to know the length of the curve which does not depend on our parameterization.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-3-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-paths-3-13">In many ways, this difference is analogous to the difference between a real <span class="process-math">\(n\)</span>-dimensional vector space <span class="process-math">\(V\)</span> and <span class="process-math">\(\mathbb{R}^n\text{.}\)</span> The former is something we may be interested in, but the latter is something we can compute with. A basis of <span class="process-math">\(V\)</span> gives us a way of parameterizing <span class="process-math">\(V\)</span> with coordinates in <span class="process-math">\(\mathbb{R}^n\)</span> and studying important features. But enough reminiscing, back to paths!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-paths-3-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 5.1.1: Curves vs. Paths"><a tabindex="-1" href="#sec-paths-3" title="Copy heading and permalink for Subsection 5.1.1: Curves vs. Paths" aria-label="Copy heading and permalink for Subsection 5.1.1: Curves vs. Paths">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-tangentvectors">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Tangent Vectors of Paths</span>
+</h2>
+<div class="para logical" id="subsec-tangentvectors-2">
+<div class="para">All of the notation conventions for paths are with respect to paths with codomain <span class="process-math">\(\mathbb{R}^n\)</span> (or <span class="process-math">\(\mathbb{C}^n\)</span>), but we will promote this a bit by taking our codomain to be an arbitrary inner product space <span class="process-math">\(V\)</span> over <span class="process-math">\(K\)</span> and considering paths to be vector valued functions of one variable (which usually will be <span class="process-math">\(t\)</span>)</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-rnpaths.html" id="subsec-tangentvectors-2-6">
+\begin{equation*}
+\mb{r}  : \mathbb{R} \to V . 
+\end{equation*}
+</div>
+<div class="para">Thus <span class="process-math">\(\mb{r} (t)\)</span> will be a vector in <span class="process-math">\(V\)</span> dependent on a `time’ parameter <span class="process-math">\(t\text{.}\)</span> Of course, for finite dimensional real inner product spaces with a choice of basis, a path in this sense can be written with coordinates using the basis, and we may freely go back and forth once such a basis is chosen. In particular, we will often use the form of  equation <a href="sec-paths.html#eq-rnpaths" class="xref" data-knowl="./knowl/xref/eq-rnpaths.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.1.1">(5.1.1)</a> in examples and exercises as it is where we can compute most effectively.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-tangentvectors-3">However, in some contexts it is helpful to keep the flexibility of working over complex numbers or without a predetermined choice of basis. In particular, some results and definitions are best expressed without these constraints. Here is an example.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-patharith"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="def-patharith-2-1">
+<div class="para">If <span class="process-math">\(\mb{r}_1 (t)\text{,}\)</span> <span class="process-math">\(\mb{r}_2 (t)\)</span> are paths in the inner product space <span class="process-math">\(V\)</span> over <span class="process-math">\(K\text{,}\)</span> <span class="process-math">\(W\)</span> a vector space over <span class="process-math">\(K\text{,}\)</span> <span class="process-math">\(T : V \to W\)</span> a linear transformation, and <span class="process-math">\(\lambda\)</span> is a scalar, then</div>
+<ol class="decimal" id="def-patharith-2-1-9">
+<li id="def-patharith-2-1-9-1">
+<div class="para" id="p-derived-def-patharith-2-1-9-1">
+<span class="process-math">\((\mb{r}_1 + \lambda \mb{r}_2 ) (t) = \mb{r}_1 (t) + \lambda \mb{r}_2 (t)\)</span> defines the sum of two paths,</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#def-patharith-2-1-9-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="def-patharith-2-1-9-2">
+<div class="para" id="p-derived-def-patharith-2-1-9-2">
+<span class="process-math">\(\left\langle \mb{r}_1 , \mb{r_2} \right\rangle (t) = \left\langle \mb{r}_1 (t) , \mb{r}_2  (t) \right\rangle\)</span> defines the pairing of two paths and gives a scalar function of <span class="process-math">\(t\text{,}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#def-patharith-2-1-9-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="def-patharith-2-1-9-3">
+<div class="para" id="p-derived-def-patharith-2-1-9-3">
+<span class="process-math">\(T ( \mb{r}_1 ) (t) = T ( \mb{r}_1 (t) )\)</span> is the path of the composition of <span class="process-math">\(T\)</span> with <span class="process-math">\(\mb{r}_1\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#def-patharith-2-1-9-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-patharith-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.1.5"><a tabindex="-1" href="#def-patharith" title="Copy heading and permalink for Definition 5.1.5" aria-label="Copy heading and permalink for Definition 5.1.5">🔗</a></div>
+</article>
+<div class="para" id="subsec-tangentvectors-5">Thus we can do vector arithmetic on paths and compute angles and distances between paths (at varying times). However, the main ingredient that an inner product provides that allows for us to start doing calculus is distance. This is because without it (or a more general form of it called a topology), we cannot make sense of the following notion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-tangentvector"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.6</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="def-tangentvector-2-1">
+<div class="para">Let <span class="process-math">\(I\)</span> be an interval in <span class="process-math">\(\mathbb{R}\)</span> with <span class="process-math">\(a\)</span> in its interior and <span class="process-math">\(\mb{r} : I \to V\)</span> a path in <span class="process-math">\(V\text{.}\)</span> The <dfn class="terminology">tangent vector</dfn> or <dfn class="terminology">velocity vector</dfn> of <span class="process-math">\(\mb{r}\)</span> at <span class="process-math">\(a\)</span> is</div>
+<div class="displaymath process-math" id="eq-velvec">
+\begin{equation}
+\mb{r}^\prime (a) = \lim_{h \to 0} \frac{1}{h} \left( \mb{r} (a + h) - \mb{r} (a) \right).\tag{5.1.2}
+\end{equation}
+</div>
+<div class="para">If this is well defined at all <span class="process-math">\(a\)</span> in <span class="process-math">\(I\text{,}\)</span> we will say that <span class="process-math">\(\mb{r}\)</span> is <dfn class="terminology">differentiable</dfn> and write <span class="process-math">\(\mb{r}^\prime\)</span> for the path of tangent vectors <span class="process-math">\(\mb{r}^\prime : I \to V\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-tangentvector-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.1.6"><a tabindex="-1" href="#def-tangentvector" title="Copy heading and permalink for Definition 5.1.6" aria-label="Copy heading and permalink for Definition 5.1.6">🔗</a></div>
+</article>
+<div class="para logical" id="subsec-tangentvectors-7">
+<div class="para">The tangent vector at <span class="process-math">\(a\)</span> is also sometimes written as <span class="process-math">\(\mb{v} (a)\)</span> (although we will refrain from using this notation to avoid confusion with vectors in <span class="process-math">\(V\)</span>). It is also very common to see it written as</div>
+<div class="displaymath process-math" id="subsec-tangentvectors-7-4">
+\begin{equation*}
+\dot{\mb{r}} (a) = \mb{r}^\prime (a)  
+\end{equation*}
+</div>
+<div class="para">or,</div>
+<div class="displaymath process-math" id="subsec-tangentvectors-7-5">
+\begin{equation*}
+\left. \frac{d}{dt} \right|_a\mb{r} (t) = \mb{r}^\prime (a). 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-tangentvectors-8">
+<div class="para">Now, I ask that the student look carefully at equation <a href="sec-paths.html#eq-velvec" class="xref" data-knowl="./knowl/xref/eq-velvec.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.1.2">(5.1.2)</a> and consider what is within the limit, namely</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-velvec.html" id="subsec-tangentvectors-8-2">
+\begin{equation*}
+\frac{1}{h} \left( \mb{r} (a + h) - \mb{r} (a) \right) .
+\end{equation*}
+</div>
+<div class="para">For a given <span class="process-math">\(h\)</span> (note that <span class="process-math">\(a\)</span> is fixed), the object inside the parentheses is the difference of two vectors in <span class="process-math">\(V\text{,}\)</span> so it is a vector in <span class="process-math">\(V\text{.}\)</span> We are scalar multiplying this by the non-zero real scalar <span class="process-math">\(\frac{1}{h}\text{.}\)</span> So altogether this expression is a vector for any <span class="process-math">\(h\text{.}\)</span> In fact, it is a rescaled the displacement vector from <span class="process-math">\(\mb{r}\)</span> at time <span class="process-math">\(a\)</span> to <span class="process-math">\(\mb{r}\)</span> at time <span class="process-math">\(a + h\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-tangentvectors-9">
+<div class="para">In fact, if <span class="process-math">\(V = \mathbb{R}\)</span> and <span class="process-math">\(\mb{r} (t) = f(t)\)</span> were our one variable function, this definition would simply be</div>
+<div class="displaymath process-math" id="subsec-tangentvectors-9-3">
+\begin{equation*}
+f^\prime (a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h} 
+\end{equation*}
+</div>
+<div class="para">which every red blooded high school student knows as the derivative!</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-tangentvectors-10">But as was mentioned above, the key ingredient that we need to make sense of the definition for higher dimensions <span class="process-math">\(V\)</span> is the inner product (which gives us a definition of distance, and in turn, for the limit). Right now, this is just a comment and I ask students to make a mental note of it and consider reading through an introductory analysis book to gather a more in depth understanding of limits in many dimensions. Suffice it to say, many results that we had in one variable carry over to many variables. In particular, we have the following two very useful propositions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="prop-pathderivativelinear"><h3 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="prop-pathderivativelinear-1-1">
+<div class="para">Taking tangent vectors is a linear operation. Concretely, if <span class="process-math">\(\mb{r}_1\)</span> and <span class="process-math">\(\mb{r}_2\)</span> are differentiable at <span class="process-math">\(a\)</span> and <span class="process-math">\(\lambda\)</span> is a scalar (complex or real) then <span class="process-math">\(\mb{r}_1 + \lambda \mb{r}_2\)</span> is differentiable at <span class="process-math">\(a\)</span> and</div>
+<div class="displaymath process-math" id="prop-pathderivativelinear-1-1-7">
+\begin{equation*}
+\left( \mb{r}_1 (t) + \lambda \mb{r}_2 (t) \right)^\prime = \mb{r}_1^\prime (t) + \lambda \mb{r}_2^\prime (t). 
+\end{equation*}
+</div>
+<div class="para">Moreover, if <span class="process-math">\(f (t)\)</span> is a differentiable function to <span class="process-math">\(K\text{,}\)</span> <span class="process-math">\(\mb{v}\)</span> is a vector in <span class="process-math">\(V\)</span> (not dependent on <span class="process-math">\(t\)</span>) and <span class="process-math">\(\mb{r} (t) = f(t) \mb{v}\text{,}\)</span> then</div>
+<div class="displaymath process-math" id="prop-pathderivativelinear-1-1-14">
+\begin{equation*}
+\mb{r}^\prime (t) = f^\prime (t) \mb{v} . 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-pathderivativelinear-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 5.1.7"><a tabindex="-1" href="#prop-pathderivativelinear" title="Copy heading and permalink for Proposition 5.1.7" aria-label="Copy heading and permalink for Proposition 5.1.7">🔗</a></div>
+</article>
+<details id="prop-pathderivativelinear-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para" id="prop-pathderivativelinear-2-1">The proof of this fact follows from some basic analysis, so we will omit these details.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-pathderivativelinear-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.1.7.1"><a tabindex="-1" href="#prop-pathderivativelinear-2" title="Copy heading and permalink for Proof 5.1.7.1" aria-label="Copy heading and permalink for Proof 5.1.7.1">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-tangentvectors-12">We also have the proposition.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="prop-differentiablepath"><h3 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="prop-differentiablepath-1-1">
+<div class="para">Suppose <span class="process-math">\(V\)</span> is a finite dimensional vector space and <span class="process-math">\(\mb{r} (t)\)</span> is a path in <span class="process-math">\(V\)</span> defined on an interval around <span class="process-math">\(a\text{.}\)</span> Then:</div>
+<ol class="decimal" id="prop-differentiablepath-1-1-5">
+<li id="prop-differentiablepath-1-1-5-1">
+<div class="para" id="p-derived-prop-differentiablepath-1-1-5-1">If <span class="process-math">\(\mb{r} (t)\)</span> is differentiable at <span class="process-math">\(a\)</span> then <span class="process-math">\(\alpha ( \mb{r} (t) )\)</span> is differentiable at <span class="process-math">\(a\)</span> for every linear dual <span class="process-math">\(\alpha : V \to K\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#prop-differentiablepath-1-1-5-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="prop-differentiablepath-1-1-5-2">
+<div class="para" id="p-derived-prop-differentiablepath-1-1-5-2">If <span class="process-math">\(\mathcal{B} = \{\mb{v}^*_1, \ldots, \mb{v}^*_n\}\)</span> is a basis of the dual space <span class="process-math">\(V^*\)</span> and <span class="process-math">\(\mb{v}^*_i ( \mb{r} (t))\)</span> is differentiable at <span class="process-math">\(a\)</span> for each <span class="process-math">\(i\)</span> then so is <span class="process-math">\(\mb{r}\text{.}\)</span> Moreover, if <span class="process-math">\(\{\mb{v}_1, \ldots, \mb{v}_n\}\)</span> form the dual basis then<div class="displaymath process-math" id="prop-differentiablepath-1-1-5-2-8">
+\begin{equation*}
+\mb{r}^\prime (a) = \left(\left. \frac{d}{dt}\right|_a \mb{v}^*_1 (\mb{r} (t)) \right) \mb{v}_1  + \cdots + \left(  \left. \frac{d}{dt}\right|_a  \mb{v}^*_n (\mb{r} (t) )  \right) \mb{v}_n. 
+\end{equation*}
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#prop-differentiablepath-1-1-5-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-differentiablepath-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 5.1.8"><a tabindex="-1" href="#prop-differentiablepath" title="Copy heading and permalink for Proposition 5.1.8" aria-label="Copy heading and permalink for Proposition 5.1.8">🔗</a></div>
+</article>
+<div class="para" id="subsec-tangentvectors-14">We should read this last proposition in the following way. Part (1) says that if a path is differentiable, then its coordinate functions are differentiable for any coordinate system you choose. Part (2) is a converse to this - it says if the coordinates of <span class="process-math">\(\mb{r} (t)\)</span> in any given basis are differentiable functions of <span class="process-math">\(t\text{,}\)</span> then so is <span class="process-math">\(\mb{r} (t)\)</span> and furthermore the tangent vector has coordinates that are derivatives of the coordinates. Let us write this as a corollary which is really just a rephrasing of part (2).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="corollary theorem-like" id="cor-computetangent"><h3 class="heading">
+<span class="type">Corollary</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="cor-computetangent-1-1">
+<div class="para">If</div>
+<div class="displaymath process-math" id="cor-computetangent-1-1-1">
+\begin{equation*}
+\mb{r}(t) = \threevec{x_1 (t)}{\vdots}{x_n (t)}_{\mathcal{B}} 
+\end{equation*}
+</div>
+<div class="para">is differentiable at <span class="process-math">\(a\)</span> then</div>
+<div class="displaymath process-math" id="cor-computetangent-1-1-3">
+\begin{equation*}
+\mb{r}^\prime (a) = \threevec{x^\prime_1 (a)}{\vdots}{x_n^\prime (a)}_{\mathcal{B}}. 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-computetangent-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Corollary 5.1.9"><a tabindex="-1" href="#cor-computetangent" title="Copy heading and permalink for Corollary 5.1.9" aria-label="Copy heading and permalink for Corollary 5.1.9">🔗</a></div>
+</article>
+<details id="cor-computetangent-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="cor-computetangent-2-1">
+<div class="para">With a little help of some basic analysis, we can prove <a href="sec-paths.html#prop-differentiablepath" class="xref" data-knowl="./knowl/xref/prop-differentiablepath.html" data-reveal-label="Reveal" data-close-label="Close" title="Proposition 5.1.8">Proposition 5.1.8</a>. By the fact that a dual vector is a continuous function, a linear scalar function is a continuous map which implies that composing commutes with limits. But finding the tangent vector <span class="process-math">\(\mb{r}^\prime (a)\)</span> is such a limit and we see that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/prop-differentiablepath.html" id="cor-computetangent-2-1-3">
+\begin{equation*}
+\mb{v}^* ( \mb{r}^\prime (a) ) = \left. \frac{d}{dt}\right|_a \mb{v}^* ( \mb{r} (t)) . 
+\end{equation*}
+</div>
+<div class="para">Thus, if <span class="process-math">\(\mb{r}\)</span> is differentiable, then the left hand side exists which implies the right exists as well.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-computetangent-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="cor-computetangent-2-2">
+<div class="para">On the other hand, assume the right hand side exists for a basis of dual vectors <span class="process-math">\(\mb{v}^*_i\text{.}\)</span> The <span class="process-math">\(\mb{v}^*_i\)</span> have a dual basis <span class="process-math">\(\mb{v}_1, \ldots, \mb{v}_n\)</span> as in equation <a href="sec-lineartransformations1.html#eq-dualbasis" class="xref" data-knowl="./knowl/xref/eq-dualbasis.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 2.3.3">(2.3.3)</a> and any vector <span class="process-math">\(\mb{v}\)</span> has the unique expression</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-dualbasis.html ./knowl/xref/prop-pathderivativelinear.html" id="cor-computetangent-2-2-6">
+\begin{equation*}
+\mb{v}^*_1 (\mb{v} ) \mb{v}_1 + \cdots + \mb{v}^*_n (\mb{v} ) \mb{v}_n = \mb{v} 
+\end{equation*}
+</div>
+<div class="para">This is also true for <span class="process-math">\(\mb{r} (t)\)</span> so we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-dualbasis.html ./knowl/xref/prop-pathderivativelinear.html" id="cor-computetangent-2-2-8">
+\begin{equation*}
+\mb{v}^*_1 (\mb{r} (t)) \mb{v}_1 + \cdots + \mb{v}^*_n (\mb{r} (t) ) \mb{v}_n = \mb{r} (t) 
+\end{equation*}
+</div>
+<div class="para">Now, the existence of the derivatives of the coordinate functions and <a href="sec-paths.html#prop-pathderivativelinear" class="xref" data-knowl="./knowl/xref/prop-pathderivativelinear.html" data-reveal-label="Reveal" data-close-label="Close" title="Proposition 5.1.7">Proposition 5.1.7</a> gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-dualbasis.html ./knowl/xref/prop-pathderivativelinear.html" id="cor-computetangent-2-2-10">
+\begin{align*}
+\left(\left. \frac{d}{dt} \right|_a \mb{v}^*_1 (\mb{r} (t)) \right) \mb{v}_1  + \cdots + \left(  \left. \frac{d}{dt} \right|_a \mb{v}^*_n (\mb{r} (t) )  \right) \mb{v}_n \amp =  \left. \frac{d}{dt} \right|_a  \left(\mb{v}^*_1 (\mb{r} (t)) \mb{v}_1  \right) + \cdots + \left. \frac{d}{dt} \right|_a \left( \mb{v}^*_n (\mb{r} (t) ) \mb{v}_n  \right), \\
+\amp =     \left. \frac{d}{dt} \right|_a \left(\mb{v}^*_1 (\mb{r} (t)) \mb{v}_1 + \cdots + \mb{v}^*_n (\mb{r} (t) ) \mb{v}_n \right), \\
+\amp = \mb{r}^\prime (a)  .
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-computetangent-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.1.9.1"><a tabindex="-1" href="#cor-computetangent-2" title="Copy heading and permalink for Proof 5.1.9.1" aria-label="Copy heading and permalink for Proof 5.1.9.1">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-tangentvectors-16">With <a href="sec-paths.html#cor-computetangent" class="xref" data-knowl="./knowl/xref/cor-computetangent.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 5.1.9">Corollary 5.1.9</a> in hand, we can calculate tangent vectors confidently.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-tangentvectors-17" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Computing tangent vectors.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-tangentvectors-17-2-1">
+<div class="para">Suppose</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-computetangent.html" id="subsec-tangentvectors-17-2-1-1">
+\begin{equation*}
+\mb{r} (t) = \threevec{e^{2t}}{\sin ( \pi t^2 )}{\ln (4 t)} . 
+\end{equation*}
+</div>
+<div class="para">Its tangent vector can be computed by taking derivatives of the components so that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-computetangent.html" id="subsec-tangentvectors-17-2-1-2">
+\begin{equation*}
+\mb{r}^\prime (t) = \threevec{2 e^{2t}}{2 \pi t \cos (\pi t^2)}{\frac{1}{t}}. 
+\end{equation*}
+</div>
+<div class="para">This example illustrates the more general application of <a href="sec-paths.html#cor-computetangent" class="xref" data-knowl="./knowl/xref/cor-computetangent.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 5.1.9">Corollary 5.1.9</a>, if <span class="process-math">\(\mb{x}\)</span> is a path in <span class="process-math">\(\mathbb{R}^n\)</span> and you want to find its tangent vector, you need only take <span class="process-math">\(n\)</span> derivatives of the coordinate functions and you are done.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-17-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.1.10: Computing tangent vectors"><a tabindex="-1" href="#subsec-tangentvectors-17" title="Copy heading and permalink for Example 5.1.10: Computing tangent vectors" aria-label="Copy heading and permalink for Example 5.1.10: Computing tangent vectors">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-tangentvectors-18">Certainly, being able to compute tangent vectors is useful, but so is knowing that our prior rules and results still hold.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangentvectors-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="prop-productrulepaths"><h3 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Product Rule for Paths.</span>
+</h3>
+<div class="para logical" id="prop-productrulepaths-2-1">
+<div class="para">If <span class="process-math">\(f(t)\)</span> is a differentiable scalar valued function and <span class="process-math">\(\mb{r} (t), \tilde{\mb{r}} (t)\)</span> are differentiable paths, then</div>
+<ol class="decimal" id="prop-productrulepaths-2-1-3">
+<li id="prop-productrulepaths-2-1-3-1">
+<div class="para" id="p-derived-prop-productrulepaths-2-1-3-1"><div class="displaymath process-math" id="prop-productrulepaths-2-1-3-1-1">
+\begin{equation*}
+\frac{d}{dt} \left( f(t) \mb{r} (t) \right) = f^\prime (t) \mb{r} (t) + f(t) \mb{r}^\prime (t) , 
+\end{equation*}
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#prop-productrulepaths-2-1-3-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="prop-productrulepaths-2-1-3-2">
+<div class="para" id="p-derived-prop-productrulepaths-2-1-3-2"><div class="displaymath process-math" id="prop-productrulepaths-2-1-3-2-1">
+\begin{equation*}
+\frac{d}{dt} \left\langle \mb{r} (t) , \tilde{\mb{r}} (t) \right\rangle = \left\langle \mb{r}^\prime (t) , \tilde{\mb{r}} (t) \right\rangle + \left\langle \mb{r} (t) , \tilde{\mb{r}}^\prime (t) \right\rangle. 
+\end{equation*}
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#prop-productrulepaths-2-1-3-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-productrulepaths-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 5.1.11: Product Rule for Paths"><a tabindex="-1" href="#prop-productrulepaths" title="Copy heading and permalink for Proposition 5.1.11: Product Rule for Paths" aria-label="Copy heading and permalink for Proposition 5.1.11: Product Rule for Paths">🔗</a></div>
+</article>
+<details id="prop-productrulepaths-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="prop-productrulepaths-3-1">
+<div class="para">For the first statement, we simply write <span class="process-math">\(\mb{r} (t)\)</span> in coordinates for some basis <span class="process-math">\(\mathcal{B}\)</span> and differentiate using <a href="sec-paths.html#cor-computetangent" class="xref" data-knowl="./knowl/xref/cor-computetangent.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 5.1.9">Corollary 5.1.9</a>.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/cor-computetangent.html" id="prop-productrulepaths-3-1-4">
+\begin{align*}
+\frac{d}{dt}  \left( f(t) \mb{r} (t) \right) \amp = \frac{d}{dt}  \left( f(t) \mb{r} (t) \right), \\
+\amp =  \frac{d}{dt}  \left( f(t) \threevec{x_1 (t)}{\vdots}{x_n (t)}_{\mathcal{B}} \right), \\
+\amp = \frac{d}{dt}  \left(  \threevec{ f(t) x_1 (t)}{\vdots}{f(t) x_n (t)}_{\mathcal{B}} \right), \\
+\amp =  \threevec{ f^\prime(t) x_1 (t) + f(t) x_1^\prime (t) }{\vdots}{f^\prime(t) x_n (t) + f(t) x^\prime_n (t)}_{\mathcal{B}}, \\
+\amp =  \threevec{ f^\prime(t) x_1 (t) }{\vdots}{f^\prime(t) x_n (t) }_{\mathcal{B}} + \threevec{ f(t) x_1^\prime (t) }{\vdots}{f(t) x^\prime_n (t)}_{\mathcal{B}}, \\
+\amp =  f^\prime(t) \threevec{  x_1 (t) }{\vdots}{ x_n (t) }_{\mathcal{B}} + f(t) \threevec{  x_1^\prime (t) }{\vdots}{ x^\prime_n (t)}_{\mathcal{B}},  \\
+\amp =  f^\prime(t) \mb{r} (t) + f(t) \mb{r}^\prime (t). 
+\end{align*}
+</div>
+<div class="para">The second statement is proved similarly and is left to the student.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-productrulepaths-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.1.11.1"><a tabindex="-1" href="#prop-productrulepaths-3" title="Copy heading and permalink for Proof 5.1.11.1" aria-label="Copy heading and permalink for Proof 5.1.11.1">🔗</a></div>
+</article></details>
+<article class="proposition theorem-like" id="prop-chainrulepaths"><h3 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Chain Rule for Paths.</span>
+</h3>
+<div class="para logical" id="prop-chainrulepaths-2-1">
+<div class="para">If <span class="process-math">\(V\)</span> is a finite dimensional inner product space, <span class="process-math">\(I_0\)</span> and <span class="process-math">\(I_1\)</span> intervals in <span class="process-math">\(\mathbb{R}\text{,}\)</span> <span class="process-math">\(g : I_0 \to I_1\)</span> a differentiable function, and <span class="process-math">\(\mb{r} : I_1 \to V\)</span> a differentiable path, then</div>
+<div class="displaymath process-math" id="prop-chainrulepaths-2-1-7">
+\begin{equation*}
+\left. \frac{d}{dt} \right|_a \mb{r} ( g ( t)) = g^\prime (a) \, \mb{r}^\prime (g (a)). 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-chainrulepaths-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 5.1.12: Chain Rule for Paths"><a tabindex="-1" href="#prop-chainrulepaths" title="Copy heading and permalink for Proposition 5.1.12: Chain Rule for Paths" aria-label="Copy heading and permalink for Proposition 5.1.12: Chain Rule for Paths">🔗</a></div>
+</article>
+<details id="prop-chainrulepaths-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para" id="prop-chainrulepaths-3-1">The proof is left as an exercise.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-chainrulepaths-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 5.1.12.1"><a tabindex="-1" href="#prop-chainrulepaths-3" title="Copy heading and permalink for Proof 5.1.12.1" aria-label="Copy heading and permalink for Proof 5.1.12.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 5.1.2: Tangent Vectors of Paths"><a tabindex="-1" href="#subsec-tangentvectors" title="Copy heading and permalink for Subsection 5.1.2: Tangent Vectors of Paths" aria-label="Copy heading and permalink for Subsection 5.1.2: Tangent Vectors of Paths">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-curvegeometry">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Geometry of Curves</span>
+</h2>
+<div class="para" id="subsec-curvegeometry-2">There is much to say about the geometry of curves, and here we will define only a few important notions, saving for later a more detailed discussion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-curvegeometry-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-speed"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.13</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="def-speed-2-1">
+<div class="para">A differentiable path <span class="process-math">\(\mb{r} : I \to V\)</span> has <dfn class="terminology">speed</dfn>
+</div>
+<div class="displaymath process-math" id="def-speed-2-1-3">
+\begin{equation*}
+\| \mb{r}^\prime (a) \| 
+\end{equation*}
+</div>
+<div class="para">at <span class="process-math">\(a\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-speed-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.1.13"><a tabindex="-1" href="#def-speed" title="Copy heading and permalink for Definition 5.1.13" aria-label="Copy heading and permalink for Definition 5.1.13">🔗</a></div>
+</article>
+<div class="para" id="subsec-curvegeometry-4">Note that speed and velocity are two different (but related) concepts. In particular, velocity is a vector, while speed is a non-negative scalar.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-curvegeometry-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="exa-helix" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Speed of a parameterized helix.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="exa-helix-2-1">
+<div class="para">To find the speed of the helix</div>
+<div class="displaymath process-math" id="exa-helix-2-1-1">
+\begin{equation*}
+\mb{r} (t) = \threevec{ 2 \cos (2t)}{- 2 \sin (2t)}{3t} 
+\end{equation*}
+</div>
+<div class="para">we first find the velocity</div>
+<div class="displaymath process-math" id="exa-helix-2-1-2">
+\begin{equation*}
+\mb{r}^\prime (t) = \threevec{ -4 \sin (2t)}{- 4 \cos (2t)}{3} 
+\end{equation*}
+</div>
+<div class="para">and take the magnitude</div>
+<div class="displaymath process-math" id="exa-helix-2-1-3">
+\begin{equation*}
+\| \mb{r}^\prime (t) \| = \sqrt{ 16 \sin^2 (2t) + 16 \cos^2  (2t) + 9} = \sqrt{25} = 5.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exa-helix-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.1.14: Speed of a parameterized helix"><a tabindex="-1" href="#exa-helix" title="Copy heading and permalink for Example 5.1.14: Speed of a parameterized helix" aria-label="Copy heading and permalink for Example 5.1.14: Speed of a parameterized helix">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-curvegeometry-6">Just as in one variable calculus, we will wish to talk about vectors being `tangent’ to a curve (and latter a surface or subspace).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-curvegeometry-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-tangenttocurve"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.15</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-tangenttocurve-2-1">Let <span class="process-math">\(\mathcal{C}\)</span> be a curve. We say a vector <span class="process-math">\(\mb{v}\)</span> is tangent to <span class="process-math">\(\mathcal{C}\)</span> at <span class="process-math">\(\mb{v}_0\)</span> if there is a differentiable parameterization <span class="process-math">\(\mb{r} : I \to \mathcal{C}\)</span> so that <span class="process-math">\(\mb{r} (a) = \mb{v}_0\)</span> and <span class="process-math">\(\mb{v}\)</span> is a scalar multiple of <span class="process-math">\(\mb{r}^\prime (a)\text{.}\)</span> The <dfn class="terminology">tangent line</dfn> to <span class="process-math">\(\mathcal{C}\)</span> is the line <span class="process-math">\(\mb{v}_0 + W\)</span> where <span class="process-math">\(W\)</span> is the subspace of tangent vectors to <span class="process-math">\(\mathcal{C}\)</span> at <span class="process-math">\(\mb{v}_0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-tangenttocurve-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.1.15"><a tabindex="-1" href="#def-tangenttocurve" title="Copy heading and permalink for Definition 5.1.15" aria-label="Copy heading and permalink for Definition 5.1.15">🔗</a></div>
+</article>
+<details id="subsec-curvegeometry-8" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.16</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Tangent line to a hyperbola.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-curvegeometry-8-2-1">
+<div class="para">Consider the positive branch <span class="process-math">\(\mathcal{C}\)</span> of the hyperbola</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/sec-equation.html" id="subsec-curvegeometry-8-2-1-2">
+\begin{equation*}
+x^2 - y^2 = 1 . 
+\end{equation*}
+</div>
+<div class="para">It was seen in <a href="sec-equation.html" class="internal" title="Section 1.3: Equations Review">Section 1.3</a> that this branch is parameterized by the hyperbolic trigonometric functions via</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/sec-equation.html" id="subsec-curvegeometry-8-2-1-4">
+\begin{equation*}
+\mb{r} (t) = \twovec{ \cosh t}{\sinh t} . 
+\end{equation*}
+</div>
+<div class="para">To write down a parametric equation for the tangent line to the curve at, say, <span class="process-math">\(t_0\text{,}\)</span> we need only find the tangent vector</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/sec-equation.html" id="subsec-curvegeometry-8-2-1-6">
+\begin{equation*}
+\mb{r}^\prime (t_0) = \twovec{\sinh t_0}{\cosh t_0} 
+\end{equation*}
+</div>
+<div class="para">and use this as the direction vector to obtain</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/sec-equation.html" id="subsec-curvegeometry-8-2-1-7">
+\begin{equation*}
+\ell (t) = \mb{r} (t_0 ) + t \mb{r}^\prime (t_0 ) = \twovec{ \cosh t_0 + t \sinh t_0} {\sinh t_0 + t \cosh t_0}. 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-curvegeometry-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.1.16: Tangent line to a hyperbola"><a tabindex="-1" href="#subsec-curvegeometry-8" title="Copy heading and permalink for Example 5.1.16: Tangent line to a hyperbola" aria-label="Copy heading and permalink for Example 5.1.16: Tangent line to a hyperbola">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-curvegeometry-9">A can be useful to have a tangent vector to a curve which is a unit vector. This can be accomplished by normalizing the tangent vector. In fact, such a vector has a name.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-curvegeometry-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-unittangentvect"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.17</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-unittangentvect-2-1">The <dfn class="terminology">unit tangent vector</dfn> <span class="process-math">\(\mb{T} (p)\)</span> to a curve <span class="process-math">\(\mathcal{C}\)</span> at a point <span class="process-math">\(p\)</span> is a unit vector which is tangent to <span class="process-math">\(\mathcal{C}\)</span> at <span class="process-math">\(p\text{.}\)</span> We call the function <span class="process-math">\(\mb{T}\)</span> which assigns a point of <span class="process-math">\(\mathcal{C}\)</span> to its unit tangent vector the <dfn class="terminology">unit vector frame</dfn> of <span class="process-math">\(\mathcal{C}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-unittangentvect-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.1.17"><a tabindex="-1" href="#def-unittangentvect" title="Copy heading and permalink for Definition 5.1.17" aria-label="Copy heading and permalink for Definition 5.1.17">🔗</a></div>
+</article>
+<div class="para" id="subsec-curvegeometry-11">If the curve <span class="process-math">\(\mathcal{C}\)</span> is parameterized by <span class="process-math">\(\mb{r} (t)\text{,}\)</span> we may write <span class="process-math">\(\mb{T} (t)\)</span> instead of <span class="process-math">\(\mb{T} (\mb{r} (t))\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-curvegeometry-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-curvegeometry-12" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.18</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the unit vector frame.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-curvegeometry-12-2-1">
+<div class="para">To find unit vectors of the helix</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/exa-helix.html" id="subsec-curvegeometry-12-2-1-1">
+\begin{equation*}
+\mb{r} (t) = \threevec{ 2 \cos (2t)}{- 2 \sin (2t)}{3t} 
+\end{equation*}
+</div>
+<div class="para">from <a href="sec-paths.html#exa-helix" class="xref" data-knowl="./knowl/xref/exa-helix.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 5.1.14: Speed of a parameterized helix">Example 5.1.14</a>, we simply normalize the velocity vector by dividing by the speed.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/exa-helix.html" id="subsec-curvegeometry-12-2-1-3">
+\begin{equation*}
+\mb{T} (t) =  \threevec{ \frac{2}{5} \cos (2t)}{-\frac{2}{5} \sin (2t)}{\frac{3}{5}t} 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-curvegeometry-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.1.18: Finding the unit vector frame"><a tabindex="-1" href="#subsec-curvegeometry-12" title="Copy heading and permalink for Example 5.1.18: Finding the unit vector frame" aria-label="Copy heading and permalink for Example 5.1.18: Finding the unit vector frame">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-curvegeometry-13">One of the reasons to consider unit tangent vectors is that they give us ways of projecting other vectors ‘along the curve’ at a point. We will see this approach when we integrate along curves later on.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-curvegeometry-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 5.1.3: The Geometry of Curves"><a tabindex="-1" href="#subsec-curvegeometry" title="Copy heading and permalink for Subsection 5.1.3: The Geometry of Curves" aria-label="Copy heading and permalink for Subsection 5.1.3: The Geometry of Curves">🔗</a></div>
+</section>
+<section class="exercises" id="exe-paths">
+<h2 class="heading hide-type">
+<span class="type">Exercises</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Exercises</span>
+</h2>
+<article class="exercise exercise-like" id="exe-paths-1"><h3 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-paths-1-1-1">Give a path parameterizing the line in <span class="process-math">\(\mathbb{R}^5\)</span> which passes through the vectors <span class="process-math">\(\left\langle 1, 4, -2, 0 , 1 \right\rangle\)</span> and <span class="process-math">\(\left\langle 0, 2, -3, 1, 2 \right\rangle\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.1.4.1"><a tabindex="-1" href="#exe-paths-1" title="Copy heading and permalink for Exercise 5.1.4.1" aria-label="Copy heading and permalink for Exercise 5.1.4.1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-paths-2"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="exe-paths-2-1">
+<div class="para" id="exe-paths-2-1-1">Find the tangent vectors of the following paths<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exe-paths-2-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para logical" id="exe-paths-2-2-1-1">
+<div class="displaymath process-math" id="exe-paths-2-2-1-1-1">
+\begin{equation*}
+\mb{r} (t) = \twovec{\cos t}{\sin t} 
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\mb{r} : \mathbb{R} \to \mathbb{R}^2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.1.4.2.a"><a tabindex="-1" href="#exe-paths-2-2" title="Copy heading and permalink for Task 5.1.4.2.a" aria-label="Copy heading and permalink for Task 5.1.4.2.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-paths-2-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para logical" id="exe-paths-2-3-1-1">
+<div class="displaymath process-math" id="exe-paths-2-3-1-1-1">
+\begin{equation*}
+\mb{r} (t) = e^{i t} 
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\mb{r} : \mathbb{R} \to \mathbb{C}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.1.4.2.b"><a tabindex="-1" href="#exe-paths-2-3" title="Copy heading and permalink for Task 5.1.4.2.b" aria-label="Copy heading and permalink for Task 5.1.4.2.b">🔗</a></div>
+</article>
+<div class="conclusion" id="exe-paths-2-4">
+<div class="para logical" id="exe-paths-2-4-1">
+<div class="para">Compare your answers by relating <span class="process-math">\(\mathbb{R}^2\)</span> to <span class="process-math">\(\mathbb{C}\)</span> via the real linear isomorphism</div>
+<div class="displaymath process-math" id="exe-paths-2-4-1-3">
+\begin{equation*}
+T \left( \twovec{x}{y} \right) = x + i y . 
+\end{equation*}
+</div>
+<div class="para">Explain your findings.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.1.4.2"><a tabindex="-1" href="#exe-paths-2" title="Copy heading and permalink for Exercise 5.1.4.2" aria-label="Copy heading and permalink for Exercise 5.1.4.2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-derivativeexp"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="exe-derivativeexp-1-1">
+<div class="para">Consider a slightly more general case than the previous exercise. Suppose <span class="process-math">\(\lambda\)</span> is a complex number. Show that</div>
+<div class="displaymath process-math" id="exe-derivativeexp-1-1-2">
+\begin{equation*}
+\frac{d}{dt} e^{\lambda t} = \lambda e^{\lambda t}. 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-derivativeexp-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.1.4.3"><a tabindex="-1" href="#exe-derivativeexp" title="Copy heading and permalink for Exercise 5.1.4.3" aria-label="Copy heading and permalink for Exercise 5.1.4.3">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-paths-4"><h3 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="exe-paths-4-1">
+<div class="para" id="exe-paths-4-1-1">Find the speed and unit tangent vectors for the following paths<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exe-paths-4-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para logical" id="exe-paths-4-2-1-1">
+<div class="displaymath process-math" id="exe-paths-4-2-1-1-1">
+\begin{equation*}
+\mb{r} (t) = \twovec{\cos 3 t}{\sin  3 t} 
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\mb{r} : \mathbb{R} \to \mathbb{R}^2\text{..}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.1.4.4.a"><a tabindex="-1" href="#exe-paths-4-2" title="Copy heading and permalink for Task 5.1.4.4.a" aria-label="Copy heading and permalink for Task 5.1.4.4.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-paths-4-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para logical" id="exe-paths-4-3-1-1">
+<div class="displaymath process-math" id="exe-paths-4-3-1-1-1">
+\begin{equation*}
+\mb{r} (t) = \left\langle 3\cos (t ) ,  \cos (2t), 3 \sin (t), \sin (2t) \right\rangle 
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\mb{r} : \mathbb{R} \to \mathbb{R}^4\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.1.4.4.b"><a tabindex="-1" href="#exe-paths-4-3" title="Copy heading and permalink for Task 5.1.4.4.b" aria-label="Copy heading and permalink for Task 5.1.4.4.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.1.4.4"><a tabindex="-1" href="#exe-paths-4" title="Copy heading and permalink for Exercise 5.1.4.4" aria-label="Copy heading and permalink for Exercise 5.1.4.4">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-paths-5"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-paths-5-1-1">Prove <a href="sec-paths.html#prop-chainrulepaths" class="xref" data-knowl="./knowl/xref/prop-chainrulepaths.html" data-reveal-label="Reveal" data-close-label="Close" title="Proposition 5.1.12: Chain Rule for Paths">Proposition 5.1.12</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.1.4.5"><a tabindex="-1" href="#exe-paths-5" title="Copy heading and permalink for Exercise 5.1.4.5" aria-label="Copy heading and permalink for Exercise 5.1.4.5">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-paths-6"><h3 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="exe-paths-6-1-1">
+<div class="para">Suppose <span class="process-math">\(\mb{r} (t)\)</span> is a differentiable path that parameterizes <span class="process-math">\(\mathcal{C}\)</span> and <span class="process-math">\(\mb{r} (0) = \mb{v}_0\text{.}\)</span> We can reparameterize <span class="process-math">\(\mathcal{C}\)</span> by composing <span class="process-math">\(\mb{r}\)</span> with another differentiable function <span class="process-math">\(g (t)\)</span> with <span class="process-math">\(g^\prime (t) \ne 0\text{.}\)</span> Suppose <span class="process-math">\(g(0) = 0\)</span> and write</div>
+<div class="displaymath process-math" id="exe-paths-6-1-1-9">
+\begin{equation*}
+\tilde{\mb{r}} (t) = \mb{r} (g(t)) 
+\end{equation*}
+</div>
+<div class="para">for the new parametrization. Show that the tangent vectors <span class="process-math">\(\mb{r}^\prime (0)\)</span> and <span class="process-math">\(\tilde{\mb{r}}^\prime (0\)</span> are linearly dependent. This shows that a curve only has a tangent line (not a plane).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.1.4.6"><a tabindex="-1" href="#exe-paths-6" title="Copy heading and permalink for Exercise 5.1.4.6" aria-label="Copy heading and permalink for Exercise 5.1.4.6">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-paths-7"><h3 class="heading"><span class="codenumber">7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="exe-paths-7-1-1">
+<div class="para">The <dfn class="terminology">acceleration</dfn> vector of a twice differentiable path <span class="process-math">\(\mb{r} (t)\)</span> is <span class="process-math">\(\mb{r}^{\prime \prime} (t)\text{.}\)</span> We say that a curve is <dfn class="terminology">arc length parameterized</dfn> by <span class="process-math">\(\mb{r} (t)\)</span> if the speed of <span class="process-math">\(\mb{r}(t)\)</span> is <span class="process-math">\(1\)</span> for all <span class="process-math">\(t\text{.}\)</span> Show that if <span class="process-math">\(\mb{r} (t)\)</span> is an arc length parameterization then its velocity and acceleration are orthogonal. In other words, show that</div>
+<div class="displaymath process-math" id="exe-paths-7-1-1-10">
+\begin{equation*}
+\left\langle \mb{r}^\prime (t) , \mb{r}^{\prime \prime} (t) \right\rangle = 0 
+\end{equation*}
+</div>
+<div class="para">for every <span class="process-math">\(t\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-paths-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 5.1.4.7"><a tabindex="-1" href="#exe-paths-7" title="Copy heading and permalink for Exercise 5.1.4.7" aria-label="Copy heading and permalink for Exercise 5.1.4.7">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercises 5.1.4"><a tabindex="-1" href="#exe-paths" title="Copy heading and permalink for Exercises 5.1.4" aria-label="Copy heading and permalink for Exercises 5.1.4">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 5.1: Paths"><a tabindex="-1" href="#sec-paths" title="Copy heading and permalink for Section 5.1: Paths" aria-label="Copy heading and permalink for Section 5.1: Paths">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="ch-ordinary-differential-equations.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-lincode1.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHYAAABgCAMAAAD/9nalAAABgFBMVEXqZAYScdXkjhrZKQDpVQvsjRF6aXFYYJFnkJevKwCcRzQxbbGHT1nKLwDeQQo/P38AJP94jYKZmWbhKgD/sBHMmWYAAAABfvYBhP0AfvzSPQr1og/yhwvrRgoAAP/+fgD0lg3/AAAAffUAqv8A///0eAoAfvb1pA4AVf8AfvYAffYAfvb0Rgr8qQPaQAoAffb1Zwq+PgD3WAr//wDGNgXzRgnyhAoAgPrJOQoAh/v2pAwAhfn+VQDyhgkAgfz1pQ4AhfwAg/z1pQ0Ah/oAf7+6NgrSKwDrRgnMOQfLOguqVQDxJAD5VwnyeAn0mg35PQHoRgr0oQ71Zwnyegn0mg0AlP/IOAjzmAwAaP/oJgDpRAvxHQDmRQoAVap/AAC2OBG/fwDHOQr1WAn3VgnyeAn0lgzdQAryiQrEOAnyaQkAkP8BkP/xRwf1eQnylgzaJwDUQg75Zwj1aAn0dwnxmRDxoA4Af38Alf/1WQnyiArxmw7/ugN/fwDTQA/anQD0Ugr9ymCvAAAAgHRSTlMhDVAaUyMOGB0HGhgZhrAEB0oFYP8FAPz9B/z8/vwBA/0BLgMB/NCNA09vr3MF/I39Bf0Bj4p10a0TcC0EirBRbo8uTwSPb08S0AMvjY0QB9GrkHWvLm7MB02sLC8DAnEEUm2rVJHTri9zSP8O0E9YcK/RrXPWAgXMzS4GAokHWscQg/MAAArDSURBVHjavZqJW9rKGodj957l7nfIFEkMRExYpAiCyiIULaJVsa51qbVu97THLlq7ntP+6+ebSQIzkwSw2js+T60KefP75lsnSKjHpWP4B4fD4XH4HsHockvq8XWEE67KgUAgWq6EETJ2/h9YjHAlL7dWCsBKRP/R2AgKAyzgLPh/uUB+vfNDsRgVGKgNzlfobr//YVgd4zxPtclVsDUyDOXHYCMo7qaykqf0H4CNIFN2A8mi38smkC/qXt2xCsZRWWAKkmMAVq4YO4ViPCafMsMYj9OvcNiMpcguY4SvFIsxZtXJcmxcfMmHWvllvg/jq8RGUIql5sF5sYF1RdFhvcc4giPwKlMuo4hydViDJApGaxh9cF1diZBXVS9i5u5YNnhkE214vuwDcGPgBleE5YNHjvsq2gDHi8FNXglW0dn8JMsFxfANM5SXwwq+EizmgkeOIr2jE8R7ltsNy7lxpZPXkBRqosjVYDmHCnfCGkpBjm5g5fJYBbF5ES7aMQUaF5DbEauj8YDM+jF7TS1tLa2NBbm4N7lSZxtz2FiXhLBD5eLLYxUmauUAu7UamtnbW1u7kahLSGN3F2P9sliuvsMVGfupaCx0L0TWKEoz+ftlrKfd7YTFOmfjFCP2KZq5B2t4OBRq/t6Si3WoVuO9lCKp96hlbZxGaxRL5NZRsS039jKFLofFfPGJspumFRu2WGLlFlYx9DjcnnEJrCLkCtaPZ9H/7rWwobaV6a3me/Aqqdd8HMBK+2JFlHVMHAqNfNMWmZxhQnxvKN+L5U1MxEbY6CFiQ3+rU+w++DV7t+DNH74TK1JlVqztUKFtNEqwI8W2lck7q92ThuRL5QYBTiyEzxihHkmzdUK9/xwtsi0OcMERlAtjFReVy7Wa5VChN0idaQJ25GNGY99toArUSOM71Jr8qMVXlrTtUNvgWqNAHbkvsbtLuGaXjk7yHAOqApWvPSjdoDZGT4tom2Ifs1amnVW4c+GQunXG1J+4hFdEe9TGCZKMix+Bev9U1dzRZ3aws+RRdsKCVuECs9ShhocXwbUW0SOCHTxoZyqrUht94Pz+aUPqPlZCDWAb4KdO0JL9LCKJYudR0iUXsrPRM5Z0gDw1rnNjhhO0dVrwtMWP9wE7qCLezLoC1ct/HpO6jpV5rHAHBdrThm1jAgIrU+yBprrK18tYz1hxhpbFgmJXAag7s1a5lyj2DKnuNAeNgdITVlFwgMeKd+wErVNlteLpIGDByqq72TX9xiKp4wztilgwbJqKPZqxN1NFjwE62J9zYRXTf2ZyqY3KgolFsXtUbKuDAitT7CeUcbWdsq9TSUJjzNvYPTxaVWA4JFlbS/T/cUKw/Te9rdwLdoePHqjtQiFxqsDRrNbuIZf7gTpQcmNjrj3yxk7xfiy7uk8raIdDCe33YnpxcVElSyJi+z9JmubWMO49v0idekXo2sQ33W3YxYddJ0DtH7gmZCo6QfkMRVKHxOjeWacKNNF2vf7t+fPnv8Fanh+k2JKYIMlw4pMxRJdiJzyua2OqACk+zRFS32mmGOy3sAMLgjNbm9sdq6CNqOxXAtqt2zC0qImQjaVcugZeCQmSZLyo9+ZK/vHj7rMdh9qEtyVGWmod7Irgy5hcznsUl4Q8yjqULpZLDTXsxJimhXaEE0us/IfLeGZ3rMHGj9sbnCpAxgCtiPbv8zYeCL5zyY3Lqe5YLmzd5nGqAC0+mirtszYGscF1l0+l5KiidDdyuxDIUfFUXEN37zHFR0XFU97GAwOfebm0imL0viu2nS3c1kk7QVt0glg6ZcWC3CEeS3zFO2FIftnC/XLVrgKt4lOkxYcRGzxf4HsbRY96b67kcwxFjIOF2mMNl5AYHUlJJPHY4AM+UxHzxb2O7oR00coWED6KV9CCjZnJQ0UHDBWwQzyW9oPYgyv5JCmwjWBjLW0FbYKdAEjVY8QGg194Z9ZpNZjqiGWTlCtqraAdJjbWuA0vDbTFBoOT2jPeypAf+9zTnyQ6noOtCZnRGeA3eWcFCnDb2CVerULkepwZ+WILaMezCiTax1B0ZYqZ4zY1GBQSJC0H7hNByeeIUVTrVAFIjE+FuMqo6wx2QkiQBop7HJFJPuVWTOGaHbSbrdaN2d6b6y1q8FxMkOSBDharil+WEqJcdRyqrqVdbplENweCDhZC1111XWEhVKCC7N2XO1WAPYNiuZ+DrTUkdpAk92HhKYJfmZejbFegITtoR1Haq0dR0asW9vyL5p4hxZlT8jm25o/K7VnAOq7wWl8Y7mexlSPH6sJDE1+1XE6zB/hQc8ZvTv6KJtpWFrGK66GJX3fBYa0BftjXxpadhxzugnscikMeMFxYO7uzngz9vC4ELVt8XAvS1ZKNnUTP/J8RZTKsWlVNZpASYSoQs7fabGOYuHFTlMGlK/WLxf3Pkmhl0BOFHimiZVSVUat+XqB/TLY/cMB5sjY7dq9xdNSs+ziUY+aFpeD5+bk7hCCGanL+zi0abLQToNjkxNDQxORnBf0jRR+3e/TmM+mZmbtdjk3BFMkvX79+dW+A+q9bUXkD3ZwE0CS5KYqdPbj2ivxmaOLBnVg8StE1LktpzL8duBkHzyKf0Z/vXKPaXh1I5O+Wka/lSvPLwCZ/mbj2z5qZimP1v0nm/RpZ3Z8BZDT4ciGTk/TCrw6W50u5m6REUexiIlG/cZDLlZaXc7l39K4eLFhpL6n2APP0bNW664UHxIzvcrnlUi53cKOeqNt7OzX19+16YnQ0kUjcACz8Nffu3RBlU9dQnyUzF2SqySSHJOvgW4JAvm3v9GE7gNamd3f34E4SwIahdZm+7vCQopMXlM0hD+mVln97TmXV93Z3s3uk6ZAQNmvh23NzTx5mpwH+JkEXYRPlBE3YUiu2e0NOEmSpBB4DRLre7O5OZ9eezF3vK9TCoDZFPqRSrlZWC7/MPfk3ha9Z8EePHs/Pw3sPD5d6kG0jkwS5QpHzjx+NWsTp6ezDJ3OLePVFtUziJCzRjtz6hEy+XK2t4p9AOIFn/3xDNsNmH66sUDZNexlxt1mVKyuUCEiw659Zizgzvlqr5m0OtKUSeSrg/GTDK7XVvpkWHN5N2I/nS8cEPdRy8mdqRkAurawclwiRIHkix4iPw6btkM/FxAMBEf6i8PN1gP+anR7LZi32/NnxsSXbkgu7Tb/ZyOMzS2Q2O0aIW0Cs2Bqd60ZTMfIhPslJRhjgkKBaydGCV0H57bmt1w/hSmNjm5ub+/tv354dr6+vLw3Zu02Q6+ufjs/e7u9vbsKrskTjT75EetgskSNkAzvPAnDBjJWjvHDib4XCLQofo3Bgn518IuwJijx5+9YijmUfzm39UnhRKXNEGYgFbD8lwobOlHmFfChHaSlPxaOi1am/bVF4o3HUbH48PTnp7z85/dhsHjWA+Hpr65ZIDATKKdMm6lOU6HXCqtufCKINbjjmAa/UCji9NUfZjWYzdNRoAHHu+u1CTSBG46maQ8TC4wrPx086hhtzhNdiqaiXv/Vd34IU8+vrres/g6uWAwLRDGOnPcf6RZ7f6syW+/jbi1UnAbSJ5YoZ7rOJEdzbob3HIzADT71v+5todZaYj8ccjTv+xJ6wHv5WMKvxqBP+TnAA0f6wmtGFeAFs29+Mlr9VUiTSAkw4okgvxAtjnedo2IF/CJsXJ9L1F+diDpU1L1tmAAAAAElFTkSuQmCC"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>

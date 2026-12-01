@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>The Spectral Theorem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: true,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Mathematical Scholars Calculus 3">
+<meta property="og:title" content="Mathematical Scholars Calculus 3">
+<meta property="book:title" content="Mathematical Scholars Calculus 3">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.4';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="ms-calculus-3.html"><span class="title">Mathematical Scholars Calculus 3</span></a></div>
+<p class="byline">Gabriel Kerr</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-jnf.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-linear-operators.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="ch-ordinary-differential-equations.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\diff}{\text{d}}
+\newcommand{\mb}[1]{\mathbf{#1}}
+\newcommand{\coord}[2]{[#1]^{#2}}
+\newcommand{\chart}[2]{[#1]_{#2}}
+\newcommand{\twovec}[2]{\left[ \begin{matrix} #1 \\ #2 \end{matrix} \right]}
+\newcommand{\threevec}[3]{\left[ \begin{matrix} #1 \\ #2 \\ #3 \end{matrix} \right]}
+\newcommand{\im}{{\text{im}}}
+\newcommand{\cob}[3]{[#1]^{#3}_{#2}}
+\newcommand{\rk}{\textnormal{rank}}
+\newcommand{\nullity}{\textnormal{nullity}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-basics.html" class="internal"><span class="codenumber">1</span> <span class="title">Over(re)view</span></a></div>
+<ul id="ptx-toc-group-ch-basics" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-arithmetic.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Arithmetic Review</span></a></div>
+<ul id="ptx-toc-group-sec-arithmetic" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-arithmetic.html#exe-arithmetic-review" class="internal"><span class="codenumber">1.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-setsandfunctions.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Sets and Functions Review</span></a></div>
+<ul id="ptx-toc-group-sec-setsandfunctions" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-setsandfunctions.html#exe-setsandfunctions" class="internal"><span class="codenumber">1.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-equation.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Equations Review</span></a></div>
+<ul id="ptx-toc-group-sec-equation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-equation.html#sec-equation-3" class="internal"><span class="codenumber">1.3.1</span> <span class="title">General First Order ODE</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-equation.html#exe-equation" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-algebra.html" class="internal"><span class="codenumber">2</span> <span class="title">Linear Algebra</span></a></div>
+<ul id="ptx-toc-group-ch-linear-algebra" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices1.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Matrices I</span></a></div>
+<ul id="ptx-toc-group-sec-matrices1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices1.html#exe-matrices1" class="internal"><span class="codenumber">2.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces1.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Vector Spaces I</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces1.html#exe-vectorspaces1" class="internal"><span class="codenumber">2.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations1.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Linear Transformations I</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations1.html#exe-lineartransformations1" class="internal"><span class="codenumber">2.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices2.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Matrices II</span></a></div>
+<ul id="ptx-toc-group-sec-matrices2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowechelon" class="internal"><span class="codenumber">2.4.1</span> <span class="title">Row Echelon Form</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices2.html#subsec-rowreduction" class="internal"><span class="codenumber">2.4.2</span> <span class="title">Row Reduction</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices2.html#exe-matrices2" class="internal"><span class="codenumber">2.4.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-vectorspaces2.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Vector Spaces II</span></a></div>
+<ul id="ptx-toc-group-sec-vectorspaces2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-linearindependence" class="internal"><span class="codenumber">2.5.1</span> <span class="title">Independence and Dimension</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-vectorspaces2.html#subsec-annihilators" class="internal"><span class="codenumber">2.5.2</span> <span class="title">Annihilators</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-vectorspaces2.html#exe-vectorspaces2" class="internal"><span class="codenumber">2.5.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lineartransformations2.html" class="internal"><span class="codenumber">2.6</span> <span class="title">Linear Transformations II</span></a></div>
+<ul id="ptx-toc-group-sec-lineartransformations2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lineartransformations2.html#exe-lineartransformations2" class="internal"><span class="codenumber">2.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-matrices3.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Matrices III</span></a></div>
+<ul id="ptx-toc-group-sec-matrices3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-elementarymatrices" class="internal"><span class="codenumber">2.7.1</span> <span class="title">Elementary Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-determinants" class="internal"><span class="codenumber">2.7.2</span> <span class="title">Determinants</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-proofofthm" class="internal"><span class="codenumber">2.7.3</span> <span class="title">Proof of Theorem 2.7.10</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-matrices3.html#subsec-inverseformula" class="internal"><span class="codenumber">2.7.4</span> <span class="title">Formula for the Inverse</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-matrices3.html#exe-matrices3" class="internal"><span class="codenumber">2.7.5</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-linear-geometry.html" class="internal"><span class="codenumber">3</span> <span class="title">Linear Geometry</span></a></div>
+<ul id="ptx-toc-group-ch-linear-geometry" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom1.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Geometry I</span></a></div>
+<ul id="ptx-toc-group-sec-geom1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-transpose" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Transpose Matrices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-dotproduct" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Dot Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-geom1.html#subsec-otherexamples" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Other Examples</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom1.html#exe-geom1" class="internal"><span class="codenumber">3.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-geom2.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Geometry II</span></a></div>
+<ul id="ptx-toc-group-sec-geom2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-geom2.html#exe-geom2" class="internal"><span class="codenumber">3.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-linear-operators.html" class="internal"><span class="codenumber">4</span> <span class="title">Linear Operators</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-linear-operators">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-diag1.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Diagonalization</span></a></div>
+<ul id="ptx-toc-group-sec-diag1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-eigenvalueproblem" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Eigenvalue Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#sec-diag1-4" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Eigenvector Problem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diag1.html#subsec-diagprob" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Diagonalization Problem</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-diag1.html#exe-diag1" class="internal"><span class="codenumber">4.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-jnf.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Jordan Normal Form</span></a></div>
+<ul id="ptx-toc-group-sec-jnf" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-jnf.html#exe-jnf" class="internal"><span class="codenumber">4.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-spectral.html" class="internal"><span class="codenumber">4.3</span> <span class="title">The Spectral Theorem</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-spectral">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-quadraticforms" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Quadratic Forms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-spectral.html#subsec-covmat" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Covariance Matrices</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-spectral.html#exe-spectral" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-ordinary-differential-equations.html" class="internal"><span class="codenumber">5</span> <span class="title">Ordinary Differential Equations</span></a></div>
+<ul id="ptx-toc-group-ch-ordinary-differential-equations" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-paths.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Paths</span></a></div>
+<ul id="ptx-toc-group-sec-paths" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#sec-paths-3" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Curves vs. Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-tangentvectors" class="internal"><span class="codenumber">5.1.2</span> <span class="title">Tangent Vectors of Paths</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-paths.html#subsec-curvegeometry" class="internal"><span class="codenumber">5.1.3</span> <span class="title">The Geometry of Curves</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-paths.html#exe-paths" class="internal"><span class="codenumber">5.1.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode1.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Linear Constant Coefficient ODE I</span></a></div>
+<ul id="ptx-toc-group-sec-lincode1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode1.html#exe-lincode1" class="internal"><span class="codenumber">5.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode2.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Linear Constant Coefficient ODE II</span></a></div>
+<ul id="ptx-toc-group-sec-lincode2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode2.html#exe-lincode2" class="internal"><span class="codenumber">5.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-lincode3.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Linear Constant Coefficient ODE III</span></a></div>
+<ul id="ptx-toc-group-sec-lincode3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-lincode3.html#subsec-hode" class="internal"><span class="codenumber">5.4.1</span> <span class="title">Higher order linear ODE’s</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-lincode3.html#exe-lincode3" class="internal"><span class="codenumber">5.4.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-linode.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Linear Ordinary Differential Equations</span></a></div>
+<ul id="ptx-toc-group-sec-linode" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-matrixexp" class="internal"><span class="codenumber">5.5.1</span> <span class="title">The Matrix Exponential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-higherode2" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Higher order linear ODE’s II</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-linode.html#subsec-powerseries" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Power Series Methods</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-linode.html#exe-linode" class="internal"><span class="codenumber">5.5.4</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-laplace.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Laplace Transforms</span></a></div>
+<ul id="ptx-toc-group-sec-laplace" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-laplace.html#exe-laplace" class="internal"><span class="codenumber">5.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-spectral">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Spectral Theorem</span>
+</h1>
+<section class="introduction" id="sec-spectral-2">
+<div class="para" id="sec-spectral-2-1">The set of eigenvalues of a linear transformation <span class="process-math">\(T : V \to V\)</span> is called its spectrum. This vocabulary comes from physics, where the operator in question is a quantized Hamiltonian <span class="process-math">\(T = H\)</span> and the eigenvalues are energies. Such energies for photons, the fundamental particles for light (and radiowaves), can be boiled down to their frequency and thus the term `spectrum’. However, this operator <span class="process-math">\(H\)</span> in quantum mechanics has to satisfy a special property - one that ensures it is diagonalizable. To even be able to state the property, we need our vector space <span class="process-math">\(V\)</span> to be an inner product space.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-spectral-2-2">In fact, while we introduced inner product spaces as a way to work geometrically with vector spaces, the existence of an inner product gives us a huge amount of extra structure of which we have only scratched the surface. The following definition is an example of such structure.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="eq-adjoint"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="eq-adjoint-2-1">
+<div class="para">Let <span class="process-math">\(V\)</span> and <span class="process-math">\(W\)</span> be inner product spaces over <span class="process-math">\(K\)</span> with pairings <span class="process-math">\(\left\langle, \right\rangle_V\)</span> and <span class="process-math">\(\left\langle , \right\rangle_W\)</span> respectively. Given a linear transformation</div>
+<div class="displaymath process-math" id="eq-adjoint-2-1-6">
+\begin{equation*}
+T : V \to W 
+\end{equation*}
+</div>
+<div class="para">we say a linear transformation</div>
+<div class="displaymath process-math" id="eq-adjoint-2-1-7">
+\begin{equation*}
+T^*: W \to V 
+\end{equation*}
+</div>
+<div class="para">is its <dfn class="terminology">adjoint</dfn> if, for any two vectors <span class="process-math">\(\mb{v} \in V\)</span> and <span class="process-math">\(\mb{w} \in W\)</span> we have</div>
+<div class="displaymath process-math" id="eq-adjoint-2-1-11">
+\begin{equation*}
+\left\langle T (\mb{v} ) , \mb{w} \right\rangle_W = \left\langle \mb{v} , T^* (\mb{w}) \right\rangle_V. 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#eq-adjoint-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 4.3.1"><a tabindex="-1" href="#eq-adjoint" title="Copy heading and permalink for Definition 4.3.1" aria-label="Copy heading and permalink for Definition 4.3.1">🔗</a></div>
+</article>
+<div class="para" id="sec-spectral-2-4">Let’s consider a few standard examples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-spectral-2-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Conjugate transpose as adjoint.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-spectral-2-5-2-1">
+<div class="para">Suppose <span class="process-math">\(V = \mathbb{C}^n\)</span> and <span class="process-math">\(W = \mathbb{C}^m\)</span> are inner product spaces with the product given in <a href="sec-geom1.html#exa-hermitianinnerproduct" class="xref" data-knowl="./knowl/xref/exa-hermitianinnerproduct.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 3.1.12: Hermitian inner product">Example 3.1.12</a>. Then any linear transformation from <span class="process-math">\(V\)</span> to <span class="process-math">\(W\)</span> can be seen as multiplying by an <span class="process-math">\(m \times n\)</span> matrix <span class="process-math">\(A\text{.}\)</span> In this case, we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/exa-hermitianinnerproduct.html" id="sec-spectral-2-5-2-1-8">
+\begin{equation*}
+A^* =  \overline{A^T} 
+\end{equation*}
+</div>
+<div class="para">which is the conjugate of the transpose of <span class="process-math">\(A\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.2: Conjugate transpose as adjoint"><a tabindex="-1" href="#sec-spectral-2-5" title="Copy heading and permalink for Example 4.3.2: Conjugate transpose as adjoint" aria-label="Copy heading and permalink for Example 4.3.2: Conjugate transpose as adjoint">🔗</a></div>
+</article></details>
+<details id="sec-spectral-2-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Transpose as adjoint.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-spectral-2-6-2-1">
+<div class="para">Suppose <span class="process-math">\(V = \mathbb{R}^n\)</span> and <span class="process-math">\(W = \mathbb{R}^m\)</span> are inner product spaces with the dot product. Then it is not hard to show that</div>
+<div class="displaymath process-math" id="sec-spectral-2-6-2-1-3">
+\begin{equation*}
+A^* = A^T. 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.3: Transpose as adjoint"><a tabindex="-1" href="#sec-spectral-2-6" title="Copy heading and permalink for Example 4.3.3: Transpose as adjoint" aria-label="Copy heading and permalink for Example 4.3.3: Transpose as adjoint">🔗</a></div>
+</article></details>
+<div class="para" id="sec-spectral-2-7">In fact, in the finite dimensional setting there is always an adjoint as the following proposition shows.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="prop-adjointexists"><h2 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="prop-adjointexists-1-1">
+<div class="para">Let <span class="process-math">\(V\)</span> and <span class="process-math">\(W\)</span> be finite dimensional inner product spaces over <span class="process-math">\(K\text{.}\)</span> Given a linear transformation</div>
+<div class="displaymath process-math" id="prop-adjointexists-1-1-4">
+\begin{equation*}
+T : V \to W 
+\end{equation*}
+</div>
+<div class="para">there is a unique adjoint</div>
+<div class="displaymath process-math" id="prop-adjointexists-1-1-5">
+\begin{equation*}
+T^* : W \to V. 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-adjointexists-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 4.3.4"><a tabindex="-1" href="#prop-adjointexists" title="Copy heading and permalink for Proposition 4.3.4" aria-label="Copy heading and permalink for Proposition 4.3.4">🔗</a></div>
+</article>
+<details id="prop-adjointexists-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para" id="prop-adjointexists-2-1">Choose orthonormal bases <span class="process-math">\(\mathcal{B} = \{\mb{v}_1, \ldots, \mb{v}_n \}\)</span> and <span class="process-math">\(\mathcal{C} = \{\mb{w}_1, \ldots, \mb{w}_m \}\)</span> for <span class="process-math">\(V\)</span> and <span class="process-math">\(W\)</span> respectively. Suppose <span class="process-math">\(A = \cob{T}{\mathcal{B}}{\mathcal{C}}\)</span> represents <span class="process-math">\(T\)</span> with respect to these bases. <a href="sec-spectral.html#exe-adjointexists" class="xref" data-knowl="./knowl/xref/exe-adjointexists.html" data-reveal-label="Reveal" data-close-label="Close" title="Exercise 4.3.3.1">Exercise 4.3.3.1</a> then shows that the conjugate transpose <span class="process-math">\(A^*\)</span> represents <span class="process-math">\(T^*\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-adjointexists-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.3.4.1"><a tabindex="-1" href="#prop-adjointexists-2" title="Copy heading and permalink for Proof 4.3.4.1" aria-label="Copy heading and permalink for Proof 4.3.4.1">🔗</a></div>
+</article></details>
+<div class="para" id="sec-spectral-2-9">To state and prove the Spectral Theorem in finite dimensions, we need one more notion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="eq-selfadjoint"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="eq-selfadjoint-2-1">Let <span class="process-math">\(V\)</span> be an inner product space, <span class="process-math">\(T : V \to V\)</span> a linear transformation and <span class="process-math">\(T^* : V \to V\)</span> its adjoint. We say that <span class="process-math">\(T\)</span> is <dfn class="terminology">self-adjoint</dfn> if <span class="process-math">\(T = T^*\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#eq-selfadjoint-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 4.3.5"><a tabindex="-1" href="#eq-selfadjoint" title="Copy heading and permalink for Definition 4.3.5" aria-label="Copy heading and permalink for Definition 4.3.5">🔗</a></div>
+</article>
+<div class="para" id="sec-spectral-2-11">Let us make a few notes about this definition. First, this can be applied to infinite and finite dimensional vector spaces. Second, in the finite dimensional setting, we call <span class="process-math">\(T\)</span> <dfn class="terminology">Hermitian</dfn> if <span class="process-math">\(V\)</span> is defined over <span class="process-math">\(\mathbb{C}\)</span> and <dfn class="terminology">symmetric</dfn> if <span class="process-math">\(V\)</span> is defined over <span class="process-math">\(\mathbb{R}\text{.}\)</span> This connects well to matrices where <span class="process-math">\(A\)</span> is said to be symmetric if <span class="process-math">\(A^T = A\)</span> (which would mean that it is self-adjoint as a transformation).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-spectral-2-12">As it turns out, there are many situations in which the linear operator we are considering is self-adjoint. So it is perhaps a pleasant surprise that, in these cases, we have everything we could possibly desire!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-spectral"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Spectral Theorem.</span>
+</h2>
+<div class="para" id="thm-spectral-2-1">Let <span class="process-math">\(V\)</span> be a finite dimensional inner product space and <span class="process-math">\(T: V \to V\)</span> a self-adjoint linear transformation. Then every eigenvalue of <span class="process-math">\(T\)</span> is a real number and there is  an orthonormal eigenbasis for <span class="process-math">\(T\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-spectral-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 4.3.6: Spectral Theorem"><a tabindex="-1" href="#thm-spectral" title="Copy heading and permalink for Theorem 4.3.6: Spectral Theorem" aria-label="Copy heading and permalink for Theorem 4.3.6: Spectral Theorem">🔗</a></div>
+</article>
+<details id="thm-spectral-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="thm-spectral-3-1">
+<div class="para">To see the claim on eigenvalues holds, we may assume that <span class="process-math">\(V\)</span> is defined over <span class="process-math">\(\mathbb{C}\text{.}\)</span> If not, we represent <span class="process-math">\(T\)</span> as an <span class="process-math">\(n \times n\)</span>-matrix <span class="process-math">\(A\)</span> using an orthonormal basis as in the proof of <a href="sec-spectral.html#prop-adjointexists" class="xref" data-knowl="./knowl/xref/prop-adjointexists.html" data-reveal-label="Reveal" data-close-label="Close" title="Proposition 4.3.4">Proposition 4.3.4</a> and observe that <span class="process-math">\(A\)</span> is symmetric with real entries and thus Hermitian. But then if <span class="process-math">\(\mb{v}\)</span> is a <span class="process-math">\(\lambda\)</span>-eigenvector we have that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/prop-adjointexists.html" id="thm-spectral-3-1-10">
+\begin{align*}
+\lambda \left\langle \mb{v} , \mb{v} \right\rangle \amp = \left\langle \lambda \mb{v} , \mb{v} \right\rangle , \\
+\amp = \left\langle T (\mb{v} ) , \mb{v} \right\rangle , \\
+\amp = \left\langle \mb{v} , T ( \mb{v} ) \right\rangle, \\
+\amp = \left\langle \mb{v} , \lambda \mb{v} \right\rangle , \\
+\amp = \bar{\lambda} \left\langle \mb{v}, \mb{v} \right\rangle . 
+\end{align*}
+</div>
+<div class="para">Dividing by <span class="process-math">\(\|\mb{v} \|^2\)</span> we see that <span class="process-math">\(\lambda = \bar{\lambda}\)</span> so that <span class="process-math">\(\lambda\)</span> is real.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-spectral-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-spectral-3-2">
+<div class="para">To see that <span class="process-math">\(T\)</span> has an eigenbasis, we need only show that any generalized eigenvector is actually an eigenvector. So suppose <span class="process-math">\(\lambda\)</span> is an eigenvalue and <span class="process-math">\(\mb{v}\)</span> is a generalized <span class="process-math">\(\lambda\)</span>-eigenvector for which <span class="process-math">\((\lambda I - T)^r (\mb{v} ) = \mb{0}\)</span> but <span class="process-math">\((\lambda I - T)^{r - 1} (\mb{v} ) \ne \mb{0}\text{.}\)</span> If this only happens for <span class="process-math">\(r = 1\)</span> then we are done. So suppose <span class="process-math">\(r &gt; 1\)</span>  and let <span class="process-math">\(\mb{w} = (\lambda I - T)^{r - 2} (\mb{v} )\text{.}\)</span> Then <span class="process-math">\((\lambda I - T )(\mb{w}) \ne \mb{0}\)</span> so that <span class="process-math">\(\| (\lambda I - T )(\mb{w}) \|^2 &gt; 0\)</span> but</div>
+<div class="displaymath process-math" id="thm-spectral-3-2-12">
+\begin{align*}
+0 \amp \ne \left\langle  (\lambda I - T )(\mb{w}),  (\lambda I - T )(\mb{w}) \right\rangle, \\
+\amp =  \left\langle (\lambda I - T )^2(\mb{w}) , \mb{w} \right\rangle, \\
+\amp = \left\langle \mb{0} , \mb{w} \right\rangle, \\ \amp = 0.
+\end{align*}
+</div>
+<div class="para">This is a contradiction, thus every generalized eigenvector is an eigenvector and there is an eigenbasis (or equivalently, <span class="process-math">\(T\)</span> is diagonalizable).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-spectral-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-spectral-3-3">
+<div class="para">Now, suppose <span class="process-math">\(\lambda_1\)</span> and <span class="process-math">\(\lambda_2\)</span> are distinct eigenvalues with eigenvectors <span class="process-math">\(\mb{v}_1\)</span> and <span class="process-math">\(\mb{v}_2\text{.}\)</span> Then</div>
+<div class="displaymath process-math" id="thm-spectral-3-3-5">
+\begin{align*}
+\lambda_1 \left\langle \mb{v}_1 , \mb{v}_2 \right\rangle \amp = \left\langle \lambda \mb{v}_1 , \mb{v}_2 \right\rangle , \\
+\amp = \left\langle T (\mb{v}_1 ) , \mb{v}_2 \right\rangle , \\
+\amp = \left\langle \mb{v}_1 , T ( \mb{v}_2 ) \right\rangle, \\
+\amp = \left\langle \mb{v}_1 , \lambda_2 \mb{v}_2 \right\rangle , \\
+\amp = \bar{\lambda}_2 \left\langle \mb{v}_1, \mb{v}_2 \right\rangle , \\
+\amp = {\lambda}_2 \left\langle \mb{v}_1, \mb{v}_2 \right\rangle . 
+\end{align*}
+</div>
+<div class="para">Here the last line uses the fact that <span class="process-math">\(\lambda_2\)</span> is real. Since <span class="process-math">\(\lambda_1 \ne \lambda_2\)</span> we must have that <span class="process-math">\(\left\langle \mb{v}_1 , \mb{v}_2 \right\rangle = 0\)</span> or that the distinct eigenspaces are in fact orthogonal. This means that our generalized eigenspace decomposition</div>
+<div class="displaymath process-math" id="thm-spectral-3-3-9">
+\begin{equation*}
+V \amp = V_{\lambda_1} \oplus V_{\lambda_2} \oplus \cdots \oplus V_{\lambda_m} 
+\end{equation*}
+</div>
+<div class="para">is actually an eigenspace decomposition and any two such spaces are orthogonal. Choosing an orthonormal basis for each eigenspace and taking their union then produces an orthonormal eigenbasis of <span class="process-math">\(V\)</span> for <span class="process-math">\(T\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-spectral-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.3.6.1"><a tabindex="-1" href="#thm-spectral-3" title="Copy heading and permalink for Proof 4.3.6.1" aria-label="Copy heading and permalink for Proof 4.3.6.1">🔗</a></div>
+</article></details>
+<div class="para" id="sec-spectral-2-14">Let us now consider two important applications of this theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-spectral-2-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="subsec-quadraticforms">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Quadratic Forms</span>
+</h2>
+<div class="para" id="subsec-quadraticforms-2">We start with a definition.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-quadraticforms-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-quadform"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="def-quadform-2-1">
+<div class="para">Let <span class="process-math">\(V\)</span> be an <span class="process-math">\(n\)</span>-dimensional vector space over <span class="process-math">\(K\text{.}\)</span> A quadratic form on <span class="process-math">\(V\)</span> is a function</div>
+<div class="displaymath process-math" id="def-quadform-2-1-5">
+\begin{equation*}
+Q : V \to K 
+\end{equation*}
+</div>
+<div class="para">for which there exists numbers <span class="process-math">\(a_{ij} \in K\)</span> and a basis <span class="process-math">\(\mathcal{B}\)</span> of <span class="process-math">\(V\)</span> for which</div>
+<div class="displaymath process-math" id="def-quadform-2-1-9">
+\begin{equation*}
+Q \left( \left[ \begin{matrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{matrix} \right]_{\mathcal{B}} \right) = \sum_{i = 1}^n \sum_{j = 1}^n a_{ij} x_i x_j .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-quadform-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 4.3.7"><a tabindex="-1" href="#def-quadform" title="Copy heading and permalink for Definition 4.3.7" aria-label="Copy heading and permalink for Definition 4.3.7">🔗</a></div>
+</article>
+<div class="para logical" id="subsec-quadraticforms-4">
+<div class="para">There are alternative definitions that do not depend on choosing a basis, but in any definition, one will be able to write out a quadratic form as above. Note that if <span class="process-math">\(A\)</span> is the <span class="process-math">\(n \times n\)</span> matrix with entries <span class="process-math">\((a_{ij})\)</span> and <span class="process-math">\(\mb{x}\)</span> is the vector <span class="process-math">\(\coord{\mb{v}}{\mathcal{B}}\)</span> to be put in <span class="process-math">\(Q\text{,}\)</span> we obtain the formula</div>
+<div class="displaymath process-math" id="eq-quadraticform">
+\begin{equation}
+Q (\mb{x} ) = \mb{x}^T A \mb{x}. \tag{4.3.1}
+\end{equation}
+</div>
+<div class="para">Like the determinant, a quadratic form is not a linear function, but rather strongly related to multilinear functions (as you will see in the proof of Sylvester’s Law of Inertia). However, it is one you have certainly seen before in another guise called a conic section.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-quadraticforms-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-conicsections" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Quadratic forms in two dimensions.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="ex-conicsections-2-1">
+<div class="para">There are two examples of quadratic forms for <span class="process-math">\(\mathbb{R}^2\)</span> that you see early in your mathematical education. We will write these as functions of two variables. The first is</div>
+<div class="displaymath process-math" id="ex-conicsections-2-1-2">
+\begin{equation*}
+Q_{++} (x,y) =  Q_{++} \left( \twovec{x}{y} \right)  = \frac{x^2}{a^2} + \frac{y^2}{b^2}.
+\end{equation*}
+</div>
+<div class="para">The level set of this quadratic form, which is defined as the set of points in the plane satisfying <span class="process-math">\(Q (x, y) = c\text{,}\)</span> is an ellipse. Another quadratic form you see is the similar looking</div>
+<div class="displaymath process-math" id="ex-conicsections-2-1-4">
+\begin{equation*}
+Q_{+-} (x,y) =  Q_{+-} \left( \twovec{x}{y} \right)  = \frac{x^2}{a^2} - \frac{y^2}{b^2}.
+\end{equation*}
+</div>
+<div class="para">The level set here being a hyperbola. Of course, there are others like</div>
+<div class="displaymath process-math" id="ex-conicsections-2-1-5">
+\begin{equation*}
+Q(x, y) = 5x^2 - 6xy + 5y^2
+\end{equation*}
+</div>
+<div class="para">but, as we will see using the Spectral Theorem, this can be made to be like one of our two prototypes above by changing coordinates.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-conicsections-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="ex-conicsections-2-2">
+<div class="para">We note here that instead of considering the level curves of these quadratic forms, we could consider their graphs</div>
+<div class="displaymath process-math" id="ex-conicsections-2-2-1">
+\begin{equation*}
+\{ (x, y, z) : z = Q (x,y) \} \subset \mathbb{R}^3 . 
+\end{equation*}
+</div>
+<div class="para">In this case, we would obtain what are known as the paraboloid and hyperbolic paraboloid. We will revisit these graphs later on when we consider multivariable scalar functions.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-conicsections-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.8: Quadratic forms in two dimensions"><a tabindex="-1" href="#ex-conicsections" title="Copy heading and permalink for Example 4.3.8: Quadratic forms in two dimensions" aria-label="Copy heading and permalink for Example 4.3.8: Quadratic forms in two dimensions">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-quadraticforms-6">Representing a quadratic form by a matrix as in equation <a href="sec-spectral.html#eq-quadraticform" class="xref" data-knowl="./knowl/xref/eq-quadraticform.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.3.1">(4.3.1)</a> depends on the basis <span class="process-math">\(\mathcal{B}\text{,}\)</span> however, we can restrict our attention to certain types of matrices which change only in certain ways.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-quadraticforms-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="lemma theorem-like" id="lem-quadraticformmatrix"><h3 class="heading">
+<span class="type">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="lem-quadraticformmatrix-1-1">
+<div class="para">If <span class="process-math">\(Q\)</span> is a quadratic form on <span class="process-math">\(V\text{,}\)</span> then for any basis <span class="process-math">\(\mathcal{B}\)</span> of <span class="process-math">\(V\)</span> there is a unique symmetric matrix <span class="process-math">\(A_\mathcal{B}\)</span> for which</div>
+<div class="displaymath process-math" id="lem-quadraticformmatrix-1-1-6">
+\begin{equation*}
+Q (\mb{v} ) = \left( \coord{\mb{v}}{\mathcal{B}} \right)^T A_{\mathcal{B}}\coord{\mb{v}}{\mathcal{B}}. 
+\end{equation*}
+</div>
+<div class="para">Furthermore, if <span class="process-math">\(\mathcal{C}\)</span> is another basis, then there is an invertible matrix <span class="process-math">\(P\)</span> for which</div>
+<div class="displaymath process-math" id="eq-congruent">
+\begin{equation}
+A_{\mathcal{C}} = P^T A_{\mathcal{B}} P.\tag{4.3.2}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-quadraticformmatrix-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 4.3.9"><a tabindex="-1" href="#lem-quadraticformmatrix" title="Copy heading and permalink for Lemma 4.3.9" aria-label="Copy heading and permalink for Lemma 4.3.9">🔗</a></div>
+</article>
+<details id="lem-quadraticformmatrix-2" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="lem-quadraticformmatrix-2-1">
+<div class="para">For the first statement, we need only show there is a <em class="emphasis">symmetric</em> matrix <span class="process-math">\(A_{\mathcal{B}}\)</span> as equation <a href="sec-spectral.html#eq-quadraticform" class="xref" data-knowl="./knowl/xref/eq-quadraticform.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.3.1">(4.3.1)</a> gives us the existence of some matrix. But <span class="process-math">\(\mb{x}^T A \mb{x}\)</span> is in fact a symmetric matrix (because it is <span class="process-math">\(1 \times 1\)</span>), so</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-quadraticform.html" id="lem-quadraticformmatrix-2-1-6">
+\begin{equation*}
+\mb{x}^T A \mb{x} = \left( \mb{x}^T A \mb{x} \right)^T = \mb{x}^T A^T \mb{x} . 
+\end{equation*}
+</div>
+<div class="para">Another symmetric matrix that we can obtain from <span class="process-math">\(A\)</span> is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-quadraticform.html" id="lem-quadraticformmatrix-2-1-8">
+\begin{equation*}
+A_\mathcal{B} = \frac{1}{2} ( A + A^T ). 
+\end{equation*}
+</div>
+<div class="para">Indeed, we see that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-quadraticform.html" id="lem-quadraticformmatrix-2-1-9">
+\begin{align*}
+Q ( \mb{x} ) \amp = \mb{x}^T A \mb{x}, \\
+\amp = \frac{1}{2} \left( \mb{x}^T A \mb{x} + \mb{x}^T A \mb{x} \right), \\
+\amp = \frac{1}{2} \left( \mb{x}^T A \mb{x} + \mb{x}^T A^T \mb{x} \right), \\
+\amp = \mb{x}^T \left[ \frac{1}{2} (A + A^T) \right] \mb{x}, \\
+\amp = \mb{x}^T A_\mathcal{B} \mb{x}.
+\end{align*}
+</div>
+<div class="para">To see that <span class="process-math">\(A_\mathcal{B}\)</span> is the only symmetric matrix that will produce <span class="process-math">\(Q\)</span> relative to the coordinates given by <span class="process-math">\(\mathcal{B}\text{,}\)</span> one observes that the diagonal entries are obtained by <span class="process-math">\(Q ( \mb{e}_i)\)</span> and the off diagonal ones by <span class="process-math">\(\frac{1}{2} [Q ( \mb{e}_i + \mb{e}_j) - Q ( \mb{e}_i) - Q (\mb{e}_j)]\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-quadraticformmatrix-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="lem-quadraticformmatrix-2-2">
+<div class="para">To see the last statement about relating <span class="process-math">\(A_\mathcal{B}\)</span> to <span class="process-math">\(\mathcal{C}\text{,}\)</span> just note that if <span class="process-math">\(\mb{v}\)</span> is a vector in <span class="process-math">\(V\)</span> with coordinates <span class="process-math">\(\coord{\mb{v}}{\mathcal{B}}\text{,}\)</span> <span class="process-math">\(\coord{\mb{v}}{\mathcal{C}}\)</span> with respect to <span class="process-math">\(\mathcal{B}\)</span> and <span class="process-math">\(\mathcal{C}\text{,}\)</span> then, letting <span class="process-math">\(P = \cob{1_V}{\mathcal{C}}{\mathcal{B}}\)</span> be the change of coordinate matrix, we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/exe-congruent.html" id="lem-quadraticformmatrix-2-2-10">
+\begin{equation*}
+\coord{\mb{v}}{\mathcal{B}} = P \coord{\mb{v}}{\mathcal{C}} 
+\end{equation*}
+</div>
+<div class="para">which gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/exe-congruent.html" id="lem-quadraticformmatrix-2-2-11">
+\begin{align*}
+Q (\mb{v} ) \amp = \left(\coord{\mb{v}}{\mathcal{B}}\right)^T A_\mathcal{B} \coord{\mb{v}}   {\mathcal{B}}, \\
+\amp = \left( P \coord{\mb{v}}{\mathcal{C}} \right)^T A_{\mathcal{B}} \left(  P \coord{\mb{v}}{\mathcal{C}} \right), \\
+\amp = \left( \coord{\mb{v}}{\mathcal{C}}\right)^T \left( P^T A_\mathcal{B} P \right) \coord{\mb{v}}{\mathcal{C}}.
+\end{align*}
+</div>
+<div class="para">Now, by exercise <a href="sec-spectral.html#exe-congruent" class="xref" data-knowl="./knowl/xref/exe-congruent.html" data-reveal-label="Reveal" data-close-label="Close" title="Exercise 4.3.3.2">Exercise 4.3.3.2</a> the matrix <span class="process-math">\(P^T A_\mathcal{B} P\)</span> is symmetric and since <span class="process-math">\(A_\mathcal{C}\)</span> is the unique symmetric matrix for which</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/exe-congruent.html" id="lem-quadraticformmatrix-2-2-15">
+\begin{equation*}
+Q (\mb{v} ) = \left(\coord{\mb{v}}{\mathcal{C}}\right)^T A_\mathcal{C} \coord{\mb{v}}{\mathcal{C}} 
+\end{equation*}
+</div>
+<div class="para">we must have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/exe-congruent.html" id="lem-quadraticformmatrix-2-2-16">
+\begin{equation*}
+P^T A_\mathcal{B} P  = A_\mathcal{C} . 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#lem-quadraticformmatrix-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.3.9.1"><a tabindex="-1" href="#lem-quadraticformmatrix-2" title="Copy heading and permalink for Proof 4.3.9.1" aria-label="Copy heading and permalink for Proof 4.3.9.1">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-quadraticforms-8">Two matrices like <span class="process-math">\(A_{\mathcal{B}}\)</span> and <span class="process-math">\(A_{\mathcal{C}}\)</span> satisfying equation <a href="sec-spectral.html#eq-congruent" class="xref" data-knowl="./knowl/xref/eq-congruent.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.3.2">(4.3.2)</a> are called <dfn class="terminology">congruent</dfn>.  This lemma has a shocking corollary, which we will state as a theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-quadraticforms-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-sylvester"><h3 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Sylvester’s Law of Inertia.</span>
+</h3>
+<div class="para logical" id="thm-sylvester-2-1">
+<div class="para">Let <span class="process-math">\(Q\)</span> be a quadratic form on the inner product space on <span class="process-math">\(\mathbb{R}^n\)</span> with the dot product. Then there are real numbers <span class="process-math">\(\lambda_1, \ldots, \lambda_n\)</span> and  an orthonormal basis <span class="process-math">\(\mathcal{B}\)</span> for which, if <span class="process-math">\(\mb{x}\)</span> are coordinates relative to <span class="process-math">\(\mathcal{B}\text{,}\)</span>
+</div>
+<div class="displaymath process-math" id="thm-sylvester-2-1-7">
+\begin{equation*}
+Q ( x_1, \ldots, x_n ) = Q \left( \mb{x} \right) = \lambda_1 x_1^2 + \cdots + \lambda_n x_n^2 . 
+\end{equation*}
+</div>
+<div class="para">Furthermore, the number of <span class="process-math">\(\lambda_i\)</span>’s that are negative, zero and positive depends only on the quadratic form <span class="process-math">\(Q\)</span> (i.e. it does not depend on a choice of basis).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-sylvester-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 4.3.10: Sylvester’s Law of Inertia"><a tabindex="-1" href="#thm-sylvester" title="Copy heading and permalink for Theorem 4.3.10: Sylvester’s Law of Inertia" aria-label="Copy heading and permalink for Theorem 4.3.10: Sylvester’s Law of Inertia">🔗</a></div>
+</article>
+<details id="thm-sylvester-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="thm-sylvester-3-1">
+<div class="para">By <a href="sec-spectral.html#lem-quadraticformmatrix" class="xref" data-knowl="./knowl/xref/lem-quadraticformmatrix.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 4.3.9">Lemma 4.3.9</a>, there is a unique symmetric matrix <span class="process-math">\(A\)</span> which represents <span class="process-math">\(Q\)</span> relative to the standard basis. But the Spectral Theorem then says that</div>
+<ol class="decimal" id="thm-sylvester-3-1-4">
+<li id="thm-sylvester-3-1-4-1">
+<div class="para" id="p-derived-thm-sylvester-3-1-4-1">
+<span class="process-math">\(A\)</span> is diagonalizable,</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#thm-sylvester-3-1-4-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="thm-sylvester-3-1-4-2">
+<div class="para" id="p-derived-thm-sylvester-3-1-4-2">the eigenvalues are all real,</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#thm-sylvester-3-1-4-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="thm-sylvester-3-1-4-3">
+<div class="para" id="p-derived-thm-sylvester-3-1-4-3">there is an eigenbasis which is an orthonormal basis <span class="process-math">\(\mathcal{B} = \{\mb{v}_1, \ldots, \mb{v}_n\}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#thm-sylvester-3-1-4-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="para">By <a href="sec-diag1.html#prop-diagonalize" class="xref" data-knowl="./knowl/xref/prop-diagonalize.html" data-reveal-label="Reveal" data-close-label="Close" title="Proposition 4.1.17">Proposition 4.1.17</a> the fact that <span class="process-math">\(A\)</span> is diagonalizable means</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lem-quadraticformmatrix.html ./knowl/xref/prop-diagonalize.html ./knowl/xref/lem-quadraticformmatrix.html" id="thm-sylvester-3-1-7">
+\begin{equation*}
+P^{-1} A P = \textnormal{Diag} (\lambda_1 , \ldots, \lambda_n )  
+\end{equation*}
+</div>
+<div class="para">where the columns of the matrix <span class="process-math">\(P\)</span> are the eigenvectors <span class="process-math">\(\mb{v}_1, \ldots, \mb{v}_n\text{.}\)</span> But since these are orthonormal, we have that the matrix <span class="process-math">\(P^{-1} = P^T\)</span> (check this by writing the rows of <span class="process-math">\(P^T\)</span> as <span class="process-math">\(\mb{v}_1^T, \ldots, \mb{v}_n^T\)</span> and observing that the <span class="process-math">\((i,j)\)</span>-entry of <span class="process-math">\(P^T P\)</span> is the dot product of the <span class="process-math">\(i\)</span>-th row of <span class="process-math">\(P^T\)</span> with the <span class="process-math">\(j\)</span>-th column of <span class="process-math">\(P\)</span>). Thus</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lem-quadraticformmatrix.html ./knowl/xref/prop-diagonalize.html ./knowl/xref/lem-quadraticformmatrix.html" id="thm-sylvester-3-1-19">
+\begin{equation*}
+P^T A P = \textnormal{Diag} (\lambda_1 , \ldots, \lambda_n ) 
+\end{equation*}
+</div>
+<div class="para">and <a href="sec-spectral.html#lem-quadraticformmatrix" class="xref" data-knowl="./knowl/xref/lem-quadraticformmatrix.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 4.3.9">Lemma 4.3.9</a> implies that <span class="process-math">\(Q\text{,}\)</span> relative to the basis <span class="process-math">\(\mathcal{B}\text{,}\)</span> is represented by this diagonal matrix. Thus in this coordinate system,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lem-quadraticformmatrix.html ./knowl/xref/prop-diagonalize.html ./knowl/xref/lem-quadraticformmatrix.html" id="thm-sylvester-3-1-23">
+\begin{equation*}
+Q(x_1, \ldots, x_n) = \mb{x}^T \textnormal{Diag} (\lambda_1 , \ldots, \lambda_n ) \mb{x} = \lambda_1 x_1^2 + \cdots + \lambda_n x_n^2 . 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-sylvester-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-sylvester-3-2">
+<div class="para">The last statement is not directly implied by what we have above, since it is a statement about changing to <em class="emphasis">any</em> basis, not just orthonormal bases (and is the main point of Sylvester’s law of inertia). To prove this last statement, consider the pairing</div>
+<div class="displaymath process-math" id="thm-sylvester-3-2-2">
+\begin{equation*}
+B( \mb{x}, \mb{y} ) = \frac{1}{2} \left[ Q ( \mb{x} + \mb{y} ) - Q ( \mb{x} ) - Q ( \mb{y} ) \right]. 
+\end{equation*}
+</div>
+<div class="para">It is not hard to show that <span class="process-math">\(B\)</span> satisfies conjugate symmetry (although the conjugate part is not important here because we are working with a real vector space) and linearity. It does not, however, always satisfy the positive definite property.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-sylvester-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-sylvester-3-3">
+<div class="para">Suppose exactly <span class="process-math">\(n_+\)</span> of the eigenvalues <span class="process-math">\(\lambda_1, \ldots, \lambda_n\)</span> are positive and order them so that these occur as the first ones <span class="process-math">\(\lambda_1, \ldots, \lambda_{n_+} &gt; 0\)</span> and define the subspace <span class="process-math">\(V = \textnormal{span} \, \{ \mb{v}_1, \ldots, \mb{v}_{n_+} \}\text{.}\)</span> Observe that <span class="process-math">\(B\)</span> is in fact a positive definite pairing on <span class="process-math">\(V\)</span> because if <span class="process-math">\(\mb{v} = a_1 \mb{v}_1 + \cdots + a_{n_+} \mb{v}_{n_+}\)</span> is non-zero then</div>
+<div class="displaymath process-math" id="thm-sylvester-3-3-8">
+\begin{equation*}
+B ( \mb{v} , \mb{v} ) = \lambda_1 a_1^2 + \cdots + \lambda_{n_+} a_{n_+}^2 &gt; 0 .
+\end{equation*}
+</div>
+<div class="para">Note also that <span class="process-math">\(V^\perp = \span \{ \mb{v}_{n_+ + 1} , \ldots, \mb{v}_n \}\)</span> (because <span class="process-math">\(\mathcal{B}\)</span> is an orthonormal basis).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-sylvester-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-sylvester-3-4">
+<div class="para">We claim that any vector subspace <span class="process-math">\(W\)</span> of <span class="process-math">\(\mathbb{R}^n\)</span> on which <span class="process-math">\(B\)</span> is positive definite has dimension less than or equal to <span class="process-math">\(n_+\text{.}\)</span> Indeed, restricting the projection <span class="process-math">\(\text{proj}_V\)</span> to <span class="process-math">\(W\)</span> gives a linear transformation</div>
+<div class="displaymath process-math" id="thm-sylvester-3-4-7">
+\begin{equation*}
+\text{proj}_V : W \to V . 
+\end{equation*}
+</div>
+<div class="para">Since <span class="process-math">\(\dim V = n_+\text{,}\)</span> the Rank-Nullity Theorem says that if <span class="process-math">\(\dim W \gt n_+\)</span>  then there is a non-zero element <span class="process-math">\(\mb{w}\)</span> in the kernel of <span class="process-math">\(\textnormal{proj}_V\text{.}\)</span> But the kernel of the projection map is <span class="process-math">\(V^\perp\)</span> so that <span class="process-math">\(\mb{w}\)</span> is in the span of <span class="process-math">\(\{ \mb{v}_{n_+ + 1} , \ldots, \mb{v}_n \}\text{.}\)</span> Thus</div>
+<div class="displaymath process-math" id="thm-sylvester-3-4-15">
+\begin{equation*}
+\mb{w} = b_{n_+ + 1} \mb{v}_{n_+ + 1} + \cdots + b_n \mb{v}_n 
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="thm-sylvester-3-4-16">
+\begin{equation*}
+B ( \mb{w} , \mb{w} ) = b_{n_+ + 1}^2 \lambda_{n_+ + 1} + \cdots b_n^2 \lambda_n \leq 0 . 
+\end{equation*}
+</div>
+<div class="para">This would contradict that <span class="process-math">\(B\)</span> is positive definite on <span class="process-math">\(W\text{.}\)</span> Thus <span class="process-math">\(n_+\)</span> is indeed the maximal dimension of a subspace on which <span class="process-math">\(B\)</span> is positive definite. Likewise, we can show that the number <span class="process-math">\(n_-\)</span> of negative <span class="process-math">\(\lambda\)</span>’s is the largest dimension of a subspace on which <span class="process-math">\(B\)</span> is `negative definite’ (i.e. <span class="process-math">\(B( \mb{v} , \mb{v} ) \lt 0\)</span> on non-zero vectors). Finally, <span class="process-math">\(n_0\)</span> can be calculated as <span class="process-math">\(\dim V - n_+ - n_-\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-sylvester-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 4.3.10.1"><a tabindex="-1" href="#thm-sylvester-3" title="Copy heading and permalink for Proof 4.3.10.1" aria-label="Copy heading and permalink for Proof 4.3.10.1">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-quadraticforms-10">This surprising theorem has diverse and far reaching consequences as we will see later with second derivative tests. However, we can also use it to observe that often complicated looking formula are in fact just simple formulas made complicated by a change of coordinates.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-quadraticforms-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-quadraticforms-11" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Nice coordinates for a quadratic form.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-quadraticforms-11-2-1">
+<div class="para">In <a href="sec-spectral.html#ex-conicsections" class="xref" data-knowl="./knowl/xref/ex-conicsections.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 4.3.8: Quadratic forms in two dimensions">Example 4.3.8</a>, we wrote the quadratic form</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-conicsections.html" id="subsec-quadraticforms-11-2-1-2">
+\begin{equation*}
+Q(x, y) = 5x^2 - 6xy + 5y^2
+\end{equation*}
+</div>
+<div class="para">on <span class="process-math">\(\mathbb{R}^2\text{.}\)</span> The matrix for this quadratic form with respect to the standard basis is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-conicsections.html" id="subsec-quadraticforms-11-2-1-4">
+\begin{equation*}
+A = \left[ \begin{matrix} 5 \amp -3 \\ -3 \amp 5 \end{matrix} \right].
+\end{equation*}
+</div>
+<div class="para">Calculating the characteristic polynomial, we obtain</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-conicsections.html" id="subsec-quadraticforms-11-2-1-5">
+\begin{align*}
+p_A (t) \amp = \det \left( \left[ \begin{matrix} t - 5 \amp 3 \\ 3 \amp t - 5 \end{matrix} \right] \right) , \\
+\amp = (t - 5) (t - 5) - 9, \\
+\amp = t^2 - 10t + 16, \\
+\amp = \left( t - 2 \right) \left( t - 8 \right).
+\end{align*}
+</div>
+<div class="para">Finding eigenvectors we solve <span class="process-math">\((tI - A) \mb{x} = \mb{x}\)</span> and obtain</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-conicsections.html" id="subsec-quadraticforms-11-2-1-7">
+\begin{equation*}
+\mathcal{B} = \left\{ \twovec{1}{1} ,  \twovec{1}{-1} \right\} 
+\end{equation*}
+</div>
+<div class="para">which is orthogonal. Normalizing gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-conicsections.html" id="subsec-quadraticforms-11-2-1-8">
+\begin{equation*}
+\mathcal{B} = \left\{ \twovec{\sqrt{2}/2}{\sqrt{2}/2} ,  \twovec{\sqrt{2}/2}{-\sqrt{2}/2} \right\} 
+\end{equation*}
+</div>
+<div class="para">which can be used to obtain the change of basis matrix</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-conicsections.html" id="subsec-quadraticforms-11-2-1-9">
+\begin{equation*}
+P = \left[ \begin{matrix}  {\sqrt{2}/2}  \amp {\sqrt{2}/2} \\ {\sqrt{2}/2} \amp -{\sqrt{2}/2} \end{matrix} \right]. 
+\end{equation*}
+</div>
+<div class="para">In this case, we can observe that <span class="process-math">\(P = P^{-1} = P^T\text{.}\)</span> Now, in the orthonormal basis <span class="process-math">\(\mathcal{B}\text{,}\)</span> we have coordinates</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-conicsections.html" id="subsec-quadraticforms-11-2-1-12">
+\begin{equation*}
+\twovec{u}{v}_{\mathcal{B}} = u  \twovec{\sqrt{2}/2}{\sqrt{2}/2} + v  \twovec{\sqrt{2}/2}{- \sqrt{2}/2} =  \twovec{\sqrt{2}/2 \left( u + v \right) }{\sqrt{2}/2 \left( u - v \right)}. 
+\end{equation*}
+</div>
+<div class="para">Putting these into <span class="process-math">\(Q\)</span> gives</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-conicsections.html" id="subsec-quadraticforms-11-2-1-14">
+\begin{align*}
+Q\left(\twovec{u}{v}_{\mathcal{B}} \right) \amp = 5 \left(\sqrt{2}/2 ( u + v ) \right)^2 - 6\left(\sqrt{2}/2 ( u + v ) \right)\left(\sqrt{2}/2 ( u - v ) \right) + 5\left(\sqrt{2}/2 ( u - v ) \right)^2, \\
+\amp = \frac{5}{2} \left( u^2 + 2uv + v^2 \right) - 3 \left( u^2 - v^2 \right) + \frac{5}{2} \left( u^2 - 2uv + v^2 \right), \\
+\amp = 2 u^2 + 8 v^2. 
+\end{align*}
+</div>
+<div class="para">What have we done? Well, the <span class="process-math">\((u,v)\)</span> coordinate system is just the ordinary Cartesian coordinates rotated by <span class="process-math">\(45\)</span> degrees. In this system, we have a standard ellipse with major axis the rotated <span class="process-math">\(y\)</span>-axis and minor axis the rotated <span class="process-math">\(x\)</span>-axis.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-quadraticforms-11-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 4.3.11: Nice coordinates for a quadratic form"><a tabindex="-1" href="#subsec-quadraticforms-11" title="Copy heading and permalink for Example 4.3.11: Nice coordinates for a quadratic form" aria-label="Copy heading and permalink for Example 4.3.11: Nice coordinates for a quadratic form">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-quadraticforms-12">This last example shows a practical way of obtaining good coordinates when faced with a quadratic form, namely ones where the form is the sum of multiples of squares.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-quadraticforms-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 4.3.1: Quadratic Forms"><a tabindex="-1" href="#subsec-quadraticforms" title="Copy heading and permalink for Subsection 4.3.1: Quadratic Forms" aria-label="Copy heading and permalink for Subsection 4.3.1: Quadratic Forms">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-covmat">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Covariance Matrices</span>
+</h2>
+<div class="para" id="subsec-covmat-2">When modelling a data set, one often will be considering a sample space with several variables. For example, if maple trees were our  our data set, each maple tree may have a height, age, trunk diameter etc. We pick an order of such quantities once and for all so that we can numerically record any such sample as a vector in our vector space <span class="process-math">\(\mathbb{R}^n\text{.}\)</span> Doing so with a large data set gives us a large number of vectors <span class="process-math">\(S\)</span> in <span class="process-math">\(\mathbb{R}^n\)</span> and this is where we leave trees behind and math takes over.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-covmat-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-covmat-3">Now, there are reasons to believe (in certain situations) that our data set <span class="process-math">\(S\)</span> should be distributed like an ellipse (or an ellipsoid for higher dimensions) around a central point. Such a distribution would be called a multivariate normal distribution. What is meant by `distributed’ is that there is some (non-linear) function <span class="process-math">\(\rho\)</span> on <span class="process-math">\(\mathbb{R}^n\)</span> which tells us of the probability that a sample point will be in a specific region of <span class="process-math">\(\mathbb{R}^n\text{.}\)</span> Then for any probability <span class="process-math">\(p\)</span> between <span class="process-math">\(0\)</span> and <span class="process-math">\(1\text{,}\)</span> there will be ellipsoid ball around the mean in <span class="process-math">\(\mathbb{R}^n\)</span> for which a sample occuring in that ball will have probability <span class="process-math">\(p\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-covmat-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-covmat-4">
+<div class="para">Let us first focus on the central point <span class="process-math">\(\mb{\mu}\text{.}\)</span> This point, if it is the center, should be the average of all of our samples</div>
+<div class="displaymath process-math" id="subsec-covmat-4-2">
+\begin{equation*}
+\mb{\mu} := \frac{1}{|S|} \sum_{\mb{X} \in S}  \mb{X}. 
+\end{equation*}
+</div>
+<div class="para">If you have some familiarity with basic statistics, you will know that finding the average (or mean) of a data set is only the first step in understanding your distribution of points. The second step is to find the variance, which when <span class="process-math">\(n = 1\text{,}\)</span> is the average of the squares of the deviations from the mean. In other words, it can be calculated as</div>
+<div class="displaymath process-math" id="eq-var1d">
+\begin{equation}
+\frac{\sum (X - \mu)^2}{|S|}.\tag{4.3.3}
+\end{equation}
+</div>
+<div class="para">This is actually the population variance, which will do for our purposes in one dimension. What it measures is how far away (or more precisely, the square of the distance away) a generic sample point is from the mean. However, we have by now realized our world is much richer with many dimensions and we should also note that the words `far away’ indicate an inner product computation in many dimensions. So our notion of variance should also certainly be much richer in many dimensions and indeed it is.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-covmat-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-covmat-5">
+<div class="para">To compute it, we simply take our sample space of shifted vectors, or vectors with respect to the mean, and make it into a very large matrix</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-var1d.html" id="subsec-covmat-5-1">
+\begin{equation*}
+\mathcal{S} = \left[ \begin{matrix} | \amp | \amp \cdots \amp | \\ \, \mb{X}_1 - \mb{\mu} \amp \, \,\mb{X}_2 - \mb{\mu} \amp \cdots \amp \, \,\mb{X}_N - \mb{\mu} \\ | \amp | \amp \cdots \amp | \end{matrix} \right]. 
+\end{equation*}
+</div>
+<div class="para">and write</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-var1d.html" id="eq-varmult">
+\begin{equation}
+\mathbf{\Sigma} = \frac{1}{|S|} \mathcal{S} \mathcal{S}^T.\tag{4.3.4}
+\end{equation}
+</div>
+<div class="para">Let us observe a few things about this matrix. First, it is often written as <span class="process-math">\(K_{XX}\)</span> rather than <span class="process-math">\(\mb{\Sigma}\text{.}\)</span> We also note that the one dimensional case reproduces formula <a href="sec-spectral.html#eq-var1d" class="xref" data-knowl="./knowl/xref/eq-var1d.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.3.3">(4.3.3)</a>. Finally, one can check that this is an <span class="process-math">\(n \times n\)</span> real symmetric matrix so that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-var1d.html" id="subsec-covmat-5-7">
+\begin{equation*}
+\mathbf{\Sigma}^T = \mathbf{\Sigma} . 
+\end{equation*}
+</div>
+<div class="para">If this weren’t good enough, it also has a positive semi-definite property. Namely, if <span class="process-math">\(\mb{v}\)</span> is any vector in <span class="process-math">\(\mathbb{R}^n\)</span> then</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-var1d.html" id="eq-positivesemi">
+\begin{equation}
+\left( \mathbf{\Sigma} \mb{v} \right) \cdot \mb{v} \geq 0 .  \tag{4.3.5}
+\end{equation}
+</div>
+<div class="para">So indeed, this covariance matrix is self-adjoint and, as you will show in an exercise, has only non-negative eigenvalues. This in particular means one can take unambiguous square roots of these eigenvalues (which are viewed as multivariable standard deviations). Thus there is an orthonormal eigenbasis for <span class="process-math">\(\mathbf{\Sigma}\text{.}\)</span> The eigenvectors of this basis can be ordered so that the <span class="process-math">\(\mathcal{B} = \{\mb{v}_1, \ldots, \mb{v}_n\}\)</span> so that <span class="process-math">\(\mb{v}_1\)</span> has the largest eigenvalue and the remaining eigenvalues are of decreasing values. Then in the <span class="process-math">\(\coord{}{\mathcal{B}}\)</span> coordinate system, our original data set can be seen as normally distributed about the mean with an ellipsoid with equation</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-var1d.html" id="subsec-covmat-5-15">
+\begin{equation*}
+\left( \frac{x_1}{\lambda_1} \right)^2 + \cdots + \left( \frac{x_n}{\lambda_n} \right)^2 = 1 . 
+\end{equation*}
+</div>
+<div class="para">In this coordinate system, we can reduce dimensions to those eigenvectors with the largest eigenvalues (by projecting). Understanding and interpreting the data set in the eigenbasis coordinate system is an area in statistical applications known as ‘principal component analysis’.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-covmat-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 4.3.2: Covariance Matrices"><a tabindex="-1" href="#subsec-covmat" title="Copy heading and permalink for Subsection 4.3.2: Covariance Matrices" aria-label="Copy heading and permalink for Subsection 4.3.2: Covariance Matrices">🔗</a></div>
+</section>
+<section class="exercises" id="exe-spectral">
+<h2 class="heading hide-type">
+<span class="type">Exercises</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.3.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Exercises</span>
+</h2>
+<article class="exercise exercise-like" id="exe-adjointexists"><h3 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="exe-adjointexists-1-1">
+<div class="para">Verify the claim in the proof of <a href="sec-spectral.html#prop-adjointexists" class="xref" data-knowl="./knowl/xref/prop-adjointexists.html" data-reveal-label="Reveal" data-close-label="Close" title="Proposition 4.3.4">Proposition 4.3.4</a>. In particular, show that if <span class="process-math">\(A^*\)</span> is the conjugate transpose of the matrix <span class="process-math">\(A = \cob{T}{\mathcal{B}}{\mathcal{C}}\)</span> representing <span class="process-math">\(T\)</span> with respect to the orthonormal bases <span class="process-math">\(\mathcal{B}\)</span> of <span class="process-math">\(V\)</span> and <span class="process-math">\(\mathcal{C}\)</span> of <span class="process-math">\(W\text{,}\)</span> then</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/prop-adjointexists.html" id="exe-adjointexists-1-1-9">
+\begin{equation*}
+[]_\mathcal{B} \circ A^* \circ \coord{}{\mathcal{C}}: W \to V 
+\end{equation*}
+</div>
+<div class="para">is adjoint to <span class="process-math">\(T\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-adjointexists-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exe-adjointexists-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="hint solution-like knowl__content">
+<span class="process-math">\(\mb{v}_i\)</span><span class="process-math">\(\mb{w}_j\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Hint 4.3.3.1.1"><a tabindex="-1" href="#exe-adjointexists-2" title="Copy heading and permalink for Hint 4.3.3.1.1" aria-label="Copy heading and permalink for Hint 4.3.3.1.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 4.3.3.1"><a tabindex="-1" href="#exe-adjointexists" title="Copy heading and permalink for Exercise 4.3.3.1" aria-label="Copy heading and permalink for Exercise 4.3.3.1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-congruent"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-congruent-1-1">Two real <span class="process-math">\(n \times n\)</span>-matrices <span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> are called congruent if there is an invertible matrix <span class="process-math">\(P\)</span> with <span class="process-math">\(P^T A P = B\text{.}\)</span> Show that if <span class="process-math">\(A\)</span> is symmetric then so is every matrix congruent to <span class="process-math">\(A\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-congruent-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 4.3.3.2"><a tabindex="-1" href="#exe-congruent" title="Copy heading and permalink for Exercise 4.3.3.2" aria-label="Copy heading and permalink for Exercise 4.3.3.2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-spectral-3"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="exe-spectral-3-1">
+<div class="para logical" id="exe-spectral-3-1-1">
+<div class="para">Suppose one has the  (extremely small) data set with vectors</div>
+<div class="displaymath process-math" id="exe-spectral-3-1-1-1">
+\begin{equation*}
+S = \left\{ \twovec{1}{2}, \twovec{1}{-3}, \twovec{0}{1}, \twovec{-1}{4}, \twovec{4}{1}. \right\}. 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-spectral-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exe-spectral-3-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="exe-spectral-3-2-1-1">Compute the mean of this data set.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-spectral-3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.3.3.3.a"><a tabindex="-1" href="#exe-spectral-3-2" title="Copy heading and permalink for Task 4.3.3.3.a" aria-label="Copy heading and permalink for Task 4.3.3.3.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-spectral-3-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="exe-spectral-3-3-1-1">Compute the covariance matrix of this data set.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-spectral-3-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.3.3.3.b"><a tabindex="-1" href="#exe-spectral-3-3" title="Copy heading and permalink for Task 4.3.3.3.b" aria-label="Copy heading and permalink for Task 4.3.3.3.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-spectral-3-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="exe-spectral-3-4-1-1">Find eigenvalues and eigenvectors for the covariance matrix.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-spectral-3-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.3.3.3.c"><a tabindex="-1" href="#exe-spectral-3-4" title="Copy heading and permalink for Task 4.3.3.3.c" aria-label="Copy heading and permalink for Task 4.3.3.3.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exe-spectral-3-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="exe-spectral-3-5-1-1">Sketch an ellipse describing the bivariate distribution of this data set.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-spectral-3-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.3.3.3.d"><a tabindex="-1" href="#exe-spectral-3-5" title="Copy heading and permalink for Task 4.3.3.3.d" aria-label="Copy heading and permalink for Task 4.3.3.3.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 4.3.3.3"><a tabindex="-1" href="#exe-spectral-3" title="Copy heading and permalink for Exercise 4.3.3.3" aria-label="Copy heading and permalink for Exercise 4.3.3.3">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-spectral-4"><h3 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="exe-spectral-4-1-1">Show that <span class="process-math">\(\mathbf{\Sigma}\)</span> is positive semi-definite as in equation <a href="sec-spectral.html#eq-positivesemi" class="xref" data-knowl="./knowl/xref/eq-positivesemi.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 4.3.5">(4.3.5)</a>. Use this to show that it has only non-negative eigenvalues.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-spectral-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 4.3.3.4"><a tabindex="-1" href="#exe-spectral-4" title="Copy heading and permalink for Exercise 4.3.3.4" aria-label="Copy heading and permalink for Exercise 4.3.3.4">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exe-spectral-5"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="exe-spectral-5-1-1">
+<div class="para">Let</div>
+<div class="displaymath process-math" id="exe-spectral-5-1-1-1">
+\begin{equation*}
+Q (x,y) = 3x^2 + 8xy - 3y^2. 
+\end{equation*}
+</div>
+<div class="para">Find an orthonormal basis <span class="process-math">\(\mathcal{B}\)</span> for <span class="process-math">\(\mathbb{R}^2\)</span> so that in these coordinates</div>
+<div class="displaymath process-math" id="exe-spectral-5-1-1-4">
+\begin{equation*}
+Q (u, v) = \lambda_1 u^2 + \lambda_2 v^2 .
+\end{equation*}
+</div>
+<div class="para">Describe the conic section <span class="process-math">\(Q (x,y) = 1\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exe-spectral-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 4.3.3.5"><a tabindex="-1" href="#exe-spectral-5" title="Copy heading and permalink for Exercise 4.3.3.5" aria-label="Copy heading and permalink for Exercise 4.3.3.5">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercises 4.3.3"><a tabindex="-1" href="#exe-spectral" title="Copy heading and permalink for Exercises 4.3.3" aria-label="Copy heading and permalink for Exercises 4.3.3">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 4.3: The Spectral Theorem"><a tabindex="-1" href="#sec-spectral" title="Copy heading and permalink for Section 4.3: The Spectral Theorem" aria-label="Copy heading and permalink for Section 4.3: The Spectral Theorem">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-jnf.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="ch-ordinary-differential-equations.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>
